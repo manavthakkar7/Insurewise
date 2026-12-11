@@ -1,0 +1,2534 @@
+<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <frame id="17:208" name="Symbol Tab" x="2306" y="-193" width="56" height="32.5" hidden="true">
+    <text id="17:209" name="􀊫" x="0" y="0" width="56" height="32.5" />
+  </frame>
+  <section id="85:914" name="Dump" x="-770" y="267" width="1513" height="1126" hidden="true">
+    <frame id="85:591" name="Frame 26566" x="106" y="364" width="344" height="92">
+      <frame id="85:533" name="Frame 26561" x="0" y="0" width="68" height="92">
+        <frame id="85:534" name="Frame 26545" x="0" y="0" width="68" height="68">
+          <frame id="85:571" name="Icon" x="20" y="20" width="28" height="28" />
+        </frame>
+        <text id="85:536" name="Add Client" x="0" y="76" width="68" height="16" />
+      </frame>
+      <frame id="85:537" name="Frame 26565" x="92" y="0" width="68" height="92">
+        <frame id="85:538" name="Frame 26557" x="0" y="0" width="68" height="68">
+          <instance id="85:577" name="Linear / Arrows Action / Upload Minimalistic" x="20" y="20" width="28" height="28" />
+        </frame>
+        <text id="85:540" name="Upload" x="0" y="76" width="68" height="16" />
+      </frame>
+      <frame id="85:541" name="Frame 26563" x="184" y="0" width="68" height="92">
+        <frame id="85:542" name="Frame 26557" x="0" y="0" width="68" height="68">
+          <instance id="85:581" name="Linear / Notifications / Notification Unread Lines" x="20" y="20" width="28" height="28" />
+        </frame>
+        <text id="85:544" name="Reminder" x="0" y="76" width="68" height="16" />
+      </frame>
+      <frame id="85:545" name="Frame 26562" x="276" y="0" width="68" height="92">
+        <frame id="85:546" name="Frame 26556" x="0" y="0" width="68" height="68">
+          <symbol id="85:587" name="Linear / Essentional, UI / Box Minimalistic" x="20" y="20" width="28" height="28" />
+        </frame>
+        <text id="85:549" name="Resources" x="0" y="76" width="68" height="16" />
+      </frame>
+    </frame>
+    <frame id="53:18203" name="Frame 26544" x="106" y="536" width="344" height="272">
+      <frame id="53:18204" name="Frame 26546" x="0" y="0" width="344" height="68">
+        <frame id="53:18205" name="Frame 26545" x="16" y="16" width="36" height="36">
+          <instance id="53:18206" name="Linear / Like / Heart Angle" x="6" y="6" width="24" height="24" />
+        </frame>
+        <frame id="53:18207" name="Container" x="64" y="16" width="236" height="36">
+          <text id="53:18208" name="Hasmukh Natwarlal Shah" x="0" y="0" width="236" height="20" />
+          <text id="53:18209" name="Health Insurance" x="0" y="20" width="236" height="16" />
+        </frame>
+        <instance id="53:18210" name="Linear / Arrows / Alt Arrow Right" x="312" y="26" width="16" height="16" />
+      </frame>
+      <frame id="53:18211" name="Frame 26547" x="0" y="68" width="344" height="68">
+        <frame id="53:18212" name="Frame 26545" x="16" y="16" width="36" height="36">
+          <instance id="53:18213" name="Linear / Transport, Parts, Service / Scooter" x="6" y="6" width="24" height="24" />
+        </frame>
+        <frame id="53:18214" name="Container" x="64" y="16" width="236" height="36">
+          <text id="53:18215" name="Prateek Bapat" x="0" y="0" width="236" height="20" />
+          <text id="53:18216" name="Motor Insurance" x="0" y="20" width="236" height="16" />
+        </frame>
+        <instance id="53:18217" name="Linear / Arrows / Alt Arrow Right" x="312" y="26" width="16" height="16" />
+      </frame>
+      <frame id="53:18218" name="Frame 26548" x="0" y="136" width="344" height="68">
+        <frame id="53:18219" name="Frame 26545" x="16" y="16" width="36" height="36">
+          <instance id="53:18220" name="Linear / Building, Infrastructure / Garage" x="7" y="7" width="22" height="22" />
+        </frame>
+        <frame id="53:18221" name="Container" x="64" y="16" width="236" height="36">
+          <text id="53:18222" name="Prateek Bapat" x="0" y="0" width="236" height="20" />
+          <text id="53:18223" name="Warehouse Insurance" x="0" y="20" width="236" height="16" />
+        </frame>
+        <instance id="53:18224" name="Linear / Arrows / Alt Arrow Right" x="312" y="26" width="16" height="16" />
+      </frame>
+      <frame id="53:18225" name="Frame 26549" x="0" y="204" width="344" height="68">
+        <frame id="53:18226" name="Frame 26545" x="16" y="16" width="36" height="36">
+          <instance id="53:18227" name="Linear / Map &amp; Location / Globus" x="6" y="6" width="24" height="24" />
+        </frame>
+        <frame id="53:18228" name="Container" x="64" y="16" width="236" height="36">
+          <text id="53:18229" name="Prateek Bapat" x="0" y="0" width="236" height="20" />
+          <text id="53:18230" name="Travel Insurance" x="0" y="20" width="236" height="16" />
+        </frame>
+        <instance id="53:18231" name="Linear / Arrows / Alt Arrow Right" x="312" y="26" width="16" height="16" />
+      </frame>
+    </frame>
+    <frame id="17:191" name="Sidebar" x="194" y="-13" width="56" height="32.5" hidden="true">
+      <text id="17:192" name="􀰱" x="0" y="0" width="56" height="32.5" />
+    </frame>
+    <frame id="9:658" name="Button" x="518" y="502" width="52" height="52">
+      <vector id="9:664" name="Vector" x="17" y="17" width="18" height="18" />
+      <text id="9:660" name="Label" x="27" y="4" width="29" height="20" hidden="true" />
+    </frame>
+    <frame id="60:380" name="Frame 26553" x="680" y="514" width="40" height="40">
+      <rounded-rectangle id="9:176" name="Frame 26523 1" x="4" y="4" width="32" height="32" />
+    </frame>
+    <instance id="1:142" name="Tab Bar - iPhone" x="318" y="89" width="402" height="83" />
+    <frame id="237:6033" name="Frame 26608" x="473" y="601" width="344" height="100">
+      <frame id="237:6008" name="3" x="0" y="0" width="344" height="100">
+        <frame id="237:6009" name="Frame 9815" x="4" y="4" width="336" height="64">
+          <frame id="237:6010" name="Frame 26569" x="12" y="12" width="312" height="40">
+            <frame id="237:6011" name="Agency Logos" x="0" y="0" width="40" height="40">
+              <text id="237:6012" name="JB" x="8" y="8" width="24" height="24" />
+            </frame>
+            <frame id="237:6013" name="Container" x="52" y="0" width="228" height="40">
+              <text id="237:6014" name="Jaisukh Bapat" x="0" y="0" width="228" height="20" />
+              <instance id="237:6015" name="Policy Type" x="0" y="24" width="42" height="16" />
+            </frame>
+            <instance id="237:6016" name="Co. Icons" x="292" y="0" width="20" height="20" />
+          </frame>
+        </frame>
+        <frame id="266:1374" name="Frame 26610" x="4" y="76" width="336" height="16">
+          <frame id="266:1375" name="Frame 26612" x="12" y="0" width="47" height="16">
+            <text id="266:1376" name="1d left" x="0" y="0" width="35" height="16" />
+            <frame id="266:1377" name="Frame 26611" x="43" y="6" width="4" height="4" />
+          </frame>
+          <text id="266:1378" name="15/06/2026 - 14/06/2027" x="67" y="0" width="143" height="16" />
+        </frame>
+      </frame>
+    </frame>
+    <instance id="266:1342" name="Client Cards" x="467" y="716" width="376" height="72.0000228881836" />
+    <frame id="266:1414" name="Frame 26531" x="473" y="368" width="344" height="84">
+      <frame id="266:1415" name="Frame 26543" x="16" y="12" width="312" height="20">
+        <text id="266:1416" name="Total Premium (25-26)" x="0" y="0" width="280" height="20" />
+        <instance id="266:1417" name="Linear / Security / Eye" x="288" y="-2" width="24" height="24" />
+      </frame>
+      <frame id="266:1418" name="Frame 26542" x="16" y="36" width="312" height="36">
+        <text id="266:1419" name="3,17,852" x="0" y="0" width="92" height="36" />
+        <instance id="266:1420" name="Badge" x="100" y="7" width="54" height="22" />
+      </frame>
+    </frame>
+    <frame id="269:1479" name="Frame 1" x="1020" y="548" width="424" height="366">
+      <frame id="266:1380" name="1" x="40" y="40" width="344" height="82">
+        <frame id="266:1381" name="Frame 26569" x="12" y="12" width="320" height="58">
+          <frame id="266:1411" name="Frame 26615" x="0" y="0" width="288" height="58">
+            <frame id="266:1382" name="Agency Logos" x="0" y="9" width="40" height="40">
+              <text id="266:1383" name="JB" x="8" y="8" width="24" height="24" />
+            </frame>
+            <frame id="266:1399" name="Container" x="52" y="0" width="236" height="58">
+              <instance id="266:1400" name="Policy Type" x="0" y="0" width="57" height="16" />
+              <text id="266:1401" name="Hasmukh Shah" x="0" y="18" width="236" height="22" />
+              <frame id="266:1402" name="Frame 26610" x="0" y="42" width="236" height="16">
+                <frame id="266:1403" name="Frame 26612" x="0" y="0" width="47" height="16">
+                  <text id="266:1404" name="1d left" x="0" y="0" width="35" height="16" />
+                  <frame id="266:1405" name="Frame 26611" x="43" y="6" width="4" height="4" />
+                </frame>
+                <text id="266:1406" name="15/06/2026 - 14/06/2027" x="55" y="0" width="143" height="16" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="266:1387" name="Co. Icons" x="300" y="0" width="20" height="20" />
+        </frame>
+      </frame>
+      <frame id="269:1435" name="2" x="40" y="142" width="344" height="82">
+        <frame id="269:1436" name="Frame 26569" x="16" y="12" width="312" height="58">
+          <frame id="269:1437" name="Frame 26615" x="0" y="0" width="312" height="58">
+            <frame id="269:1470" name="Co. Icons" x="0" y="17" width="24" height="24">
+              <frame id="269:1471" name="FG" x="0" y="0" width="24" height="24">
+                <frame id="269:1472" name="Generali_Central_Insurance_id4O7uyQ0D_1 1" x="5" y="8" width="14" height="8" />
+              </frame>
+            </frame>
+            <frame id="269:1440" name="Container" x="36" y="0" width="276" height="58">
+              <instance id="269:1441" name="Policy Type" x="0" y="0" width="57" height="16" />
+              <text id="269:1442" name="Hasmukh Shah" x="0" y="18" width="276" height="22" />
+              <frame id="269:1443" name="Frame 26610" x="0" y="42" width="276" height="16">
+                <frame id="269:1444" name="Frame 26612" x="0" y="0" width="47" height="16">
+                  <text id="269:1445" name="1d left" x="0" y="0" width="35" height="16" />
+                  <frame id="269:1446" name="Frame 26611" x="43" y="6" width="4" height="4" />
+                </frame>
+                <text id="269:1447" name="15/06/2026 - 14/06/2027" x="55" y="0" width="143" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="269:1480" name="3" x="40" y="244" width="344" height="82">
+        <frame id="269:1481" name="Frame 26569" x="16" y="12" width="312" height="58">
+          <frame id="269:1482" name="Frame 26615" x="0" y="0" width="312" height="58">
+            <frame id="269:1483" name="Co. Icons" x="0" y="17" width="24" height="24">
+              <frame id="269:1484" name="FG" x="0" y="0" width="24" height="24">
+                <frame id="269:1485" name="Generali_Central_Insurance_id4O7uyQ0D_1 1" x="5" y="8" width="14" height="8" />
+              </frame>
+            </frame>
+            <frame id="269:1492" name="Container" x="36" y="0" width="276" height="58">
+              <instance id="269:1493" name="Policy Type" x="0" y="0" width="57" height="16" />
+              <text id="269:1494" name="Hasmukh Shah" x="0" y="18" width="276" height="22" />
+              <frame id="269:1495" name="Frame 26610" x="0" y="42" width="276" height="16">
+                <frame id="269:1496" name="Frame 26612" x="0" y="0" width="47" height="16">
+                  <text id="269:1497" name="1d left" x="0" y="0" width="35" height="16" />
+                  <frame id="269:1498" name="Frame 26611" x="43" y="6" width="4" height="4" />
+                </frame>
+                <text id="269:1499" name="15/06/2026 - 14/06/2027" x="55" y="0" width="143" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="274:1606" name="Frame 26616" x="1040" y="184" width="384" height="188">
+      <symbol id="274:1605" name="Property 1=1 Selected" x="20" y="20" width="344" height="36" />
+      <symbol id="274:1607" name="Property 1=2 Selected" x="20" y="76" width="344" height="36" />
+      <symbol id="274:1614" name="Property 1=Variant3" x="20" y="132" width="344" height="36" />
+    </frame>
+    <frame id="414:3294" name="Frame 26650" x="888" y="51" width="344" height="76">
+      <frame id="414:3289" name="Frame 26618" x="0" y="0" width="80" height="76">
+        <instance id="414:3290" name="Linear / Arrows Action / Upload Minimalistic" x="30" y="16" width="20" height="20" />
+        <text id="414:3291" name="Policy" x="16" y="44" width="48" height="16" />
+      </frame>
+      <frame id="414:3295" name="Frame 26619" x="88" y="0" width="80" height="76">
+        <frame id="414:3313" name="Icon" x="30" y="16" width="20" height="20" />
+        <text id="414:3297" name="Client" x="16" y="44" width="48" height="16" />
+      </frame>
+      <frame id="414:3301" name="Frame 26620" x="176" y="0" width="80" height="76">
+        <instance id="414:3319" name="Linear / Notifications / Notification Unread Lines" x="30" y="16" width="20" height="20" />
+        <text id="414:3303" name="Reminder" x="12" y="44" width="56" height="16" />
+      </frame>
+      <frame id="414:3307" name="Frame 26621" x="264" y="0" width="80" height="76">
+        <instance id="414:3308" name="Linear / Arrows Action / Upload Minimalistic" x="30" y="16" width="20" height="20" />
+        <text id="414:3309" name="Policy" x="16" y="44" width="48" height="16" />
+      </frame>
+    </frame>
+    <frame id="414:3259" name="Frame 26649" x="677" y="971" width="344" height="36">
+      <frame id="414:3252" name="Frame 26617" x="0" y="0" width="90" height="36">
+        <frame id="414:3253" name="Icon" x="12" y="8" width="20" height="20" />
+        <text id="414:3258" name="Clients" x="38" y="10" width="40" height="16" />
+      </frame>
+      <frame id="414:3260" name="Frame 26618" x="102" y="0" width="85" height="36">
+        <instance id="414:3276" name="Linear / Arrows Action / Upload Minimalistic" x="12" y="8" width="20" height="20" />
+        <text id="414:3266" name="Policy" x="38" y="10" width="35" height="16" />
+      </frame>
+      <frame id="414:3268" name="Frame 26619" x="199" y="0" width="105" height="36">
+        <instance id="414:3280" name="Linear / Notifications / Notification Unread Lines" x="12" y="8" width="20" height="20" />
+        <text id="414:3274" name="Reminder" x="38" y="10" width="55" height="16" />
+      </frame>
+    </frame>
+  </section>
+  <section id="101:595" name="Onboarding" x="3127" y="1751" width="1488" height="1012">
+    <frame id="319:1082" name="Get Started" x="100" y="100" width="376" height="812">
+      <frame id="319:1083" name="Frame 10888" x="24" y="500" width="328" height="128">
+        <text id="319:1084" name="Your insurance operations, simplified." x="0" y="0" width="328" height="72" />
+        <text id="319:1085" name="A simple way to manage clients, policies, renewals, and essential resources." x="0" y="80" width="328" height="48" />
+      </frame>
+      <frame id="523:2214" name="3" x="24" y="728" width="328" height="52">
+        <frame id="523:2215" name="Frame 2147225165" x="16" y="14" width="296" height="24">
+          <instance id="523:2216" name="Social icon" x="58" y="2" width="20" height="20" />
+          <text id="523:2472" name="Sign in with Google" x="90" y="0" width="148" height="24" />
+        </frame>
+      </frame>
+      <rounded-rectangle id="319:1245" name="Group 24 1" x="109" y="60" width="158" height="32" />
+      <frame id="319:1118" name="Frame 9517" x="18" y="8" width="340" height="24">
+        <frame id="319:1119" name="Status Icons" x="270" y="5" width="69" height="14">
+          <frame id="319:1120" name="Network Signal / Light" x="0" y="0" width="20" height="14" />
+          <instance id="319:1130" name="WiFi Signal / Light" x="24" y="0" width="16" height="14" />
+          <instance id="319:1131" name="Battery / Light" x="44" y="0" width="25" height="14" />
+        </frame>
+        <instance id="319:1132" name="Time / Light" x="16" y="2" width="32" height="21" />
+      </frame>
+      <frame id="319:1133" name="Frame 10887" x="0" y="100" width="376" height="376">
+        <frame id="319:1134" name="Frame 10886" x="0" y="0" width="376" height="376">
+          <frame id="319:1700" name="Cards" x="0" y="0" width="376" height="376">
+            <frame id="319:1701" name="Frame 10873" x="128" y="142" width="120" height="92">
+              <frame id="319:1702" name="Frame 10869" x="20" y="20" width="80" height="52">
+                <instance id="319:1703" name="Bold / Like / Heart " x="26" y="0" width="28" height="28" />
+                <frame id="319:1704" name="Frame 10867" x="0" y="32" width="80" height="20">
+                  <text id="319:1705" name="Health" x="0" y="0" width="80" height="20" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="319:1706" name="Frame 10882" x="128" y="34" width="120" height="92">
+              <frame id="319:1707" name="Frame 10869" x="20" y="20" width="80" height="52">
+                <instance id="319:1708" name="Bold / Nature, Travel / Flame" x="26" y="0" width="28" height="28" />
+                <frame id="319:1709" name="Frame 10867" x="0" y="32" width="80" height="20">
+                  <text id="319:1710" name="Fire" x="0" y="0" width="80" height="20" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="319:1711" name="Frame 10880" x="-8" y="122" width="120" height="92">
+              <frame id="319:1712" name="Frame 10868" x="20" y="20" width="80" height="52">
+                <frame id="319:1713" name="Frame 10867" x="0" y="0" width="80" height="52">
+                  <frame id="319:1714" name="Frame 26622" x="26" y="0" width="28" height="28">
+                    <instance id="319:1715" name="Bold / Building, Infrastructure / Home" x="1" y="1" width="26" height="26" />
+                  </frame>
+                  <text id="319:1716" name="House" x="0" y="32" width="80" height="20" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="319:1717" name="Frame 10884" x="-8" y="14" width="120" height="92">
+              <frame id="319:1718" name="Frame 10869" x="20" y="20" width="80" height="52">
+                <frame id="319:1719" name="Frame 26621" x="0" y="0" width="80" height="28">
+                  <instance id="319:1720" name="Bold / Medicine / Health" x="26" y="0" width="28" height="28" />
+                </frame>
+                <frame id="319:1721" name="Frame 10867" x="0" y="32" width="80" height="20">
+                  <text id="319:1722" name="Top Up" x="16.5" y="0" width="47" height="20" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="319:1723" name="Frame 10872" x="264" y="122" width="120" height="92">
+              <frame id="319:1724" name="Frame 10868" x="20" y="20" width="80" height="52">
+                <instance id="319:1725" name="Bold / Building, Infrastructure / Garage" x="26" y="0" width="28" height="28" />
+                <frame id="319:1726" name="Frame 10867" x="0" y="32" width="80" height="20">
+                  <text id="319:1727" name="Warehouse" x="0" y="0" width="80" height="20" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="319:1728" name="Frame 10883" x="264" y="14" width="120" height="92">
+              <frame id="319:1729" name="Frame 10869" x="20" y="20" width="80" height="52">
+                <instance id="319:1730" name="Bold / Medicine / Bone Broken" x="26" y="0" width="28" height="28" />
+                <frame id="319:1731" name="Frame 10867" x="0" y="32" width="80" height="20">
+                  <text id="319:1732" name="P.A." x="0" y="0" width="80" height="20" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="319:1733" name="Frame 10879" x="128" y="250" width="120" height="92">
+              <frame id="319:1734" name="Frame 10868" x="20" y="20" width="80" height="52">
+                <instance id="319:1735" name="Bold / Transport, Parts, Service / Scooter" x="26" y="0" width="28" height="28" />
+                <frame id="319:1736" name="Frame 10867" x="0" y="32" width="80" height="20">
+                  <text id="319:1737" name="Motor" x="20.5" y="0" width="39" height="20" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="319:1738" name="Frame 10881" x="-8" y="230" width="120" height="92">
+              <frame id="319:1739" name="Frame 10868" x="20" y="20" width="80" height="52">
+                <instance id="319:1740" name="Bold / Medicine / Bone Broken" x="26" y="0" width="28" height="28" />
+                <frame id="319:1741" name="Frame 10867" x="0" y="32" width="80" height="20">
+                  <text id="319:1742" name="P.A." x="0" y="0" width="80" height="20" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="319:1743" name="Frame 10875" x="264" y="230" width="120" height="92">
+              <frame id="319:1744" name="Frame 10868" x="20" y="20" width="80" height="52">
+                <instance id="319:1745" name="Bold / Map &amp; Location / Globus" x="26" y="0" width="28" height="28" />
+                <frame id="319:1746" name="Frame 10867" x="0" y="32" width="80" height="20">
+                  <text id="319:1747" name="Travel" x="0" y="0" width="80" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="319:1226" name="Radial Gradient" x="0" y="0" width="376" height="376" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="325:3410" name="Verify your Mobile Number" x="556" y="100" width="376" height="812" hidden="true">
+      <rounded-rectangle id="325:3411" name="image 3" x="0" y="532" width="376" height="280" />
+      <frame id="325:3413" name="Frame 10835" x="0" y="102" width="376" height="148">
+        <frame id="325:3414" name="Frame 10772" x="0" y="0" width="376" height="60">
+          <frame id="325:3415" name="Frame 10812" x="16" y="0" width="40" height="40" hidden="true">
+            <instance id="325:3416" name="Linear / Electronic, Devices / iPhone" x="8" y="8" width="24" height="24" />
+          </frame>
+          <frame id="325:3417" name="Frame 10813" x="16" y="0" width="320" height="28">
+            <frame id="325:3418" name="Frame 10812" x="0" y="0" width="40" height="40" hidden="true">
+              <instance id="325:3419" name="Linear / Electronic, Devices / iPhone" x="8" y="8" width="24" height="24" />
+            </frame>
+            <text id="325:3420" name="Text" x="0" y="0" width="320" height="28" />
+          </frame>
+          <text id="325:3421" name="Text" x="16" y="32" width="320" height="16" />
+        </frame>
+        <frame id="325:3422" name="Frame 10810" x="0" y="60" width="376" height="88">
+          <frame id="325:3423" name="Input Fields" x="16" y="8" width="344" height="72">
+            <frame id="325:3424" name="Frame 10156" x="0" y="0" width="344" height="20">
+              <text id="325:3425" name="Mobile No." x="0" y="0" width="73" height="20" />
+              <text id="325:3426" name="*" x="73" y="0" width="6" height="20" />
+            </frame>
+            <frame id="325:3427" name="Frame 848" x="0" y="24" width="344" height="48">
+              <text id="325:3428" name="Text" x="112" y="12" width="99" height="24" />
+              <frame id="325:3429" name="Frame 1798" x="0" y="12" width="100" height="24">
+                <frame id="325:3430" name="Frame 10820" x="12" y="0" width="48" height="24">
+                  <instance id="325:3431" name="IN" x="0" y="4" width="16" height="16" />
+                  <text id="325:3432" name="+91" x="20" y="0" width="28" height="24" />
+                </frame>
+                <instance id="325:3433" name="Linear / Arrows / Alt Arrow Down" x="68" y="2" width="20" height="20" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="325:3434" name="Headers" x="0" y="0" width="376" height="102">
+        <frame id="325:3435" name="Frame 9535" x="16" y="54" width="344" height="32">
+          <frame id="325:3436" name="Frame 9904" x="0" y="-0.0000019073486328125" width="32" height="32">
+            <symbol id="325:3437" name="Linear / Arrows / Alt Arrow Left" x="4" y="4" width="24" height="24" />
+            <text id="325:3439" name="Text" x="32" y="0.0000010728836059570312" width="38" height="24" hidden="true" />
+          </frame>
+          <frame id="325:3440" name="Frame 9900" x="266" y="0" width="78" height="32" hidden="true">
+            <frame id="325:3441" name="Frame 10187" x="6" y="6" width="48" height="20">
+              <frame id="325:3442" name="Flippr Coins" x="0" y="0" width="20" height="20">
+                <frame id="325:3443" name="Group" x="0" y="0" width="20.000404357910156" height="19.99996566772461" />
+                <frame id="325:3468" name="Frame 65 1" x="5" y="7" width="10" height="6" />
+              </frame>
+              <text id="325:3477" name="400" x="24" y="0" width="24" height="20" />
+            </frame>
+            <frame id="325:3478" name="Linear / Essentional, UI / Add Circle" x="56" y="8" width="16" height="16" />
+          </frame>
+          <frame id="325:3480" name="Frame 10448" x="235" y="8" width="109" height="16" hidden="true">
+            <frame id="325:3481" name="Linear / Essentional, UI / Target" x="0" y="0" width="16" height="16" />
+            <text id="325:3489" name="Add Proxy Player" x="18" y="0" width="91" height="16" />
+          </frame>
+        </frame>
+        <frame id="325:3490" name="Frame 9517" x="18" y="8" width="340" height="24">
+          <frame id="325:3491" name="Status Icons" x="270" y="5" width="69" height="14">
+            <frame id="325:3492" name="Network Signal / Light" x="0" y="0" width="20" height="14" />
+            <instance id="325:3502" name="WiFi Signal / Light" x="24" y="0" width="16" height="14" />
+            <instance id="325:3503" name="Battery / Light" x="44" y="0" width="25" height="14" />
+          </frame>
+          <instance id="325:3504" name="Time / Light" x="16" y="2" width="32" height="21" />
+        </frame>
+      </frame>
+      <instance id="325:3829" name="Status" x="0" y="484" width="376" height="48" />
+    </frame>
+    <frame id="325:3612" name="OTP" x="1012" y="100" width="376" height="812" hidden="true">
+      <rounded-rectangle id="325:3613" name="image 3" x="0" y="532" width="376" height="280" />
+      <instance id="325:3833" name="Status" x="0" y="484" width="376" height="48" />
+      <frame id="325:3615" name="Frame 10835" x="0" y="102" width="376" height="156">
+        <frame id="325:3616" name="Frame 10772" x="0" y="0" width="376" height="60">
+          <frame id="325:3617" name="Frame 10813" x="16" y="0" width="320" height="28">
+            <frame id="325:3618" name="Frame 10812" x="0" y="0" width="40" height="40" hidden="true">
+              <instance id="325:3619" name="Linear / Electronic, Devices / iPhone" x="8" y="8" width="24" height="24" />
+            </frame>
+            <text id="325:3620" name="Text" x="0" y="0" width="320" height="28" />
+          </frame>
+          <text id="325:3621" name="Text" x="16" y="32" width="320" height="16" />
+        </frame>
+        <frame id="325:3622" name="Frame 10810" x="0" y="60" width="376" height="96">
+          <frame id="325:3623" name="Frame 10767" x="16" y="8" width="344" height="80">
+            <frame id="325:3624" name="Frame 10766" x="0" y="0" width="344" height="52">
+              <frame id="325:3625" name="Search bar" x="0" y="0" width="49" height="52">
+                <text id="325:3626" name="2" x="12" y="14" width="24" height="24" />
+              </frame>
+              <frame id="325:3627" name="Search bar" x="59" y="0" width="49" height="52">
+                <text id="325:3628" name="8" x="13" y="14" width="24" height="24" />
+              </frame>
+              <frame id="325:3629" name="Search bar" x="118" y="0" width="49" height="52">
+                <text id="325:3630" name="9" x="13" y="14" width="24" height="24" />
+              </frame>
+              <frame id="325:3631" name="Search bar" x="177" y="0" width="49" height="52">
+                <text id="325:3632" name="1" x="13" y="14" width="24" height="24" />
+              </frame>
+              <frame id="325:3633" name="Search bar" x="236" y="0" width="49" height="52" />
+              <frame id="325:3634" name="Search bar" x="295" y="0" width="49" height="52">
+                <frame id="325:3635" name="Frame 9432" x="21" y="22" width="8" height="8" />
+              </frame>
+            </frame>
+            <frame id="325:3636" name="Frame 10823" x="0" y="64" width="344" height="16">
+              <text id="325:3637" name="Text" x="0" y="0" width="344" height="16" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="325:3638" name="Headers" x="0" y="0" width="376" height="102">
+        <frame id="325:3639" name="Frame 9535" x="16" y="54" width="344" height="32">
+          <frame id="325:3640" name="Frame 9904" x="0" y="-0.0000019073486328125" width="32" height="32">
+            <symbol id="325:3641" name="Linear / Arrows / Alt Arrow Left" x="4" y="4" width="24" height="24" />
+            <text id="325:3643" name="Text" x="32" y="0.0000010728836059570312" width="38" height="24" hidden="true" />
+          </frame>
+          <frame id="325:3644" name="Frame 9900" x="266" y="0" width="78" height="32" hidden="true">
+            <frame id="325:3645" name="Frame 10187" x="6" y="6" width="48" height="20">
+              <frame id="325:3646" name="Flippr Coins" x="0" y="0" width="20" height="20">
+                <frame id="325:3647" name="Group" x="0" y="0" width="20.000404357910156" height="19.99996566772461" />
+                <frame id="325:3672" name="Frame 65 1" x="5" y="7" width="10" height="6" />
+              </frame>
+              <text id="325:3681" name="400" x="24" y="0" width="24" height="20" />
+            </frame>
+            <frame id="325:3682" name="Linear / Essentional, UI / Add Circle" x="56" y="8" width="16" height="16" />
+          </frame>
+          <frame id="325:3684" name="Frame 10448" x="235" y="8" width="109" height="16" hidden="true">
+            <frame id="325:3685" name="Linear / Essentional, UI / Target" x="0" y="0" width="16" height="16" />
+            <text id="325:3693" name="Add Proxy Player" x="18" y="0" width="91" height="16" />
+          </frame>
+        </frame>
+        <frame id="325:3698" name="Frame 9517" x="18" y="8" width="340" height="24">
+          <frame id="325:3699" name="Status Icons" x="270" y="5" width="69" height="14">
+            <frame id="325:3700" name="Network Signal / Light" x="0" y="0" width="20" height="14" />
+            <instance id="325:3710" name="WiFi Signal / Light" x="24" y="0" width="16" height="14" />
+            <instance id="325:3711" name="Battery / Light" x="44" y="0" width="25" height="14" />
+          </frame>
+          <instance id="325:3712" name="Time / Light" x="16" y="2" width="32" height="21" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="325:3509" name="Confirm your details" x="556" y="100" width="376" height="812">
+      <frame id="325:3513" name="Frame 10815" x="0" y="162" width="376" height="88">
+        <instance id="325:3514" name="Input Fields" x="16" y="8" width="344" height="72" />
+      </frame>
+      <frame id="325:3517" name="Frame 10813" x="0" y="250" width="376" height="88">
+        <frame id="325:3518" name="Input Fields" x="16" y="8" width="344" height="72">
+          <frame id="325:3519" name="Frame 9979" x="0" y="0" width="55" height="20">
+            <frame id="325:3520" name="Frame 10156" x="0" y="0" width="55" height="20">
+              <text id="325:3521" name="Email ID" x="0" y="0" width="55" height="20" />
+            </frame>
+            <instance id="325:3523" name="Linear / Essentional, UI / Danger Circle" x="100" y="2.5" width="15" height="15" hidden="true" />
+            <frame id="325:3524" name="Frame 2840" x="106" y="0" width="36" height="20" hidden="true">
+              <text id="325:3525" name="40A" x="6" y="1" width="24" height="18" />
+            </frame>
+          </frame>
+          <frame id="325:3526" name="Frame 848" x="0" y="24" width="344" height="48">
+            <text id="325:3527" name="Text" x="12" y="12" width="295" height="24" />
+            <text id="325:3528" name="Verify" x="288" y="14" width="42" height="20" />
+          </frame>
+        </frame>
+      </frame>
+      <rounded-rectangle id="325:3529" name="image 1" x="0" y="550" width="376" height="262" />
+      <instance id="325:3837" name="Status" x="0" y="502" width="376" height="48" />
+      <frame id="325:3531" name="Headers" x="0" y="0" width="376" height="102">
+        <frame id="325:3532" name="Frame 9535" x="16" y="54" width="344" height="32">
+          <frame id="325:3533" name="Frame 9904" x="0" y="-0.0000019073486328125" width="32" height="32">
+            <symbol id="325:3534" name="Linear / Arrows / Alt Arrow Left" x="4" y="4" width="24" height="24" />
+            <text id="325:3536" name="Text" x="32" y="0.0000010728836059570312" width="38" height="24" hidden="true" />
+          </frame>
+          <frame id="325:3537" name="Frame 9900" x="266" y="0" width="78" height="32" hidden="true">
+            <frame id="325:3538" name="Frame 10187" x="6" y="6" width="48" height="20">
+              <frame id="325:3539" name="Flippr Coins" x="0" y="0" width="20" height="20">
+                <frame id="325:3540" name="Group" x="0" y="0" width="20.000404357910156" height="19.99996566772461" />
+                <frame id="325:3565" name="Frame 65 1" x="5" y="7" width="10" height="6" />
+              </frame>
+              <text id="325:3574" name="400" x="24" y="0" width="24" height="20" />
+            </frame>
+            <frame id="325:3575" name="Linear / Essentional, UI / Add Circle" x="56" y="8" width="16" height="16" />
+          </frame>
+          <frame id="325:3577" name="Frame 10448" x="235" y="8" width="109" height="16" hidden="true">
+            <frame id="325:3578" name="Linear / Essentional, UI / Target" x="0" y="0" width="16" height="16" />
+            <text id="325:3586" name="Add Proxy Player" x="18" y="0" width="91" height="16" />
+          </frame>
+        </frame>
+        <frame id="325:3591" name="Frame 9517" x="18" y="8" width="340" height="24">
+          <frame id="325:3592" name="Status Icons" x="270" y="5" width="69" height="14">
+            <frame id="325:3593" name="Network Signal / Light" x="0" y="0" width="20" height="14" />
+            <instance id="325:3603" name="WiFi Signal / Light" x="24" y="0" width="16" height="14" />
+            <instance id="325:3604" name="Battery / Light" x="44" y="0" width="25" height="14" />
+          </frame>
+          <instance id="325:3605" name="Time / Light" x="16" y="2" width="32" height="21" />
+        </frame>
+      </frame>
+      <frame id="325:3606" name="Frame 10772" x="0" y="102" width="376" height="60">
+        <frame id="325:3607" name="Frame 10813" x="16" y="0" width="320" height="28">
+          <frame id="325:3608" name="Frame 10812" x="0" y="0" width="40" height="40" hidden="true">
+            <instance id="325:3609" name="Linear / Electronic, Devices / iPhone" x="8" y="8" width="24" height="24" />
+          </frame>
+          <text id="325:3610" name="Text" x="0" y="0" width="320" height="28" />
+        </frame>
+        <text id="325:3611" name="Text" x="16" y="32" width="320" height="16" />
+      </frame>
+    </frame>
+    <frame id="453:2665" name="Home" x="1012" y="100" width="376" height="812">
+      <frame id="453:2666" name="Frame 26572" x="0" y="160" width="376" height="676.0001220703125">
+        <frame id="453:2667" name="Frame 26527" x="0" y="8" width="376" height="84">
+          <instance id="453:2668" name="Frame 26531" x="16" y="0" width="106.66666412353516" height="84" />
+          <instance id="453:2669" name="Frame 26532" x="134.66665649414062" y="0" width="106.66667175292969" height="84" />
+          <instance id="453:2670" name="Frame 26530" x="253.3333282470703" y="0" width="106.66667175292969" height="84" />
+        </frame>
+        <frame id="453:2671" name="Frame 26668" x="0" y="116" width="376" height="120">
+          <frame id="453:2672" name="Frame 26670" x="0" y="0" width="376" height="28">
+            <text id="453:2673" name="Categories" x="16" y="0" width="344" height="28" />
+          </frame>
+          <frame id="453:2674" name="Frame 26570" x="0" y="40" width="376" height="80">
+            <frame id="453:2675" name="Frame 26660" x="16" y="0" width="60" height="80">
+              <frame id="453:2676" name="Frame 26661" x="0" y="0" width="60" height="60">
+                <instance id="453:2677" name="Linear / Like / Heart Angle" x="18" y="18" width="24" height="24" />
+              </frame>
+              <text id="453:2678" name="Health" x="0" y="64" width="60" height="16" />
+            </frame>
+            <frame id="453:2679" name="Frame 26665" x="87" y="0" width="60" height="80">
+              <frame id="453:2680" name="Frame 26661" x="0" y="0" width="60" height="60">
+                <instance id="453:2681" name="Linear / Like / Hearts" x="18" y="18" width="24" height="24" />
+              </frame>
+              <text id="453:2682" name="Top Up" x="0" y="64" width="60" height="16" />
+            </frame>
+            <frame id="453:2683" name="Frame 26661" x="158" y="0" width="60" height="80">
+              <frame id="453:2684" name="Frame 26661" x="0" y="0" width="60" height="60">
+                <instance id="453:2685" name="Linear / Transport, Parts, Service / Scooter" x="18" y="18" width="24" height="24" />
+              </frame>
+              <text id="453:2686" name="Motor" x="0" y="64" width="60" height="16" />
+            </frame>
+            <frame id="453:2687" name="Frame 26666" x="229" y="0" width="60" height="80">
+              <frame id="453:2688" name="Frame 26661" x="0" y="0" width="60" height="60">
+                <instance id="453:2689" name="Policy Type/Property 1=Linear, Property 2=Nature, Travel, Property 3=Property 38" x="18" y="18" width="24" height="24" />
+              </frame>
+              <text id="453:2690" name="Fire" x="0" y="64" width="60" height="16" />
+            </frame>
+            <frame id="453:2691" name="Frame 26667" x="300" y="0" width="60" height="80">
+              <frame id="453:2692" name="Frame 26661" x="0" y="0" width="60" height="60">
+                <instance id="453:2693" name="Linear / Arrows / Alt Arrow Left" x="42" y="18" width="24" height="24" />
+              </frame>
+              <text id="453:2694" name="See All" x="0" y="64" width="60" height="16" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="453:2695" name="Frame 26532" x="0" y="260" width="376" height="408.0000915527344">
+          <frame id="453:2701" name="Heading 2" x="0" y="0" width="376" height="28">
+            <text id="453:2702" name="Upcoming Renewals" x="16" y="0" width="344" height="28" />
+          </frame>
+          <frame id="453:2696" name="Frame 26531" x="0" y="40" width="376" height="68">
+            <instance id="453:2697" name="Button" x="15.999992370605469" y="0" width="106.66667175292969" height="68" />
+            <instance id="453:2698" name="Button" x="134.66665649414062" y="0" width="106.66667175292969" height="68" />
+            <instance id="453:2699" name="Button" x="253.3333282470703" y="0" width="106.66667175292969" height="68" />
+          </frame>
+          <frame id="453:2703" name="Frame 26569" x="0" y="120" width="376" height="288.0000915527344">
+            <instance id="453:2704" name="Client Cards" x="0" y="0" width="376" height="72.0000228881836" />
+            <instance id="453:2705" name="Client Cards" x="0" y="72" width="376" height="72.0000228881836" />
+            <instance id="453:2706" name="Client Cards" x="0" y="144" width="376" height="72.0000228881836" />
+            <instance id="453:2707" name="Client Cards" x="0" y="216.00006103515625" width="376" height="72.0000228881836" />
+          </frame>
+        </frame>
+      </frame>
+      <instance id="453:2708" name="Home Indicator" x="0" y="778" width="376" height="34" />
+      <instance id="453:2709" name="Nav Bar" x="0" y="728" width="376" height="84" />
+      <instance id="453:2710" name="Frame 26571" x="0" y="0" width="376" height="104" />
+      <frame id="453:2711" name="Frame 26552" x="0" y="104" width="376" height="56">
+        <frame id="453:2712" name="Search Field" x="16" y="8" width="344" height="40">
+          <frame id="453:2713" name="Frame" x="12" y="9" width="320" height="22">
+            <text id="453:2714" name="􀊫" x="0" y="0" width="21" height="22" />
+            <text id="453:2715" name="Search client, company or policy no." x="29" y="1" width="237" height="20" />
+          </frame>
+        </frame>
+      </frame>
+      <instance id="453:2716" name="Home Indicator" x="0" y="778" width="376" height="34" />
+    </frame>
+  </section>
+  <frame id="248:10226" name="Frame 26531" x="4577" y="822" width="344" height="84">
+    <frame id="248:10227" name="Frame 26543" x="16" y="12" width="312" height="20">
+      <text id="248:10228" name="Total Premium (25-26)" x="0" y="0" width="280" height="20" />
+      <instance id="248:10229" name="Linear / Security / Eye" x="288" y="-2" width="24" height="24" />
+    </frame>
+    <frame id="248:10230" name="Frame 26542" x="16" y="36" width="312" height="36">
+      <text id="248:10231" name="3,17,852" x="0" y="0" width="92" height="36" />
+      <instance id="248:10232" name="Badge" x="100" y="7" width="54" height="22" />
+    </frame>
+  </frame>
+  <frame id="248:6089" name="Home" x="1647" y="-853" width="376" height="812" hidden="true">
+    <frame id="294:1902" name="Frame 26620" x="0" y="384" width="376" height="316.0000915527344">
+      <instance id="299:3337" name="Client Cards" x="0" y="8" width="376" height="72.0000228881836" />
+      <frame id="295:2575" name="Client Cards" x="0" y="80.0000228881836" width="376" height="76.0000228881836">
+        <frame id="295:2576" name="Frame 26607" x="16" y="12" width="344" height="40">
+          <frame id="295:2577" name="Frame 26569" x="0" y="0" width="316" height="40">
+            <frame id="295:2578" name="Agency Logos" x="0" y="0" width="40" height="40">
+              <frame id="295:2579" name="Frame 26613" x="8" y="8" width="24" height="24">
+                <text id="295:2580" name="NS" x="0" y="0" width="24" height="24" />
+              </frame>
+            </frame>
+            <frame id="295:2581" name="Container" x="52" y="0" width="264" height="40">
+              <text id="295:2582" name="Narendra Sanghani" x="0" y="0" width="264" height="22" />
+              <frame id="295:2583" name="Frame 26610" x="0" y="24" width="264" height="16">
+                <frame id="295:2584" name="Policy Type" x="0" y="0" width="57" height="16">
+                  <instance id="295:2585" name="Linear / Like / Heart Angle" x="0" y="0" width="16" height="16" />
+                  <text id="295:2586" name="Health" x="20" y="0" width="37" height="16" />
+                </frame>
+                <frame id="295:2587" name="Frame 26611" x="65" y="6" width="4" height="4" />
+                <text id="295:2588" name="Expires 14/06/2026" x="77" y="0" width="111" height="16" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="295:2589" name="Co. Icons" x="324" y="0" width="20" height="20" />
+        </frame>
+        <line id="295:2590" name="Line 2" x="64" y="64" width="296" height="0.000025877141865748854" />
+      </frame>
+      <frame id="295:2631" name="Client Cards" x="0" y="156.0000457763672" width="376" height="76.0000228881836">
+        <frame id="295:2632" name="Frame 26607" x="16" y="12" width="344" height="40">
+          <frame id="295:2633" name="Frame 26569" x="0" y="0" width="316" height="40">
+            <frame id="295:2634" name="Agency Logos" x="0" y="0" width="40" height="40">
+              <frame id="295:2635" name="Frame 26613" x="8" y="8" width="24" height="24">
+                <text id="295:2636" name="BV" x="0" y="0" width="24" height="24" />
+              </frame>
+            </frame>
+            <frame id="295:2637" name="Container" x="52" y="0" width="264" height="40">
+              <text id="295:2638" name="Bhavana Vora" x="0" y="0" width="264" height="22" />
+              <frame id="295:2639" name="Frame 26610" x="0" y="24" width="264" height="16">
+                <frame id="295:2640" name="Policy Type" x="0" y="0" width="57" height="16">
+                  <instance id="295:2641" name="Linear / Like / Heart Angle" x="0" y="0" width="16" height="16" />
+                  <text id="295:2642" name="Health" x="20" y="0" width="37" height="16" />
+                </frame>
+                <frame id="295:2643" name="Frame 26611" x="65" y="6" width="4" height="4" />
+                <text id="295:2644" name="Expires 14/06/2026" x="77" y="0" width="111" height="16" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="295:2645" name="Co. Icons" x="324" y="0" width="20" height="20" />
+        </frame>
+        <line id="295:2646" name="Line 2" x="64" y="64" width="296" height="0.000025877141865748854" />
+      </frame>
+      <frame id="295:2659" name="Client Cards" x="0" y="232.00006103515625" width="376" height="76.0000228881836">
+        <frame id="295:2660" name="Frame 26607" x="16" y="12" width="344" height="40">
+          <frame id="295:2661" name="Frame 26569" x="0" y="0" width="316" height="40">
+            <frame id="295:2662" name="Agency Logos" x="0" y="0" width="40" height="40">
+              <frame id="295:2663" name="Frame 26613" x="8" y="8" width="24" height="24">
+                <text id="295:2664" name="AJ" x="0" y="0" width="24" height="24" />
+              </frame>
+            </frame>
+            <frame id="295:2665" name="Container" x="52" y="0" width="264" height="40">
+              <text id="295:2666" name="Anita Jahagirdar" x="0" y="0" width="264" height="22" />
+              <frame id="295:2667" name="Frame 26610" x="0" y="24" width="264" height="16">
+                <frame id="295:2668" name="Policy Type" x="0" y="0" width="57" height="16">
+                  <instance id="295:2669" name="Linear / Like / Heart Angle" x="0" y="0" width="16" height="16" />
+                  <text id="295:2670" name="Health" x="20" y="0" width="37" height="16" />
+                </frame>
+                <frame id="295:2671" name="Frame 26611" x="65" y="6" width="4" height="4" />
+                <text id="295:2672" name="Expires 14/06/2026" x="77" y="0" width="111" height="16" />
+              </frame>
+            </frame>
+          </frame>
+          <instance id="295:2673" name="Co. Icons" x="324" y="0" width="20" height="20" />
+        </frame>
+        <line id="295:2674" name="Line 2" x="64" y="64" width="296" height="0.000025877141865748854" />
+      </frame>
+    </frame>
+    <instance id="248:6137" name="Home Indicator" x="0" y="778" width="376" height="34" />
+    <instance id="248:6139" name="Frame 26571" x="0" y="0" width="376" height="104" />
+    <frame id="248:6140" name="Frame 26552" x="0" y="104" width="376" height="56">
+      <frame id="248:6141" name="Search Field" x="16" y="8" width="344" height="40">
+        <frame id="248:6142" name="Frame" x="12" y="9" width="320" height="22">
+          <text id="248:6143" name="􀊫" x="0" y="0" width="21" height="22" />
+          <text id="248:6144" name="Search client, company or policy no." x="29" y="1" width="237" height="20" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="248:6145" name="Frame 26527" x="0" y="160" width="376" height="100">
+      <instance id="248:6146" name="Frame 26531" x="16" y="8" width="106.66666412353516" height="84" />
+      <instance id="248:6147" name="Frame 26532" x="134.66665649414062" y="8" width="106.66667175292969" height="84" />
+      <instance id="248:6148" name="Frame 26530" x="253.3333282470703" y="8" width="106.66667175292969" height="84" />
+    </frame>
+    <frame id="248:6149" name="Frame 26535" x="0" y="260" width="376" height="124">
+      <frame id="248:6150" name="Frame 26531" x="16" y="0" width="344" height="84" hidden="true">
+        <frame id="248:6151" name="Frame 26543" x="16" y="12" width="312" height="20">
+          <text id="248:6152" name="Total Premium (25-26)" x="0" y="0" width="280" height="20" />
+          <instance id="248:6153" name="Linear / Security / Eye" x="288" y="-2" width="24" height="24" />
+        </frame>
+        <frame id="248:6154" name="Frame 26542" x="16" y="36" width="312" height="36">
+          <text id="248:6155" name="3,17,852" x="0" y="0" width="92" height="36" />
+          <instance id="248:6156" name="Badge" x="100" y="7" width="54" height="22" />
+        </frame>
+      </frame>
+      <frame id="248:6157" name="Frame 26532" x="16" y="8" width="344" height="108">
+        <frame id="248:6158" name="Heading 2" x="0" y="0" width="344" height="28">
+          <text id="248:6159" name="Upcoming Renewals" x="0" y="0" width="344" height="28" />
+        </frame>
+        <frame id="248:6160" name="Frame 26531" x="0" y="40" width="344" height="68">
+          <instance id="248:6161" name="Button" x="0" y="0" width="106.66667175292969" height="68" />
+          <instance id="248:6162" name="Button" x="118.66667175292969" y="0" width="106.66667175292969" height="68" />
+          <instance id="248:6163" name="Button" x="237.333251953125" y="0" width="106.66667175292969" height="68" />
+        </frame>
+      </frame>
+    </frame>
+    <instance id="248:6138" name="Nav Bar" x="0" y="728" width="376" height="84" />
+  </frame>
+  <frame id="295:2603" name="Client Cards" x="2108" y="-853" width="376" height="64" hidden="true">
+    <frame id="295:2604" name="Frame 26607" x="16" y="12" width="344" height="40">
+      <frame id="295:2605" name="Frame 26569" x="0" y="0" width="316" height="40">
+        <frame id="295:2606" name="Agency Logos" x="0" y="0" width="40" height="40">
+          <frame id="295:2607" name="Frame 26613" x="8" y="8" width="24" height="24">
+            <text id="295:2608" name="CB" x="0" y="0" width="24" height="24" />
+          </frame>
+        </frame>
+        <frame id="295:2609" name="Container" x="52" y="0" width="264" height="40">
+          <text id="295:2610" name="Chandrakant Tadoba Bamane" x="0" y="0" width="264" height="22" />
+          <frame id="295:2611" name="Frame 26610" x="0" y="24" width="264" height="16">
+            <frame id="295:2612" name="Policy Type" x="0" y="0" width="57" height="16">
+              <instance id="295:2613" name="Linear / Like / Heart Angle" x="0" y="0" width="16" height="16" />
+              <text id="295:2614" name="Health" x="20" y="0" width="37" height="16" />
+            </frame>
+            <frame id="295:2615" name="Frame 26611" x="65" y="6" width="4" height="4" />
+            <text id="295:2616" name="Expires 14/06/2026" x="77" y="0" width="111" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <instance id="295:2617" name="Co. Icons" x="324" y="0" width="20" height="20" />
+    </frame>
+  </frame>
+  <section id="157:893" name="Components" x="3127" y="-517" width="1992" height="1154">
+    <frame id="74:753" name="Status" x="338" y="490" width="97" height="196">
+      <symbol id="74:752" name="Property 1=Default" x="13" y="20" width="64" height="24" />
+      <symbol id="74:754" name="Property 1=Expired" x="20" y="64" width="57" height="24" />
+      <symbol id="74:757" name="Property 1=few days left" x="26" y="108" width="51" height="24" />
+      <symbol id="74:760" name="Property 1=Renewed" x="11" y="152" width="66" height="24" />
+    </frame>
+    <frame id="74:1039" name="Agency Logos" x="100" y="490" width="188" height="132">
+      <symbol id="74:1038" name="Property 1=Tata" x="20" y="20" width="36" height="36" />
+      <symbol id="74:1040" name="Property 1=HDFC" x="76" y="20" width="36" height="36" />
+      <symbol id="74:1064" name="Property 1=NIC" x="132" y="20" width="36" height="36" />
+      <symbol id="74:1088" name="Property 1=Care" x="20" y="76" width="36" height="36" />
+      <symbol id="74:1112" name="Property 1=Generali" x="76" y="76" width="36" height="36" />
+      <symbol id="237:3993" name="Property 1=Variant6" x="132" y="76" width="36" height="36" />
+    </frame>
+    <frame id="74:1352" name="Nav Bar" x="851" y="415" width="416" height="436">
+      <symbol id="74:1351" name="Property 1=Home" x="20" y="20" width="376" height="84" />
+      <symbol id="74:1353" name="Property 1=Clients" x="20" y="124" width="376" height="84" />
+      <symbol id="74:1379" name="Property 1=Renewals" x="20" y="228" width="376" height="84" />
+      <symbol id="74:1415" name="Property 1=Resources" x="20" y="332" width="376" height="84" />
+    </frame>
+    <frame id="91:583" name="Alert Banners" x="566" y="100" width="384" height="220">
+      <symbol id="91:582" name="Renewals=Due" x="20" y="20" width="344" height="44" />
+      <symbol id="91:584" name="Renewals=None" x="20" y="88" width="344" height="44" />
+      <symbol id="91:663" name="Renewals=Renewed" x="20" y="156" width="344" height="44" />
+    </frame>
+    <frame id="91:805" name="Frame 26531" x="1000" y="100" width="146.66665649414062" height="228">
+      <symbol id="91:804" name="Property 1=Idle" x="20" y="20" width="106.66666412353516" height="84" />
+      <symbol id="91:806" name="Property 1=Press" x="20" y="124" width="106.66666412353516" height="84" />
+    </frame>
+    <frame id="91:847" name="Frame 26532" x="1166.66650390625" y="100" width="146.6666717529297" height="228">
+      <symbol id="91:846" name="Property 1=Default" x="20" y="20" width="106.66667175292969" height="84" />
+      <symbol id="91:848" name="Property 1=Variant2" x="20" y="124" width="106.66667175292969" height="84" />
+    </frame>
+    <frame id="91:854" name="Frame 26530" x="1333.3330078125" y="100" width="146.6666717529297" height="228">
+      <symbol id="91:853" name="Property 1=Default" x="20" y="20" width="106.66667175292969" height="84" />
+      <symbol id="91:855" name="Property 1=Variant2" x="20" y="124" width="106.66667175292969" height="84" />
+    </frame>
+    <frame id="91:879" name="Button" x="1317" y="415" width="146.6666717529297" height="284">
+      <symbol id="91:878" name="Property 1=Default" x="20" y="20" width="106.66667175292969" height="68" />
+      <symbol id="91:880" name="Property 1=Pressed" x="20" y="108" width="106.66667175292969" height="68" />
+      <symbol id="91:883" name="Property 1=Clicked" x="20" y="196" width="106.66667175292969" height="68" />
+    </frame>
+    <frame id="105:2294" name="More" x="338" y="792" width="376" height="200">
+      <frame id="105:2295" name="Frame 10329" x="12" y="8" width="352" height="160">
+        <frame id="105:2296" name="Frame 2547" x="158" y="0" width="36" height="4" />
+        <frame id="105:2297" name="Frame 10555" x="0" y="24" width="352" height="136">
+          <text id="105:2298" name="More" x="0" y="0" width="344" height="24" />
+          <frame id="105:2414" name="Frame 26576" x="0" y="36" width="352" height="100">
+            <frame id="105:2374" name="Frame 26559" x="20" y="0" width="60" height="100">
+              <frame id="105:2375" name="Frame 26554" x="0" y="0" width="60" height="60">
+                <instance id="105:2415" name="Linear / Security / Eye" x="16" y="16" width="28" height="28" />
+              </frame>
+              <text id="105:2377" name="View Details" x="0" y="68" width="60" height="32" />
+            </frame>
+            <frame id="105:2378" name="Frame 26560" x="104" y="0" width="60" height="100">
+              <frame id="105:2379" name="Frame 26555" x="0" y="0" width="60" height="60">
+                <symbol id="371:1681" name="Linear / Time / History 2" x="16" y="16" width="28" height="28" />
+              </frame>
+              <text id="105:2381" name="Set Reminder" x="0" y="68" width="60" height="32" />
+            </frame>
+            <frame id="371:1675" name="Frame 26568" x="188" y="0" width="60" height="100">
+              <frame id="371:1676" name="Frame 26557" x="0" y="0" width="60" height="60">
+                <instance id="371:1677" name="Linear / Messages, Conversation / Forward" x="16" y="16" width="28" height="28" />
+              </frame>
+              <text id="371:1678" name="Share Details" x="0" y="68" width="60" height="32" />
+            </frame>
+            <frame id="105:2382" name="Frame 26561" x="272" y="0" width="60" height="100">
+              <frame id="105:2383" name="Frame 26545" x="0" y="0" width="60" height="60">
+                <symbol id="105:2428" name="Linear / Essentional, UI / Trash Bin Minimalistic 2 " x="16" y="16" width="28" height="28" />
+              </frame>
+              <text id="105:2385" name="Delete Record" x="0" y="68" width="60" height="32" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="184:1077" name="Pills" x="100" y="650" width="156" height="192">
+      <symbol id="184:1076" name="Property 1=Default" x="20" y="20" width="114" height="40" />
+      <symbol id="184:1106" name="Property 1=Variant2" x="20" y="80" width="104" height="36" />
+      <symbol id="184:1134" name="Property 1=Variant3" x="20" y="136" width="87" height="32" />
+    </frame>
+    <frame id="202:2659" name="Frame 26534" x="1317" y="876" width="416" height="268">
+      <symbol id="184:1468" name="Property 1=Default" x="20" y="20" width="376" height="104" />
+      <symbol id="202:2660" name="Property 1=Variant2" x="20" y="144" width="376" height="104" />
+    </frame>
+    <frame id="237:1678" name="Co. Icons" x="100" y="892" width="140" height="100">
+      <symbol id="237:1677" name="Property 1=HDFC" x="20" y="20" width="20" height="20" />
+      <symbol id="237:1679" name="Property 1=TATA" x="60" y="20" width="20" height="20" />
+      <symbol id="237:1686" name="Property 1=NIC" x="100" y="20" width="20" height="20" />
+      <symbol id="237:1713" name="Property 1=Generali" x="20" y="60" width="20" height="20" />
+      <symbol id="237:1727" name="Property 1=Care" x="60" y="60" width="20" height="20" />
+      <symbol id="237:1741" name="Property 1=Bajaj" x="100" y="60" width="20" height="20" />
+    </frame>
+    <instance id="314:2552" name="gmail" x="538" y="338" width="24" height="24" />
+    <frame id="248:9843" name="Client Cards" x="100" y="100" width="416" height="326.0000305175781">
+      <symbol id="248:9842" name="Card Type=Renewal" x="20" y="20" width="376" height="72.0000228881836" />
+      <symbol id="314:2301" name="Card Type=Client" x="20" y="234" width="376" height="72.0000228881836" />
+      <symbol id="282:1483" name="Card Type=Variant2" x="20" y="122" width="376" height="82" />
+    </frame>
+    <frame id="314:2670" name="whatsapp" x="566" y="338" width="24" height="24" />
+    <frame id="325:3825" name="Status" x="1524" y="100" width="368" height="156">
+      <symbol id="325:3824" name="Property 1=Default" x="20" y="20" width="328" height="48" />
+      <symbol id="325:3826" name="Property 1=Variant2" x="20" y="88" width="328" height="48" />
+    </frame>
+    <frame id="330:3888" name="Clients Filter" x="1514" y="415" width="376" height="400">
+      <frame id="330:3889" name="Frame 10329" x="16" y="16" width="344" height="352">
+        <frame id="330:3891" name="Frame 10555" x="0" y="0" width="344" height="352">
+          <frame id="330:3892" name="Frame 26579" x="0" y="0" width="344" height="36">
+            <text id="330:3893" name="More Filters" x="125" y="6" width="94" height="24" />
+            <frame id="330:3926" name="Frame 26591" x="271" y="0" width="73" height="36">
+              <text id="330:3927" name="Clear All" x="10" y="8" width="53" height="20" />
+            </frame>
+            <frame id="330:3935" name="Frame 26617" x="0" y="0" width="36" height="36">
+              <frame id="330:3940" name="Linear / Essentional, UI / Close Circle" x="8" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <frame id="330:3896" name="Frame 26583" x="0" y="60" width="344" height="72">
+            <frame id="330:3897" name="Frame 26578" x="0" y="0" width="344" height="72">
+              <text id="330:3898" name="DATE" x="0" y="0" width="344" height="20" />
+              <frame id="330:3899" name="Co. filters" x="0" y="32" width="344" height="40">
+                <frame id="330:3900" name="TATA" x="0" y="0" width="94" height="40">
+                  <text id="330:3901" name="FY 25-26" x="16" y="10" width="62" height="20" />
+                </frame>
+                <frame id="330:3902" name="TATA" x="106" y="0" width="94" height="40">
+                  <text id="330:3903" name="FY 24-25" x="16" y="10" width="62" height="20" />
+                </frame>
+                <frame id="330:3904" name="TATA" x="212" y="0" width="84" height="40">
+                  <text id="330:3905" name="Custom" x="16" y="10" width="52" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="330:3906" name="Frame 26578" x="0" y="156" width="344" height="124">
+            <text id="330:3907" name="SORT" x="0" y="0" width="344" height="20" />
+            <frame id="330:3908" name="Co. filters" x="0" y="32" width="344" height="92">
+              <frame id="330:3909" name="TATA" x="0" y="0" width="166" height="40">
+                <text id="330:3910" name="Client Name (A-Z)" x="13.5" y="10" width="119" height="20" />
+                <instance id="330:3911" name="Linear / Arrows / Arrow Down " x="136.5" y="12" width="16" height="16" />
+              </frame>
+              <frame id="330:3912" name="TATA" x="178" y="0" width="166" height="40">
+                <text id="330:3913" name="Client Name Z-A" x="18.5" y="10" width="109" height="20" />
+                <instance id="330:3914" name="Linear / Arrows / Arrow Up" x="131.5" y="12" width="16" height="16" />
+              </frame>
+              <frame id="330:3915" name="TATA" x="0" y="52" width="166" height="40">
+                <text id="330:3916" name="Policy (Latest)" x="35.5" y="10" width="95" height="20" />
+              </frame>
+              <frame id="330:3917" name="TATA" x="178" y="52" width="166" height="40">
+                <text id="330:3918" name="Policy (Oldest)" x="34.5" y="10" width="97" height="20" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="330:3919" name="Status" x="0" y="304" width="344" height="48">
+            <frame id="330:3920" name="Frame 26554" x="16" y="12" width="312" height="24">
+              <text id="330:3921" name="Apply" x="134" y="0" width="44" height="24" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="74:785" name="Policy Type" x="566" y="490" width="235" height="272">
+      <symbol id="74:784" name="Property 1=Health" x="20" y="20" width="57" height="16" />
+      <symbol id="74:786" name="Property 1=Motor" x="20" y="56" width="54" height="16" />
+      <symbol id="74:933" name="Property 1=Travel" x="20" y="92" width="54" height="16" />
+      <symbol id="74:951" name="Property 1=Warehouse" x="20" y="128" width="84" height="16" />
+      <symbol id="74:979" name="Property 1=Home" x="20" y="164" width="54" height="16" />
+      <symbol id="74:997" name="Property 1=Fire" x="20" y="200" width="42" height="16" />
+      <symbol id="266:1844" name="Property 1=Top up" x="20" y="236" width="102" height="16" />
+    </frame>
+  </section>
+  <section id="191:1039" name="Popups" x="3127" y="822" width="714" height="744">
+    <frame id="184:1781" name="Month filter" x="100" y="100" width="160" height="544">
+      <frame id="184:1846" name="Frame 26547" x="0" y="4" width="160" height="36">
+        <instance id="184:1847" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1848" name="Container" x="40" y="8" width="108" height="20">
+          <text id="184:1849" name="January" x="0" y="0" width="108" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1782" name="Frame 26546" x="0" y="40" width="160" height="36">
+        <instance id="184:1842" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1785" name="Container" x="40" y="8" width="59" height="20">
+          <text id="184:1786" name="February" x="0" y="0" width="59" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1852" name="Frame 26548" x="0" y="76" width="160" height="36">
+        <instance id="184:1853" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1854" name="Container" x="40" y="8" width="41" height="20">
+          <text id="184:1855" name="March" x="0" y="0" width="41" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1859" name="Frame 26549" x="0" y="112" width="160" height="36">
+        <instance id="184:1860" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1861" name="Container" x="40" y="8" width="30" height="20">
+          <text id="184:1862" name="April" x="0" y="0" width="30" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1866" name="Frame 26550" x="0" y="148" width="160" height="36">
+        <instance id="184:1867" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1868" name="Container" x="40" y="8" width="28" height="20">
+          <text id="184:1869" name="May" x="0" y="0" width="28" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1873" name="Frame 26551" x="0" y="184" width="160" height="36">
+        <instance id="184:1874" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1875" name="Container" x="40" y="8" width="32" height="20">
+          <text id="184:1876" name="June" x="0" y="0" width="32" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1880" name="Frame 26552" x="0" y="220" width="160" height="36">
+        <instance id="184:1881" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1882" name="Container" x="40" y="8" width="27" height="20">
+          <text id="184:1883" name="July" x="0" y="0" width="27" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1887" name="Frame 26553" x="0" y="256" width="160" height="36">
+        <instance id="184:1888" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1889" name="Container" x="40" y="8" width="46" height="20">
+          <text id="184:1890" name="August" x="0" y="0" width="46" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1894" name="Frame 26554" x="0" y="292" width="160" height="36">
+        <instance id="184:1895" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1896" name="Container" x="40" y="8" width="72" height="20">
+          <text id="184:1897" name="September" x="0" y="0" width="72" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1901" name="Frame 26555" x="0" y="328" width="160" height="36">
+        <instance id="184:1902" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1903" name="Container" x="40" y="8" width="54" height="20">
+          <text id="184:1904" name="October" x="0" y="0" width="54" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1908" name="Frame 26556" x="0" y="364" width="160" height="36">
+        <instance id="184:1909" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1910" name="Container" x="40" y="8" width="68" height="20">
+          <text id="184:1911" name="November" x="0" y="0" width="68" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1915" name="Frame 26557" x="0" y="400" width="160" height="36">
+        <instance id="184:1916" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1917" name="Container" x="40" y="8" width="68" height="20">
+          <text id="184:1918" name="December" x="0" y="0" width="68" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1932" name="Frame 26587" x="0" y="436" width="160" height="32">
+        <text id="184:1933" name="FINANCIAL YEAR" x="16" y="8" width="128" height="16" />
+      </frame>
+      <frame id="184:1934" name="Frame 26588" x="0" y="468" width="160" height="36">
+        <instance id="184:1935" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1936" name="Container" x="40" y="8" width="66" height="20">
+          <text id="184:1937" name="F.Y. 25-26" x="0" y="0" width="66" height="20" />
+        </frame>
+      </frame>
+      <frame id="184:1940" name="Frame 26589" x="0" y="504" width="160" height="36">
+        <instance id="184:1941" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="184:1942" name="Container" x="40" y="8" width="66" height="20">
+          <text id="184:1943" name="F.Y. 24-25" x="0" y="0" width="66" height="20" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="371:1854" name="Sort" x="292" y="100" width="171" height="152">
+      <frame id="371:1891" name="Frame 26554" x="0" y="4" width="171" height="36">
+        <instance id="371:1892" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="371:1893" name="Container" x="40" y="8" width="119" height="20">
+          <text id="371:1894" name="Client Name (A-Z)" x="0" y="0" width="119" height="20" />
+        </frame>
+      </frame>
+      <frame id="371:1895" name="Frame 26555" x="0" y="40" width="171" height="36">
+        <instance id="371:1896" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="371:1897" name="Container" x="40" y="8" width="119" height="20">
+          <text id="371:1898" name="Client Name (Z-A)" x="0" y="0" width="119" height="20" />
+        </frame>
+      </frame>
+      <frame id="371:1899" name="Frame 26552" x="0" y="76" width="171" height="36">
+        <instance id="371:1900" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="371:1901" name="Container" x="40" y="8" width="94" height="20">
+          <text id="371:1902" name="Policy (Latest)" x="0" y="0" width="94" height="20" />
+        </frame>
+      </frame>
+      <frame id="371:1903" name="Frame 26553" x="0" y="112" width="171" height="36">
+        <instance id="371:1904" name="Checkbox" x="12" y="8" width="20" height="20" />
+        <frame id="371:1905" name="Container" x="40" y="8" width="96" height="20">
+          <text id="371:1906" name="Policy (Oldest)" x="0" y="0" width="96" height="20" />
+        </frame>
+      </frame>
+    </frame>
+  </section>
+  <section id="195:1087" name="Bottomsheet" x="3921" y="822" width="576" height="604">
+    <frame id="184:893" name="Clients Filter" x="100" y="100" width="376" height="404">
+      <frame id="184:894" name="Frame 10329" x="16" y="8" width="344" height="364">
+        <frame id="184:895" name="Frame 2547" x="154" y="0" width="36" height="4" />
+        <frame id="184:896" name="Frame 10555" x="0" y="24" width="344" height="340">
+          <frame id="184:1027" name="Frame 26579" x="0" y="0" width="344" height="24">
+            <text id="184:897" name="More Filters" x="123" y="0" width="98" height="24" />
+            <frame id="195:1083" name="Frame 26590" x="275" y="-2" width="69" height="28">
+              <text id="184:1025" name="Clear All" x="8" y="4" width="53" height="20" />
+            </frame>
+          </frame>
+          <frame id="184:1631" name="Frame 26583" x="0" y="48" width="344" height="72">
+            <frame id="184:927" name="Frame 26578" x="0" y="0" width="344" height="72">
+              <text id="184:928" name="DATE" x="0" y="0" width="344" height="20" />
+              <frame id="184:929" name="Co. filters" x="0" y="32" width="344" height="40">
+                <frame id="184:930" name="TATA" x="0" y="0" width="94" height="40">
+                  <text id="184:957" name="FY 25-26" x="16" y="10" width="62" height="20" />
+                </frame>
+                <frame id="184:1005" name="TATA" x="106" y="0" width="94" height="40">
+                  <text id="184:1006" name="FY 24-25" x="16" y="10" width="62" height="20" />
+                </frame>
+                <frame id="184:1022" name="TATA" x="212" y="0" width="84" height="40">
+                  <text id="184:1023" name="Custom" x="16" y="10" width="52" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="195:1068" name="Frame 26578" x="0" y="144" width="344" height="124">
+            <text id="195:1069" name="SORT" x="0" y="0" width="344" height="20" />
+            <frame id="195:1070" name="Co. filters" x="0" y="32" width="344" height="92">
+              <frame id="195:1071" name="TATA" x="0" y="0" width="166" height="40">
+                <text id="195:1072" name="Client Name (A-Z)" x="13.5" y="10" width="119" height="20" />
+                <symbol id="195:1078" name="Linear / Arrows / Arrow Down " x="136.5" y="12" width="16" height="16" />
+              </frame>
+              <frame id="195:1073" name="TATA" x="178" y="0" width="166" height="40">
+                <text id="195:1074" name="Client Name Z-A" x="18.5" y="10" width="109" height="20" />
+                <symbol id="195:1080" name="Linear / Arrows / Arrow Up" x="131.5" y="12" width="16" height="16" />
+              </frame>
+              <frame id="195:1075" name="TATA" x="0" y="52" width="166" height="40">
+                <text id="195:1076" name="Policy (Latest)" x="35.5" y="10" width="95" height="20" />
+              </frame>
+              <frame id="195:1084" name="TATA" x="178" y="52" width="166" height="40">
+                <text id="195:1085" name="Policy (Oldest)" x="34.5" y="10" width="97" height="20" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="184:1011" name="Status" x="0" y="292" width="344" height="48">
+            <frame id="184:1012" name="Frame 26554" x="16" y="12" width="312" height="24">
+              <text id="184:1013" name="Apply" x="134" y="0" width="44" height="24" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </section>
+  <rounded-rectangle id="210:1547" name="Page 2" x="-1993" y="1900" width="2897" height="4096" hidden="true" />
+  <rounded-rectangle id="210:1548" name="Page 1" x="-5074" y="1900" width="2897" height="4096" hidden="true" />
+  <frame id="220:1557" name="2" x="-2063" y="6975" width="1654" height="2339" hidden="true">
+    <rounded-rectangle id="220:1547" name="PKH - SI Enhancement (2)-2 1" x="0" y="0" width="1654" height="2339" />
+    <rounded-rectangle id="220:1554" name="WhatsApp Image 2026-07-08 at 5.15.33 PM (1) 1" x="1271" y="1559" width="181.85416029703106" height="87.00000031970376" />
+  </frame>
+  <frame id="220:1556" name="1" x="-3817" y="6975" width="1654" height="2339" hidden="true">
+    <rounded-rectangle id="220:1548" name="PKH - SI Enhancement (2)-1 1" x="0" y="0" width="1654" height="2339" />
+  </frame>
+  <rounded-rectangle id="237:5840" name="image 1" x="1327" y="-884" width="320" height="298" hidden="true" />
+  <section id="346:2562" name="Clients" x="3127" y="3088" width="1488" height="1012">
+    <frame id="74:172" name="Clients" x="100" y="100" width="376" height="812">
+      <instance id="74:173" name="Home Indicator" x="0" y="778" width="376" height="34" />
+      <instance id="74:1466" name="Nav Bar" x="0" y="728" width="376" height="84" />
+      <instance id="184:1469" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="184:1373" name="Frame 26553" x="0" y="104" width="376" height="56">
+        <frame id="184:1374" name="Search Field" x="16" y="8" width="294" height="40">
+          <frame id="184:1375" name="Frame" x="12" y="9" width="270" height="22">
+            <text id="184:1376" name="􀊫" x="0" y="0" width="21" height="22" />
+            <text id="184:1377" name="Search client, company or policy no." x="29" y="1" width="237" height="20" />
+          </frame>
+        </frame>
+        <frame id="202:1618" name="Frame 26565" x="320" y="8" width="40" height="40">
+          <frame id="202:1624" name="Linear / Essentional, UI / Filter" x="8" y="8" width="24" height="24" />
+        </frame>
+      </frame>
+      <frame id="184:1749" name="Frame 26585" x="0" y="160" width="376" height="52">
+        <frame id="184:1687" name="Pills" x="16" y="8" width="92" height="36">
+          <frame id="184:1688" name="TATA-AIG-Logo-Vector_logoshape.com 1" x="12" y="8" width="20" height="20" hidden="true" />
+          <text id="184:1714" name="Month" x="12" y="8" width="42" height="20" />
+          <symbol id="184:1715" name="Linear / Arrows / Alt Arrow Down" x="60" y="8" width="20" height="20" />
+        </frame>
+        <frame id="184:1719" name="Pills" x="120" y="8" width="98" height="36">
+          <frame id="184:1720" name="TATA-AIG-Logo-Vector_logoshape.com 1" x="12" y="8" width="20" height="20" hidden="true" />
+          <text id="184:1746" name="Sort By" x="12" y="8" width="48" height="20" />
+          <instance id="184:1747" name="Linear / Arrows / Alt Arrow Down" x="66" y="8" width="20" height="20" />
+        </frame>
+      </frame>
+      <frame id="355:1606" name="Frame 26631" x="0" y="220" width="376" height="324.0000915527344">
+        <frame id="355:1603" name="Button" x="0" y="0" width="376" height="36">
+          <text id="355:1604" name="January, 2026" x="16" y="8" width="327" height="20" />
+          <text id="355:1605" name="3" x="351" y="8" width="9" height="20" />
+        </frame>
+        <frame id="306:1146" name="Frame 26569" x="0" y="36" width="376" height="288.0000915527344">
+          <frame id="355:1420" name="Client Cards" x="0" y="0" width="376" height="72.0000228881836">
+            <frame id="355:1421" name="Frame 26569" x="16" y="16" width="344" height="40">
+              <frame id="355:1422" name="Agency Logos" x="0" y="0" width="40" height="40">
+                <frame id="355:1423" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="355:1424" name="CB" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="355:1425" name="Container" x="52" y="0" width="244" height="40">
+                <text id="355:1426" name="Chandrakant Tadoba Bamane" x="0" y="0" width="244" height="22" />
+                <frame id="355:1427" name="Frame 26610" x="0" y="24" width="244" height="16">
+                  <text id="355:1428" name="4 policies" x="0" y="0" width="55" height="16" />
+                  <frame id="355:1429" name="Frame 26611" x="63" y="6" width="4" height="4" />
+                  <text id="355:1430" name="99204 56789" x="75" y="0" width="79" height="16" />
+                </frame>
+              </frame>
+              <frame id="355:1419" name="Frame 26630" x="308" y="2" width="36" height="36">
+                <instance id="355:1416" name="Linear / Call / Phone Rounded" x="8" y="8" width="20" height="20" />
+              </frame>
+            </frame>
+            <line id="355:1431" name="Line 2" x="68" y="72.0000228881836" width="292" height="0.000025527452635287773" />
+          </frame>
+          <frame id="355:1459" name="Client Cards" x="0" y="72.0000228881836" width="376" height="72.0000228881836">
+            <frame id="355:1460" name="Frame 26569" x="16" y="16" width="344" height="40">
+              <frame id="355:1461" name="Agency Logos" x="0" y="0" width="40" height="40">
+                <frame id="355:1462" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="355:1463" name="EU" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="355:1464" name="Container" x="52" y="0" width="244" height="40">
+                <text id="355:1465" name="Eknath Ulvekar" x="0" y="0" width="244" height="22" />
+                <frame id="355:1466" name="Frame 26610" x="0" y="24" width="244" height="16">
+                  <text id="355:1467" name="4 policies" x="0" y="0" width="55" height="16" />
+                  <frame id="355:1468" name="Frame 26611" x="63" y="6" width="4" height="4" />
+                  <text id="355:1469" name="99204 56789" x="75" y="0" width="79" height="16" />
+                </frame>
+              </frame>
+              <frame id="355:1474" name="Frame 26630" x="308" y="2" width="36" height="36">
+                <instance id="355:1475" name="Linear / Call / Phone Rounded" x="8" y="8" width="20" height="20" />
+              </frame>
+            </frame>
+            <line id="355:1470" name="Line 2" x="68" y="72.0000228881836" width="292" height="0.000025527452635287773" />
+          </frame>
+          <frame id="355:1435" name="Client Cards" x="0" y="144.0000457763672" width="376" height="72.0000228881836">
+            <frame id="355:1436" name="Frame 26569" x="16" y="16" width="344" height="40">
+              <frame id="355:1437" name="Agency Logos" x="0" y="0" width="40" height="40">
+                <frame id="355:1438" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="355:1439" name="NS" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="355:1440" name="Container" x="52" y="0" width="244" height="40">
+                <text id="355:1441" name="Narendra Sanghani" x="0" y="0" width="244" height="22" />
+                <frame id="355:1442" name="Frame 26610" x="0" y="24" width="244" height="16">
+                  <text id="355:1443" name="4 policies" x="0" y="0" width="55" height="16" />
+                  <frame id="355:1444" name="Frame 26611" x="63" y="6" width="4" height="4" />
+                  <text id="355:1445" name="99204 56789" x="75" y="0" width="79" height="16" />
+                </frame>
+              </frame>
+              <frame id="355:1477" name="Frame 26630" x="308" y="2" width="36" height="36">
+                <instance id="355:1478" name="Linear / Call / Phone Rounded" x="8" y="8" width="20" height="20" />
+              </frame>
+            </frame>
+            <line id="355:1446" name="Line 2" x="68" y="72.0000228881836" width="292" height="0.000025527452635287773" />
+          </frame>
+          <frame id="355:1447" name="Client Cards" x="0" y="216.00006103515625" width="376" height="72.0000228881836">
+            <frame id="355:1448" name="Frame 26569" x="16" y="16" width="344" height="40">
+              <frame id="355:1449" name="Agency Logos" x="0" y="0" width="40" height="40">
+                <frame id="355:1450" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="355:1451" name="SA" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="355:1452" name="Container" x="52" y="0" width="244" height="40">
+                <text id="355:1453" name="Shubh Asha" x="0" y="0" width="244" height="22" />
+                <frame id="355:1454" name="Frame 26610" x="0" y="24" width="244" height="16">
+                  <text id="355:1455" name="4 policies" x="0" y="0" width="55" height="16" />
+                  <frame id="355:1456" name="Frame 26611" x="63" y="6" width="4" height="4" />
+                  <text id="355:1457" name="99204 56789" x="75" y="0" width="79" height="16" />
+                </frame>
+              </frame>
+              <frame id="355:1471" name="Frame 26630" x="308" y="2" width="36" height="36">
+                <instance id="355:1472" name="Linear / Call / Phone Rounded" x="8" y="8" width="20" height="20" />
+              </frame>
+            </frame>
+            <line id="355:1458" name="Line 2" x="68" y="72.0000228881836" width="292" height="0.000025527452635287773" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="407:3104" name="Status" x="304" y="656" width="48" height="48">
+        <frame id="407:3113" name="Linear / Essentional, UI / Add Circle" x="0" y="0" width="48" height="48" />
+      </frame>
+      <instance id="416:3327" name="Home Indicator" x="0" y="778" width="376" height="34" />
+    </frame>
+    <frame id="349:2640" name="Client Details" x="556" y="100" width="376" height="812">
+      <instance id="349:2641" name="Home Indicator" x="0" y="778" width="376" height="34" />
+      <instance id="349:2642" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="349:2643" name="Frame 26626" x="16" y="120" width="344" height="508.0000305175781">
+        <frame id="349:2644" name="Frame 26625" x="0" y="0" width="344" height="124">
+          <frame id="349:2645" name="Agency Logos" x="132" y="0" width="80" height="80">
+            <text id="349:2646" name="CB" x="16" y="20" width="48" height="40" />
+          </frame>
+          <text id="349:2647" name="Chandrakant Tadoba Bamane" x="0" y="92" width="344" height="32" />
+        </frame>
+        <frame id="349:2648" name="Frame 26623" x="0" y="140" width="344" height="64">
+          <frame id="349:2649" name="Frame 26530" x="0" y="0" width="106.66667175292969" height="64">
+            <instance id="349:2650" name="Linear / Call / Phone Rounded" x="16" y="12" width="20" height="20" />
+            <text id="349:2651" name="Call Client" x="16" y="36" width="74.66667175292969" height="16" />
+          </frame>
+          <frame id="349:2652" name="Frame 26531" x="118.66667175292969" y="0" width="106.66667175292969" height="64">
+            <frame id="349:2653" name="whatsapp" x="16" y="12" width="20" height="20" />
+            <text id="349:2657" name="WhatsApp" x="16" y="36" width="74.66667175292969" height="16" />
+          </frame>
+          <frame id="349:2658" name="Frame 26532" x="237.33334350585938" y="0" width="106.66667175292969" height="64">
+            <instance id="349:2659" name="Linear / School / Diploma Verified" x="16" y="12" width="20" height="20" />
+            <text id="349:2660" name="Documents" x="16" y="36" width="74.66667175292969" height="16" />
+          </frame>
+        </frame>
+        <frame id="349:2661" name="Frame 26628" x="0" y="220" width="344" height="288.0000305175781">
+          <frame id="349:2662" name="Button" x="0" y="0" width="344" height="36">
+            <text id="349:2663" name="Policies" x="12" y="8" width="303" height="20" />
+            <text id="349:2664" name="3" x="323" y="8" width="9" height="20" />
+          </frame>
+          <frame id="349:2665" name="Client Cards" x="0" y="36" width="344" height="72">
+            <frame id="349:2666" name="Frame 26608" x="16" y="16" width="312" height="40">
+              <instance id="349:2667" name="Co. Icons" x="0" y="10" width="20" height="20" />
+              <frame id="349:2668" name="Frame 26569" x="32" y="0" width="232" height="40">
+                <frame id="349:2669" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                  <frame id="349:2670" name="Frame 26613" x="8" y="8" width="24" height="24">
+                    <text id="349:2671" name="CB" x="0" y="0" width="24" height="24" />
+                  </frame>
+                </frame>
+                <frame id="349:2672" name="Container" x="0" y="0" width="232" height="40">
+                  <text id="349:2673" name="Care Supreme" x="0" y="0" width="232" height="22" />
+                  <frame id="349:2674" name="Frame 26610" x="0" y="24" width="232" height="16">
+                    <instance id="349:2675" name="Policy Type" x="0" y="0" width="57" height="16" />
+                    <frame id="349:2676" name="Frame 26611" x="65" y="6" width="4" height="4" />
+                    <text id="349:2677" name="Expiry on 18/03/27" x="77" y="0" width="106" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="355:1678" name="Frame 26630" x="276" y="2" width="36" height="36">
+                <instance id="355:1682" name="Linear / Arrows Action / Download Minimalistic" x="8" y="8" width="20" height="20" />
+              </frame>
+            </frame>
+            <line id="349:2679" name="Line 2" x="44" y="72" width="284" height="0.000024828068490023725" />
+          </frame>
+          <frame id="349:2680" name="Client Cards" x="0" y="108" width="344" height="72">
+            <frame id="349:2681" name="Frame 26608" x="16" y="16" width="312" height="40">
+              <instance id="349:2682" name="Co. Icons" x="0" y="10" width="20" height="20" />
+              <frame id="349:2683" name="Frame 26569" x="32" y="0" width="232" height="40">
+                <frame id="349:2684" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                  <frame id="349:2685" name="Frame 26613" x="8" y="8" width="24" height="24">
+                    <text id="349:2686" name="CB" x="0" y="0" width="24" height="24" />
+                  </frame>
+                </frame>
+                <frame id="349:2687" name="Container" x="0" y="0" width="232" height="40">
+                  <text id="349:2688" name="Medisure Super Top Up" x="0" y="0" width="232" height="22" />
+                  <frame id="349:2689" name="Frame 26610" x="0" y="24" width="232" height="16">
+                    <instance id="349:2690" name="Policy Type" x="0" y="0" width="102" height="16" />
+                    <frame id="349:2691" name="Frame 26611" x="110" y="6" width="4" height="4" />
+                    <text id="349:2692" name="Expiry on 18/03/27" x="122" y="0" width="106" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="355:1686" name="Frame 26630" x="276" y="2" width="36" height="36">
+                <instance id="355:1687" name="Linear / Arrows Action / Download Minimalistic" x="8" y="8" width="20" height="20" />
+              </frame>
+            </frame>
+            <line id="349:2694" name="Line 2" x="44" y="72" width="284" height="0.000024828068490023725" />
+          </frame>
+          <frame id="349:2695" name="Client Cards" x="0" y="180" width="344" height="72.0000228881836">
+            <frame id="349:2696" name="Frame 26608" x="16" y="16" width="312" height="40">
+              <instance id="349:2697" name="Co. Icons" x="0" y="10" width="20" height="20" />
+              <frame id="349:2698" name="Frame 26569" x="32" y="0" width="232" height="40">
+                <frame id="349:2699" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                  <frame id="349:2700" name="Frame 26613" x="8" y="8" width="24" height="24">
+                    <text id="349:2701" name="CB" x="0" y="0" width="24" height="24" />
+                  </frame>
+                </frame>
+                <frame id="349:2702" name="Container" x="0" y="0" width="232" height="40">
+                  <text id="349:2703" name="Comprehensive Motor Policy" x="0" y="0" width="232" height="22" />
+                  <frame id="349:2704" name="Frame 26610" x="0" y="24" width="232" height="16">
+                    <instance id="349:2705" name="Policy Type" x="0" y="0" width="54" height="16" />
+                    <frame id="349:2706" name="Frame 26611" x="62" y="6" width="4" height="4" />
+                    <text id="349:2707" name="Expiry on 18/03/27" x="74" y="0" width="106" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="355:1691" name="Frame 26630" x="276" y="2" width="36" height="36">
+                <instance id="355:1692" name="Linear / Arrows Action / Download Minimalistic" x="8" y="8" width="20" height="20" />
+              </frame>
+            </frame>
+            <line id="349:2709" name="Line 2" x="44" y="72" width="284" height="0.000024828068490023725" />
+          </frame>
+          <frame id="349:2710" name="Status" x="0" y="252.00003051757812" width="344" height="36">
+            <frame id="349:2711" name="Frame 26554" x="16" y="8" width="312" height="20">
+              <frame id="349:2712" name="Linear / Essentional, UI / Add Circle" x="94.5" y="0" width="20" height="20" />
+              <text id="349:2714" name="Add New Policy" x="118.5" y="0" width="99" height="20" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="349:2715" name="Frame 26590" x="311" y="58" width="49" height="32">
+        <text id="349:2716" name="Edit" x="12" y="6" width="25" height="20" />
+      </frame>
+    </frame>
+    <frame id="361:2809" name="Add Client" x="1012" y="100" width="376" height="812">
+      <frame id="361:3287" name="Frame 26637" x="16" y="120" width="344" height="524">
+        <frame id="361:3267" name="Frame 9697" x="0" y="0" width="344" height="128">
+          <frame id="361:3268" name="Frame 10028" x="16" y="16" width="312" height="96">
+            <symbol id="361:3281" name="Linear / Arrows Action / Upload Minimalistic" x="140" y="0" width="32" height="32" />
+            <frame id="361:3280" name="Frame 26635" x="0" y="40" width="312" height="56">
+              <text id="361:3270" name="Upload Document &amp; Extract Details" x="0" y="0" width="312" height="20" />
+              <text id="361:3278" name="Upload Document and it extracts policy details and automatically fills the client details" x="0" y="24" width="312" height="32" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="361:2993" name="Frame 26634" x="0" y="144" width="344" height="700">
+          <instance id="361:2994" name="Input Fields" x="0" y="0" width="344" height="72" />
+          <instance id="361:2995" name="Input Fields" x="0" y="96" width="344" height="72" />
+          <frame id="361:2996" name="Frame 26578" x="0" y="192" width="344" height="176">
+            <text id="361:2997" name="Policy Type*" x="0" y="0" width="344" height="20" />
+            <frame id="361:2998" name="Co. filters" x="0" y="32" width="344" height="144">
+              <frame id="361:3009" name="TATA" x="0" y="0" width="81" height="40">
+                <frame id="371:1686" name="Policy Type" x="16" y="10" width="49" height="20">
+                  <instance id="371:1687" name="Policy Type/Property 1=Linear, Property 2=Nature, Travel, Property 3=Property 38" x="0" y="0" width="20" height="20" />
+                  <text id="371:1688" name="Fire" x="24" y="0" width="25" height="20" />
+                </frame>
+              </frame>
+              <frame id="361:3005" name="TATA" x="93" y="0" width="95" height="40">
+                <frame id="371:1700" name="Policy Type" x="16" y="10" width="63" height="20">
+                  <instance id="371:1701" name="Policy Type/Property 1=Linear, Property 2=Building, Infrastructure, Property 3=Property 38" x="0" y="0" width="20" height="20" />
+                  <text id="371:1702" name="Home" x="24" y="0" width="39" height="20" />
+                </frame>
+              </frame>
+              <frame id="361:2999" name="TATA" x="200" y="0" width="99" height="40">
+                <frame id="371:1724" name="Policy Type" x="16" y="10" width="67" height="20">
+                  <instance id="371:1725" name="Linear / Like / Heart Angle" x="0" y="0" width="20" height="20" />
+                  <text id="371:1726" name="Health" x="24" y="0" width="43" height="20" />
+                </frame>
+              </frame>
+              <frame id="361:3001" name="TATA" x="0" y="52" width="151" height="40">
+                <frame id="371:1719" name="Policy Type" x="16" y="10" width="119" height="20">
+                  <instance id="371:1720" name="Linear / Like / Hearts" x="0" y="0" width="20" height="20" />
+                  <text id="371:1721" name="Health Top-up" x="24" y="0" width="95" height="20" />
+                </frame>
+              </frame>
+              <frame id="361:3003" name="TATA" x="163" y="52" width="96" height="40">
+                <frame id="371:1728" name="Policy Type" x="16" y="10" width="64" height="20">
+                  <instance id="371:1729" name="Linear / Transport, Parts, Service / Scooter" x="0" y="0" width="20" height="20" />
+                  <text id="371:1730" name="Motor" x="24" y="0" width="40" height="20" />
+                </frame>
+              </frame>
+              <frame id="361:3011" name="TATA" x="0" y="104" width="96" height="40">
+                <frame id="371:1690" name="Policy Type" x="16" y="10" width="64" height="20">
+                  <instance id="371:1691" name="Linear / Map &amp; Location / Globus" x="0" y="0" width="20" height="20" />
+                  <text id="371:1692" name="Travel" x="24" y="0" width="40" height="20" />
+                </frame>
+              </frame>
+              <frame id="361:3007" name="TATA" x="108" y="104" width="120" height="40">
+                <frame id="371:1710" name="Policy Type" x="16" y="10" width="88" height="20">
+                  <instance id="371:1711" name="Linear / Building, Infrastructure / Garage" x="0" y="0" width="20" height="20" />
+                  <text id="371:1712" name="Warehouse" x="24" y="2" width="64" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="361:3013" name="Frame 26580" x="0" y="392" width="344" height="116">
+            <text id="361:3014" name="Agency*" x="0" y="0" width="344" height="20" />
+            <frame id="361:3015" name="Co. filters" x="0" y="32" width="344" height="84">
+              <instance id="361:3018" name="Pills" x="0" y="0" width="89" height="36" />
+              <instance id="361:3021" name="Pills" x="101" y="0" width="112" height="36" />
+              <instance id="361:3017" name="Pills" x="225" y="0" width="118" height="36" />
+              <instance id="361:3020" name="Pills" x="0" y="48" width="89" height="36" />
+              <instance id="361:3019" name="Pills" x="101" y="48" width="82" height="36" />
+              <instance id="361:3016" name="Pills" x="195" y="48" width="138" height="36" />
+            </frame>
+          </frame>
+          <frame id="361:3022" name="Frame 26632" x="0" y="532" width="344" height="72">
+            <instance id="361:3023" name="Input Fields" x="0" y="0" width="164" height="72" />
+            <instance id="361:3024" name="Input Fields" x="180" y="0" width="164" height="72" />
+          </frame>
+          <instance id="361:3025" name="Input Fields" x="0" y="628" width="344" height="72" />
+        </frame>
+      </frame>
+      <instance id="361:2811" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="361:2588" name="Frame 26633" x="0" y="660" width="376" height="152">
+        <instance id="361:2582" name="Status" x="16" y="12" width="344" height="48" />
+        <instance id="361:2578" name="Status" x="16" y="72" width="344" height="48" />
+      </frame>
+      <instance id="361:2810" name="Home Indicator" x="0" y="778" width="376" height="34" />
+    </frame>
+  </section>
+  <section id="400:2713" name="Profile" x="3127" y="4363" width="3768" height="1012">
+    <frame id="376:1917" name="Profile" x="100" y="100" width="376" height="812">
+      <frame id="378:2646" name="Frame 26638" x="0" y="692" width="376" height="120">
+        <instance id="378:2647" name="Status" x="16" y="12" width="344" height="48" />
+        <text id="378:2648" name="Version 1.0.1" x="0" y="72" width="376" height="16" />
+      </frame>
+      <instance id="376:1933" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <instance id="376:1936" name="Home Indicator" x="0" y="778" width="376" height="34" />
+      <frame id="381:2067" name="Frame 26644" x="16" y="120" width="344" height="412.00018310546875">
+        <frame id="378:2542" name="Frame 10103" x="0" y="0" width="344" height="68">
+          <frame id="381:2069" name="Frame 26646" x="16" y="12" width="312" height="44">
+            <frame id="380:2063" name="Avatar [1.0]" x="0" y="0" width="44" height="44">
+              <text id="380:2064" name="M" x="0" y="10" width="44" height="24" />
+            </frame>
+            <frame id="381:2068" name="Frame 26645" x="56" y="0" width="228" height="44">
+              <text id="378:2546" name="Manav Thakkar" x="0" y="0" width="228" height="24" />
+              <text id="378:2547" name="99204 56789" x="0" y="24" width="228" height="20" />
+            </frame>
+            <instance id="378:2548" name="Outline / Arrows / Alt Arrow Down" x="296" y="30" width="16.000000699382326" height="15.99999974570801" />
+          </frame>
+        </frame>
+        <frame id="380:1879" name="Frame 26641" x="0" y="84" width="344" height="104.00005340576172">
+          <frame id="378:2868" name="Frame 26530" x="0" y="0" width="344" height="52.000022888183594">
+            <frame id="378:2875" name="Frame 26640" x="16" y="16" width="312" height="20">
+              <symbol id="380:2059" name="Linear / Security / Shield Star" x="0" y="0" width="20" height="20" />
+              <text id="378:2870" name="Agencies" x="32" y="0" width="148" height="20" />
+              <frame id="378:2685" name="Frame 26639" x="192" y="0" width="92" height="20">
+                <instance id="378:2662" name="Co. Icons" x="0" y="0" width="20" height="20" />
+                <instance id="378:2732" name="Co. Icons" x="24" y="0" width="20" height="20" />
+                <instance id="378:2698" name="Co. Icons" x="48" y="0" width="20" height="20" />
+                <frame id="380:1972" name="Co. Icons" x="72" y="0" width="20" height="20">
+                  <frame id="380:1973" name="Bagic-New-Logo-White-Blue_Bg_R1 1 [Vectorized]" x="0" y="0" width="20" height="20" hidden="true" />
+                  <text id="380:1962" name="+3" x="2" y="2" width="16" height="16" />
+                </frame>
+              </frame>
+              <instance id="392:1581" name="Outline / Arrows / Alt Arrow Down" x="296" y="18" width="16.000000699382326" height="15.99999974570801" />
+            </frame>
+            <line id="378:2916" name="Line 3" x="48" y="52" width="280" height="0.000024478377781633753" />
+          </frame>
+          <frame id="380:2051" name="Frame 26643" x="0" y="52.000022888183594" width="344" height="52.000030517578125">
+            <frame id="380:2052" name="Frame 26640" x="16" y="16" width="312" height="20">
+              <instance id="380:2053" name="Linear / Notifications / Bell " x="0" y="0" width="20" height="20" />
+              <text id="380:2054" name="Notifications" x="32" y="0" width="252" height="20" />
+              <instance id="392:1577" name="Outline / Arrows / Alt Arrow Down" x="296" y="18" width="16.000000699382326" height="15.99999974570801" />
+            </frame>
+            <line id="380:2055" name="Line 3" x="48" y="52" width="280" height="0.000024478377781633753" />
+          </frame>
+        </frame>
+        <frame id="458:3342" name="Frame 26642" x="0" y="204.00006103515625" width="344" height="208.0001220703125">
+          <frame id="380:1872" name="Frame 26639" x="0" y="0" width="344" height="52.000022888183594">
+            <frame id="380:1873" name="Frame 26640" x="16" y="16" width="312" height="20">
+              <symbol id="458:3335" name="Linear / Electronic, Devices / Headphones Round" x="0" y="0" width="20" height="20" />
+              <text id="380:1875" name="Support" x="32" y="0" width="252" height="20" />
+              <instance id="392:1579" name="Outline / Arrows / Alt Arrow Down" x="296" y="18" width="16.000000699382326" height="15.99999974570801" />
+            </frame>
+            <line id="380:1876" name="Line 3" x="48" y="52" width="280" height="0.000024478377781633753" />
+          </frame>
+          <frame id="458:3322" name="Frame 26644" x="0" y="52.000022888183594" width="344" height="52.000030517578125">
+            <frame id="458:3323" name="Frame 26640" x="16" y="16" width="312" height="20">
+              <instance id="458:3324" name="Linear / Messages, Conversation  /  Letter Opened" x="0" y="0" width="20" height="20" />
+              <text id="458:3325" name="Feedback" x="32" y="0" width="252" height="20" />
+              <instance id="458:3326" name="Outline / Arrows / Alt Arrow Down" x="296" y="18" width="16.000000699382326" height="15.99999974570801" />
+            </frame>
+            <line id="458:3327" name="Line 3" x="48" y="52" width="280" height="0.000024478377781633753" />
+          </frame>
+          <frame id="458:3383" name="Frame 26641" x="0" y="104.00005340576172" width="344" height="52.000030517578125">
+            <frame id="458:3384" name="Frame 26640" x="16" y="16" width="312" height="20">
+              <instance id="458:3385" name="Linear / Essentional, UI / Info Circle" x="0" y="0" width="20" height="20" />
+              <text id="458:3386" name="About" x="32" y="0" width="252" height="20" />
+              <instance id="458:3387" name="Outline / Arrows / Alt Arrow Down" x="296" y="18" width="16.000000699382326" height="15.99999974570801" />
+            </frame>
+            <line id="458:3388" name="Line 3" x="48" y="52" width="280" height="0.000024478377781633753" />
+          </frame>
+          <frame id="458:3389" name="Frame 26642" x="0" y="156.00009155273438" width="344" height="52.000030517578125">
+            <frame id="458:3390" name="Frame 26640" x="16" y="16" width="312" height="20">
+              <instance id="458:3391" name="Linear / Essentional, UI / Menu Dots " x="0" y="0" width="20" height="20" />
+              <text id="458:3392" name="More" x="32" y="0" width="252" height="20" />
+              <instance id="458:3393" name="Outline / Arrows / Alt Arrow Down" x="296" y="18" width="16.000000699382326" height="15.99999974570801" />
+            </frame>
+            <line id="458:3394" name="Line 3" x="48" y="52" width="280" height="0.000024478377781633753" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="459:3464" name="Notifications" x="556" y="100" width="376" height="812">
+      <instance id="459:3465" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="459:4250" name="Status" x="304" y="704" width="48" height="48">
+        <frame id="459:4251" name="Linear / Essentional, UI / Add Circle" x="0" y="0" width="48" height="48" />
+      </frame>
+      <frame id="459:4068" name="Frame 26671" x="0" y="104" width="376" height="504.0001525878906">
+        <frame id="459:3526" name="Client Cards" x="0" y="0" width="376" height="72.0000228881836">
+          <frame id="459:3527" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <instance id="459:3743" name="Agency Logos" x="0" y="2" width="36" height="36" />
+            <frame id="459:3529" name="Frame 26569" x="48" y="0" width="248" height="40">
+              <frame id="459:3530" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                <frame id="459:3531" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="459:3532" name="CB" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="459:3533" name="Container" x="0" y="0" width="248" height="40">
+                <text id="459:3534" name="Care Health" x="0" y="0" width="248" height="22" />
+                <frame id="459:3535" name="Frame 26610" x="0" y="24" width="248" height="16">
+                  <frame id="459:3724" name="Policy Type" x="0" y="0" width="111" height="16">
+                    <symbol id="459:3728" name="Linear / Users / User Rounded" x="0" y="0" width="16" height="16" />
+                    <text id="459:3726" name="Health" x="18" y="0" width="93" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="459:3539" name="Frame 26630" x="308" y="2" width="36" height="36">
+              <instance id="463:4704" name="Linear / Essentional, UI / Menu Dots " x="8" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <line id="459:3541" name="Line 2" x="76" y="72" width="284" height="0.000024828068490023725" />
+        </frame>
+        <frame id="459:3754" name="Client Cards" x="0" y="72" width="376" height="72.0000228881836">
+          <frame id="459:3755" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <instance id="459:3756" name="Agency Logos" x="0" y="2" width="36" height="36" />
+            <frame id="459:3757" name="Frame 26569" x="48" y="0" width="248" height="40">
+              <frame id="459:3758" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                <frame id="459:3759" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="459:3760" name="CB" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="459:3761" name="Container" x="0" y="0" width="248" height="40">
+                <text id="459:3762" name="National Insurance Co. Ltd." x="0" y="0" width="248" height="22" />
+                <frame id="459:3763" name="Frame 26610" x="0" y="24" width="248" height="16">
+                  <frame id="459:3764" name="Policy Type" x="0" y="0" width="111" height="16">
+                    <instance id="459:3765" name="Linear / Users / User Rounded" x="0" y="0" width="16" height="16" />
+                    <text id="459:3766" name="Health" x="18" y="0" width="93" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="463:4793" name="Frame 26630" x="308" y="2" width="36" height="36">
+              <instance id="463:4794" name="Linear / Essentional, UI / Menu Dots " x="8" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <line id="459:3769" name="Line 2" x="76" y="72" width="284" height="0.000024828068490023725" />
+        </frame>
+        <frame id="459:4069" name="Client Cards" x="0" y="144.0000457763672" width="376" height="72.0000228881836">
+          <frame id="459:4070" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <instance id="459:4071" name="Agency Logos" x="0" y="2" width="36" height="36" />
+            <frame id="459:4072" name="Frame 26569" x="48" y="0" width="248" height="40">
+              <frame id="459:4073" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                <frame id="459:4074" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="459:4075" name="CB" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="459:4076" name="Container" x="0" y="0" width="248" height="40">
+                <text id="459:4077" name="National Insurance Co. Ltd." x="0" y="0" width="248" height="22" />
+                <frame id="459:4078" name="Frame 26610" x="0" y="24" width="248" height="16">
+                  <frame id="459:4079" name="Policy Type" x="0" y="0" width="114" height="16">
+                    <instance id="459:4080" name="Linear / Users / User Rounded" x="0" y="0" width="16" height="16" />
+                    <text id="459:4081" name="Manisha Thakkar" x="18" y="0" width="96" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="463:4799" name="Frame 26630" x="308" y="2" width="36" height="36">
+              <instance id="463:4800" name="Linear / Essentional, UI / Menu Dots " x="8" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <line id="459:4084" name="Line 2" x="76" y="72" width="284" height="0.000024828068490023725" />
+        </frame>
+        <frame id="459:4103" name="Client Cards" x="0" y="216.00006103515625" width="376" height="72.0000228881836">
+          <frame id="459:4104" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <instance id="459:4105" name="Agency Logos" x="0" y="2" width="36" height="36" />
+            <frame id="459:4106" name="Frame 26569" x="48" y="0" width="248" height="40">
+              <frame id="459:4107" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                <frame id="459:4108" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="459:4109" name="CB" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="459:4110" name="Container" x="0" y="0" width="248" height="40">
+                <text id="459:4111" name="National Insurance Co. Ltd." x="0" y="0" width="248" height="22" />
+                <frame id="459:4112" name="Frame 26610" x="0" y="24" width="248" height="16">
+                  <frame id="459:4113" name="Policy Type" x="0" y="0" width="104" height="16">
+                    <instance id="459:4114" name="Linear / Users / User Rounded" x="0" y="0" width="16" height="16" />
+                    <text id="459:4115" name="Manav Thakkar" x="18" y="0" width="86" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="463:4805" name="Frame 26630" x="308" y="2" width="36" height="36">
+              <instance id="463:4806" name="Linear / Essentional, UI / Menu Dots " x="8" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <line id="459:4118" name="Line 2" x="76" y="72" width="284" height="0.000024828068490023725" />
+        </frame>
+        <frame id="459:4137" name="Client Cards" x="0" y="288.0000915527344" width="376" height="72.0000228881836">
+          <frame id="459:4138" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <instance id="459:4139" name="Agency Logos" x="0" y="2" width="36" height="36" />
+            <frame id="459:4140" name="Frame 26569" x="48" y="0" width="248" height="40">
+              <frame id="459:4141" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                <frame id="459:4142" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="459:4143" name="CB" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="459:4144" name="Container" x="0" y="0" width="248" height="40">
+                <text id="459:4145" name="Bajaj Allianz" x="0" y="0" width="248" height="22" />
+                <frame id="459:4146" name="Frame 26610" x="0" y="24" width="248" height="16">
+                  <frame id="459:4147" name="Policy Type" x="0" y="0" width="117" height="16">
+                    <instance id="459:4148" name="Linear / Users / User Rounded" x="0" y="0" width="16" height="16" />
+                    <text id="459:4149" name="Prashant Thakkar" x="18" y="0" width="99" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="463:4811" name="Frame 26630" x="308" y="2" width="36" height="36">
+              <instance id="463:4812" name="Linear / Essentional, UI / Menu Dots " x="8" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <line id="459:4152" name="Line 2" x="76" y="72" width="284" height="0.000024828068490023725" />
+        </frame>
+        <frame id="459:3978" name="Client Cards" x="0" y="360.0001220703125" width="376" height="72.0000228881836">
+          <frame id="459:3979" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <instance id="459:3980" name="Agency Logos" x="0" y="2" width="36" height="36" />
+            <frame id="459:3981" name="Frame 26569" x="48" y="0" width="248" height="40">
+              <frame id="459:3982" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                <frame id="459:3983" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="459:3984" name="CB" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="459:3985" name="Container" x="0" y="0" width="248" height="40">
+                <text id="459:3986" name="Generali Central" x="0" y="0" width="248" height="22" />
+                <frame id="459:3987" name="Frame 26610" x="0" y="24" width="248" height="16">
+                  <frame id="459:3988" name="Policy Type" x="0" y="0" width="110" height="16">
+                    <instance id="459:3989" name="Linear / Users / User Rounded" x="0" y="0" width="16" height="16" />
+                    <text id="459:3990" name="Sameer Thakkar" x="18" y="0" width="92" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="463:4817" name="Frame 26630" x="308" y="2" width="36" height="36">
+              <instance id="463:4818" name="Linear / Essentional, UI / Menu Dots " x="8" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <line id="459:3993" name="Line 2" x="76" y="72" width="284" height="0.000024828068490023725" />
+        </frame>
+        <frame id="459:4195" name="Client Cards" x="0" y="432.0001525878906" width="376" height="72.0000228881836">
+          <frame id="459:4196" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <instance id="459:4197" name="Agency Logos" x="0" y="2" width="36" height="36" />
+            <frame id="459:4198" name="Frame 26569" x="48" y="0" width="248" height="40">
+              <frame id="459:4199" name="Agency Logos" x="0" y="0" width="40" height="40" hidden="true">
+                <frame id="459:4200" name="Frame 26613" x="8" y="8" width="24" height="24">
+                  <text id="459:4201" name="CB" x="0" y="0" width="24" height="24" />
+                </frame>
+              </frame>
+              <frame id="459:4202" name="Container" x="0" y="0" width="248" height="40">
+                <text id="459:4203" name="Tata AIG" x="0" y="0" width="248" height="22" />
+                <frame id="459:4204" name="Frame 26610" x="0" y="24" width="248" height="16">
+                  <frame id="459:4205" name="Policy Type" x="0" y="0" width="97" height="16">
+                    <instance id="459:4206" name="Linear / Users / User Rounded" x="0" y="0" width="16" height="16" />
+                    <text id="459:4207" name="Parth Thakkar" x="18" y="0" width="79" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="463:4823" name="Frame 26630" x="308" y="2" width="36" height="36">
+              <instance id="463:4824" name="Linear / Essentional, UI / Menu Dots " x="8" y="8" width="20" height="20" />
+            </frame>
+          </frame>
+          <line id="459:4210" name="Line 2" x="76" y="72" width="284" height="0.000024828068490023725" />
+        </frame>
+      </frame>
+      <instance id="459:4254" name="Home Indicator" x="0" y="778" width="376" height="34" />
+    </frame>
+    <frame id="459:4258" name="Notifications" x="1012" y="100" width="376" height="812">
+      <frame id="459:4700" name="Frame 26633" x="0" y="720" width="376" height="92">
+        <instance id="459:4701" name="Status" x="16" y="12" width="344" height="48" />
+      </frame>
+      <instance id="459:4259" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="459:4572" name="Frame 26637" x="16" y="120" width="344" height="176">
+        <frame id="459:4573" name="Input Fields" x="0" y="0" width="344" height="76">
+          <frame id="459:4574" name="Frame 10156" x="0" y="0" width="75" height="20">
+            <text id="459:4575" name="Agency of" x="0" y="0" width="69" height="20" />
+            <text id="459:4576" name="*" x="69" y="0" width="6" height="20" />
+          </frame>
+          <frame id="459:4577" name="Frame 848" x="0" y="28" width="344" height="48">
+            <text id="459:4578" name="Text" x="16" y="12" width="312" height="24" />
+            <instance id="459:4697" name="Linear / Arrows / Alt Arrow Right" x="332" y="13.999999046325684" width="20.000000238497705" height="20.000000238497705" />
+          </frame>
+        </frame>
+        <frame id="459:4585" name="Input Fields" x="0" y="100" width="344" height="76">
+          <frame id="459:4586" name="Frame 9979" x="0" y="0" width="120" height="20">
+            <frame id="459:4587" name="Frame 10156" x="0" y="0" width="120" height="20">
+              <text id="459:4588" name="Agency Owned by" x="0" y="0" width="114" height="20" />
+              <text id="459:4589" name="*" x="114" y="0" width="6" height="20" />
+            </frame>
+            <instance id="459:4590" name="Linear / Essentional, UI / Danger Circle" x="62" y="2.5" width="15" height="15" hidden="true" />
+            <frame id="459:4591" name="Frame 2840" x="133" y="0" width="36" height="20" hidden="true">
+              <text id="459:4592" name="40A" x="6" y="1" width="24" height="18" />
+            </frame>
+          </frame>
+          <frame id="459:4593" name="Frame 10578" x="0" y="28" width="344" height="48">
+            <frame id="459:4594" name="Frame 10572" x="0" y="0" width="320" height="36" hidden="true" />
+            <frame id="459:4595" name="Frame 10573" x="0" y="0" width="320" height="36" hidden="true" />
+            <frame id="459:4596" name="Frame 10783" x="0" y="0" width="344" height="48">
+              <frame id="459:4597" name="Frame 848" x="0" y="0" width="344" height="48">
+                <text id="459:4598" name="Text" x="16" y="12" width="44" height="24" />
+              </frame>
+              <text id="459:4600" name="The input is invalid" x="221" y="0" width="98" height="16" hidden="true" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <instance id="459:4392" name="Home Indicator" x="0" y="778" width="376" height="34" />
+    </frame>
+    <frame id="398:1876" name="Notifications" x="1468" y="100" width="376" height="812">
+      <instance id="398:2384" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="398:1878" name="Frame 9647" x="16" y="120" width="344" height="192">
+        <frame id="398:1879" name="Frame 9612" x="0" y="0" width="344" height="56">
+          <frame id="398:1880" name="Frame 10020" x="0" y="0" width="272" height="40">
+            <frame id="398:1881" name="Frame 9617" x="0" y="0" width="66" height="20">
+              <text id="398:1882" name="Enable All" x="0" y="0" width="66" height="20" />
+            </frame>
+            <text id="398:1883" name="Turn on all notifications." x="0" y="24" width="272" height="16" />
+          </frame>
+          <instance id="398:1884" name="Toggle" x="280" y="0" width="64" height="28" />
+        </frame>
+        <frame id="398:1885" name="Frame 9627" x="0" y="72" width="344" height="56">
+          <instance id="398:1886" name="Toggle" x="280" y="0" width="64" height="28" />
+          <frame id="398:1887" name="Frame 9617" x="0" y="0" width="53" height="20" />
+          <frame id="398:1888" name="Frame 10021" x="0" y="0" width="272" height="40">
+            <text id="398:1889" name="Reminders" x="0" y="0" width="72" height="20" />
+            <text id="398:1890" name="Alerts for upcoming reminders" x="0" y="24" width="170" height="16" />
+          </frame>
+        </frame>
+        <frame id="398:1891" name="Frame 9628" x="0" y="144" width="344" height="56">
+          <frame id="398:1892" name="Frame 9617" x="0" y="0" width="97" height="20" />
+          <frame id="398:1893" name="Frame 10022" x="0" y="0" width="272" height="40">
+            <text id="398:1894" name="Renewals" x="0" y="0" width="64" height="20" />
+            <text id="398:1895" name="Alerts for upcoming renewals of 1 week" x="0" y="24" width="219" height="16" />
+          </frame>
+          <instance id="398:1896" name="Toggle" x="280" y="0" width="64" height="28" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="398:2491" name="Feedback" x="1924" y="100" width="376" height="812">
+      <frame id="398:2492" name="Frame 10383" x="16" y="120" width="344" height="220">
+        <frame id="398:2493" name="Frame 10381" x="0" y="0" width="344" height="76">
+          <text id="398:2598" name="How happy are you with our app?" x="0" y="0" width="225" height="20" />
+          <frame id="398:2496" name="Frame 9521" x="0" y="28" width="344" height="48">
+            <frame id="398:2505" name="Frame 9537" x="0" y="0" width="60" height="48">
+              <text id="398:2506" name="Text" x="18" y="12" width="24" height="24" />
+            </frame>
+            <frame id="398:2503" name="Frame 9540" x="71" y="0" width="60" height="48">
+              <text id="398:2504" name="Text" x="18" y="12" width="24" height="24" />
+            </frame>
+            <frame id="398:2501" name="Frame 9538" x="142" y="0" width="60" height="48">
+              <text id="398:2502" name="Text" x="18" y="12" width="24" height="24" />
+            </frame>
+            <frame id="398:2499" name="Frame 9539" x="213" y="0" width="60" height="48">
+              <text id="398:2500" name="Text" x="18" y="12" width="24" height="24" />
+            </frame>
+            <frame id="398:2497" name="Frame 9524" x="284" y="0" width="60" height="48">
+              <text id="398:2498" name="Text" x="18" y="12" width="24" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="398:2591" name="Input Fields" x="0" y="100" width="344" height="120">
+          <frame id="398:2592" name="Frame 10156" x="0" y="0" width="186" height="20">
+            <text id="398:2593" name="Anything we can do better?" x="0" y="0" width="186" height="20" />
+          </frame>
+          <frame id="398:2595" name="Frame 848" x="0" y="24" width="344" height="96">
+            <text id="398:2596" name="Text" x="16" y="12" width="312" height="24" />
+          </frame>
+        </frame>
+      </frame>
+      <instance id="398:2555" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="398:2600" name="Frame 26633" x="0" y="720" width="376" height="92">
+        <instance id="398:2601" name="Status" x="16" y="12" width="344" height="48" />
+      </frame>
+    </frame>
+    <frame id="398:2042" name="About" x="2380" y="100" width="376" height="812">
+      <frame id="398:2043" name="Frame 9648" x="16" y="120" width="344" height="104">
+        <frame id="398:2044" name="Frame 9612" x="0" y="0" width="344" height="52">
+          <frame id="398:2045" name="Frame 9617" x="0" y="16" width="131" height="20">
+            <text id="398:2046" name="Terms &amp; Conditions" x="0" y="0" width="131" height="20" />
+          </frame>
+        </frame>
+        <frame id="398:2047" name="Frame 9629" x="0" y="52" width="344" height="52">
+          <frame id="398:2048" name="Frame 9617" x="0" y="16" width="94" height="20">
+            <text id="398:2049" name="Privacy Policy" x="0" y="0" width="94" height="20" />
+          </frame>
+        </frame>
+      </frame>
+      <instance id="400:2605" name="Frame 26534" x="0" y="0" width="376" height="104" />
+    </frame>
+    <frame id="398:2161" name="About -&gt; Terms &amp; Conditions" x="2836" y="100" width="376" height="812">
+      <frame id="398:2162" name="Input Field" x="16" y="120" width="344" height="690">
+        <frame id="398:2163" name="Frame 10683" x="8" y="12" width="328" height="678">
+          <text id="398:2164" name="Effective Date: 22/07/2026 Welcome to InsureWise (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;). By accessing or using our website, mobile application, or services, you agree to be bound by these Terms &amp; Conditions. 1. Acceptance of Terms By using our platform, you confirm that you have read, understood, and agreed to these Terms &amp; Conditions. If you do not agree, please discontinue use of the platform. 2. Services InsureWise provides an online platform that assists users in managing insurance policies, requesting quotations, receiving renewal reminders, tracking claims, and communicating with insurance advisors. We do not guarantee the issuance, renewal, or approval of any insurance policy. 3. User Responsibilities You agree to: Provide accurate and complete information. Keep your login credentials confidential. Notify us immediately of any unauthorized account access. Use the platform only for lawful purposes. Not upload false, misleading, or fraudulent information. 4. Insurance Information Premiums, policy benefits, exclusions, and coverage are determined solely by the respective insurance company. Users are responsible for reviewing policy documents before making any purchase decisions. 5. Quotes Insurance quotations displayed on the platform are indicative and subject to verification by the insurer. Final premiums may vary based on underwriting, inspection, and other factors. 6. Claims InsureWise may assist users in claim submission and documentation. However, claim approval, rejection, settlement amount, and processing timelines remain solely at the discretion of the insurance company. 7. Intellectual Property All content, logos, graphics, software, and designs on the platform are the property of InsureWise unless otherwise stated. Unauthorized reproduction or distribution is prohibited. 8. Privacy Your use of the platform is also governed by our Privacy Policy. 9. Limitation of Liability InsureWise shall not be liable for: Any loss arising from incorrect information provided by users. Decisions made by insurance companies. Delays caused by insurers or third-party service providers. Technical interruptions or temporary service outages. 10. Third-Party Services The platform may integrate with insurance companies, payment gateways, messaging providers, and other third-party services. We are not responsible for their services or policies. 11. Termination We reserve the right to suspend or terminate access to the platform if these Terms are violated or if fraudulent activity is detected. 12. Changes to Terms We may update these Terms from time to time. Continued use of the platform after changes constitutes acceptance of the updated Terms. 13. Governing Law These Terms shall be governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts located in [City, State]. 14. Contact Us For any questions regarding these Terms, please contact us at: Email: [support@yourdomain.com] Phone: [Your Contact Number]" x="4" y="0" width="320" height="1296" />
+        </frame>
+      </frame>
+      <instance id="400:2641" name="Frame 26534" x="0" y="0" width="376" height="104" />
+    </frame>
+    <frame id="398:2102" name="About -&gt; Privacy Policy" x="3292" y="100" width="376" height="812">
+      <instance id="400:2677" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="398:2155" name="Input Field" x="16" y="120" width="344" height="690">
+        <frame id="398:2157" name="Frame 10394" x="12" y="12" width="320" height="1280">
+          <text id="398:2158" name="Effective Date: 22/07/2026 At InsureWise, we value your privacy and are committed to protecting your personal information. 1. Information We Collect We may collect: Name Mobile number Email address Date of birth Address Policy details Vehicle information Health insurance information (where applicable) Uploaded policy documents Claim-related documents Device and usage information 2. How We Use Your Information We use your information to: Manage insurance policies. Generate quotations. Send renewal reminders. Process service requests. Assist with insurance claims. Improve our services. Communicate important updates. Comply with legal obligations. 3. Document Processing If you upload insurance policy documents, we may automatically extract relevant information to simplify onboarding and policy management. Users are responsible for verifying the accuracy of extracted data. 4. Information Sharing We may share information with: Insurance companies Insurance brokers and advisors Payment service providers SMS, WhatsApp, and email service providers Technology partners Government or regulatory authorities when legally required We do not sell your personal information to third parties. 5. Data Security We implement reasonable administrative, technical, and organizational measures to protect your information against unauthorized access, disclosure, or misuse. 6. Data Retention We retain personal information only for as long as necessary to provide our services, comply with legal obligations, resolve disputes, and enforce our agreements. 7. Cookies Our website and application may use cookies and similar technologies to improve user experience, remember preferences, analyze usage, and enhance platform performance. 8. Your Rights Depending on applicable law, you may have the right to: Access your personal information. Request corrections. Request deletion where legally permissible. Withdraw consent where applicable. Request a copy of your stored information. 9. Third-Party Links Our platform may contain links to third-party websites. We are not responsible for their privacy practices or content. 10. Children&#39;s Privacy Our services are intended for individuals who are legally eligible to purchase insurance products. We do not knowingly collect personal information from children. 11. Policy Updates We may update this Privacy Policy periodically. The latest version will always be available on our website and application. 12. Contact Us If you have any questions regarding this Privacy Policy or your personal information, please contact us: Email: [privacy@yourdomain.com] Phone: [Your Contact Number]" x="0" y="0" width="320" height="1280" />
+        </frame>
+      </frame>
+    </frame>
+  </section>
+  <frame id="74:468" name="Co. filters" x="2561" y="-270" width="360" height="52">
+    <instance id="184:1307" name="Pills" x="16" y="8" width="75" height="36" />
+    <instance id="184:1278" name="Pills" x="99" y="8" width="92" height="36" />
+    <instance id="184:1249" name="Pills" x="199" y="8" width="89" height="36" />
+    <instance id="184:1162" name="Pills" x="296" y="8" width="122" height="36" />
+    <instance id="184:1191" name="Pills" x="426" y="8" width="74" height="36" />
+    <instance id="184:1336" name="Pills" x="508" y="8" width="68" height="36" />
+  </frame>
+  <section id="400:2714" name="Renewals" x="3127" y="5638" width="576" height="1012">
+    <frame id="195:1088" name="Renewals" x="100" y="100" width="376" height="812">
+      <frame id="312:1723" name="Frame 26569" x="0" y="212" width="376" height="288.0000915527344">
+        <instance id="312:1724" name="Client Cards" x="0" y="0" width="376" height="72.0000228881836" />
+        <instance id="312:1725" name="Client Cards" x="0" y="72.0000228881836" width="376" height="72.0000228881836" />
+        <instance id="312:1726" name="Client Cards" x="0" y="144" width="376" height="72.0000228881836" />
+        <instance id="312:1727" name="Client Cards" x="0" y="216" width="376" height="72.0000228881836" />
+      </frame>
+      <instance id="195:1097" name="Home Indicator" x="0" y="778" width="376" height="34" />
+      <instance id="195:1098" name="Nav Bar" x="0" y="728" width="376" height="84" />
+      <instance id="195:1099" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="195:1100" name="Frame 26553" x="0" y="104" width="376" height="56">
+        <frame id="195:1101" name="Search Field" x="16" y="8" width="294" height="40">
+          <frame id="195:1102" name="Frame" x="12" y="9" width="270" height="22">
+            <text id="195:1103" name="􀊫" x="0" y="0" width="21" height="22" />
+            <text id="195:1104" name="Search client, company or policy no." x="29" y="1" width="237" height="20" />
+          </frame>
+        </frame>
+        <frame id="202:1610" name="Frame 26565" x="320" y="8" width="40" height="40">
+          <frame id="202:1616" name="Linear / Essentional, UI / Filter" x="8" y="8" width="24" height="24" />
+        </frame>
+      </frame>
+      <frame id="202:1468" name="Frame 26586" x="0" y="160" width="376" height="52">
+        <instance id="202:2113" name="Pills" x="16" y="8" width="92" height="36" />
+        <instance id="202:2142" name="Pills" x="120" y="8" width="84" height="36" />
+        <instance id="202:2055" name="Pills" x="216" y="8" width="87" height="36" />
+        <instance id="202:2084" name="Pills" x="315" y="8" width="89" height="36" />
+      </frame>
+    </frame>
+  </section>
+  <section id="400:2715" name="Resources" x="3127" y="6913" width="576" height="1012">
+    <frame id="349:2821" name="Renewals" x="100" y="100" width="376" height="812">
+      <frame id="349:4176" name="Frame 26629" x="0" y="212" width="376" height="216.00006103515625">
+        <frame id="349:4177" name="Client Cards" x="0" y="0" width="376" height="72.0000228881836">
+          <frame id="349:4178" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <frame id="349:4179" name="Frame 26569" x="0" y="0" width="316" height="40">
+              <frame id="388:1571" name="File type icon" x="0" y="0" width="40" height="40">
+                <frame id="388:1572" name="Page" x="10" y="4" width="26" height="32" />
+                <frame id="388:1575" name="File type wrap" x="1.5" y="18" width="25" height="14">
+                  <text id="388:1576" name="File type" x="2" y="1" width="21" height="12" />
+                </frame>
+              </frame>
+              <frame id="349:4181" name="Container" x="52" y="0" width="264" height="40">
+                <text id="349:4182" name="Change Request Form" x="0" y="0" width="264" height="22" />
+                <frame id="349:4183" name="Frame 26610" x="0" y="24" width="264" height="16">
+                  <text id="349:4184" name="Uploaded on 14/06/2026" x="0" y="0" width="141" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <instance id="349:4185" name="Co. Icons" x="324" y="0" width="20" height="20" />
+          </frame>
+          <line id="349:4186" name="Line 2" x="68" y="72.0000228881836" width="292" height="0.000025527452635287773" />
+        </frame>
+        <frame id="349:4187" name="Client Cards" x="0" y="72.0000228881836" width="376" height="72.0000228881836">
+          <frame id="349:4188" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <frame id="349:4189" name="Frame 26569" x="0" y="0" width="316" height="40">
+              <instance id="349:4190" name="File type icon" x="0" y="0" width="40" height="40" />
+              <frame id="349:4191" name="Container" x="52" y="0" width="264" height="40">
+                <text id="349:4192" name="Portability Form" x="0" y="0" width="264" height="22" />
+                <frame id="349:4193" name="Frame 26610" x="0" y="24" width="264" height="16">
+                  <text id="349:4194" name="Uploaded on 08/10/2025" x="0" y="0" width="141" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <instance id="349:4195" name="Co. Icons" x="324" y="0" width="20" height="20" />
+          </frame>
+          <line id="349:4196" name="Line 2" x="68" y="72.0000228881836" width="292" height="0.000025527452635287773" />
+        </frame>
+        <frame id="349:4197" name="Client Cards" x="0" y="144.0000457763672" width="376" height="72.0000228881836">
+          <frame id="349:4198" name="Frame 26608" x="16" y="16" width="344" height="40">
+            <frame id="349:4199" name="Frame 26569" x="0" y="0" width="316" height="40">
+              <instance id="349:4200" name="File type icon" x="0" y="0" width="40" height="40" />
+              <frame id="349:4201" name="Container" x="52" y="0" width="264" height="40">
+                <text id="349:4202" name="Portability Form" x="0" y="0" width="264" height="22" />
+                <frame id="349:4203" name="Frame 26610" x="0" y="24" width="264" height="16">
+                  <text id="349:4204" name="Uploaded on 08/10/2025" x="0" y="0" width="141" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <instance id="349:4205" name="Co. Icons" x="324" y="0" width="20" height="20" />
+          </frame>
+          <line id="349:4206" name="Line 2" x="68" y="72.0000228881836" width="292" height="0.000025527452635287773" />
+        </frame>
+      </frame>
+      <instance id="349:2827" name="Home Indicator" x="0" y="778" width="376" height="34" />
+      <instance id="349:2828" name="Nav Bar" x="0" y="728" width="376" height="84" />
+      <instance id="349:2829" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="349:2830" name="Frame 26553" x="0" y="104" width="376" height="56">
+        <frame id="349:2831" name="Search Field" x="16" y="8" width="294" height="40">
+          <frame id="349:2832" name="Frame" x="12" y="9" width="270" height="22">
+            <text id="349:2833" name="􀊫" x="0" y="0" width="21" height="22" />
+            <text id="349:2834" name="Search client, company or policy no." x="29" y="1" width="237" height="20" />
+          </frame>
+        </frame>
+        <frame id="349:2835" name="Frame 26565" x="320" y="8" width="40" height="40">
+          <frame id="349:2836" name="Linear / Essentional, UI / Filter" x="8" y="8" width="24" height="24" />
+        </frame>
+      </frame>
+      <frame id="407:3169" name="Frame 26586" x="0" y="160" width="376" height="52">
+        <instance id="407:3170" name="Pills" x="16" y="8" width="104" height="36" />
+        <instance id="407:3171" name="Pills" x="132" y="8" width="90" height="36" />
+        <instance id="407:3172" name="Pills" x="234" y="8" width="108" height="36" />
+      </frame>
+    </frame>
+  </section>
+  <section id="400:2716" name="Reminders" x="3903" y="5638" width="1032" height="1012">
+    <frame id="365:3316" name="Add Reminder" x="100" y="100" width="376" height="812">
+      <frame id="365:3318" name="Frame 26637" x="16" y="120" width="344" height="364">
+        <frame id="365:3628" name="Input Fields" x="0" y="0" width="344" height="76">
+          <frame id="365:3630" name="Frame 10156" x="0" y="0" width="105" height="20">
+            <text id="365:3631" name="Reminder Title" x="0" y="0" width="99" height="20" />
+            <text id="365:3632" name="*" x="99" y="0" width="6" height="20" />
+          </frame>
+          <frame id="365:3640" name="Frame 848" x="0" y="28" width="344" height="48">
+            <text id="365:3641" name="Text" x="16" y="12" width="312" height="24" />
+          </frame>
+        </frame>
+        <frame id="365:3805" name="Frame 26578" x="0" y="100" width="344" height="64">
+          <text id="365:3806" name="Remind when" x="0" y="0" width="344" height="20" />
+          <frame id="365:3807" name="Co. filters" x="0" y="28" width="344" height="36">
+            <instance id="371:1737" name="Pills" x="0" y="0" width="158" height="36" />
+            <instance id="371:1757" name="Pills" x="170" y="0" width="56" height="36" />
+            <instance id="371:1747" name="Pills" x="238" y="0" width="71" height="36" />
+          </frame>
+        </frame>
+        <frame id="407:3117" name="Input Fields" x="0" y="188" width="344" height="76">
+          <frame id="407:3118" name="Frame 9979" x="0" y="0" width="73" height="20">
+            <frame id="407:3119" name="Frame 10156" x="0" y="0" width="73" height="20">
+              <text id="407:3120" name="Calendar" x="0" y="0" width="67" height="20" />
+              <text id="407:3121" name="*" x="67" y="0" width="6" height="20" />
+            </frame>
+            <instance id="407:3122" name="Linear / Essentional, UI / Danger Circle" x="62" y="2.5" width="15" height="15" hidden="true" />
+            <frame id="407:3123" name="Frame 2840" x="133" y="0" width="36" height="20" hidden="true">
+              <text id="407:3124" name="40A" x="6" y="1" width="24" height="18" />
+            </frame>
+          </frame>
+          <frame id="407:3125" name="Frame 10578" x="0" y="28" width="344" height="48">
+            <frame id="407:3126" name="Frame 10572" x="0" y="0" width="320" height="36" hidden="true" />
+            <frame id="407:3127" name="Frame 10573" x="0" y="0" width="320" height="36" hidden="true" />
+            <frame id="407:3128" name="Frame 10783" x="0" y="0" width="344" height="48">
+              <frame id="407:3129" name="Frame 848" x="0" y="0" width="344" height="48">
+                <text id="407:3130" name="Text" x="16" y="12" width="103" height="24" />
+                <instance id="407:3131" name="Linear / Time / Calendar" x="310" y="14" width="20" height="20" />
+              </frame>
+              <text id="407:3132" name="The input is invalid" x="221" y="0" width="98" height="16" hidden="true" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="407:3144" name="Input Fields" x="0" y="288" width="344" height="76">
+          <frame id="407:3145" name="Frame 9979" x="0" y="0" width="37" height="20">
+            <frame id="407:3146" name="Frame 10156" x="0" y="0" width="37" height="20">
+              <text id="407:3147" name="Time" x="0" y="0" width="31" height="20" />
+              <text id="407:3148" name="*" x="31" y="0" width="6" height="20" />
+            </frame>
+            <instance id="407:3149" name="Linear / Essentional, UI / Danger Circle" x="39" y="2.5" width="15" height="15" hidden="true" />
+            <frame id="407:3150" name="Frame 2840" x="133" y="0" width="36" height="20" hidden="true">
+              <text id="407:3151" name="40A" x="6" y="1" width="24" height="18" />
+            </frame>
+          </frame>
+          <frame id="407:3152" name="Frame 10579" x="0" y="28" width="344" height="48">
+            <frame id="407:3153" name="Frame 10574" x="0" y="0" width="320" height="36" hidden="true" />
+            <frame id="407:3154" name="Frame 10572" x="0" y="0" width="320" height="36" hidden="true" />
+            <frame id="407:3155" name="Frame 10788" x="0" y="0" width="344" height="48">
+              <frame id="407:3156" name="Frame 848" x="0" y="0" width="344" height="48">
+                <text id="407:3157" name="Text" x="16" y="12" width="57" height="24" />
+                <instance id="407:3158" name="Linear / Time / Clock Circle" x="310" y="14" width="20" height="20" />
+              </frame>
+              <text id="407:3159" name="The input is invalid" x="0" y="40" width="98" height="16" hidden="true" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <instance id="365:3359" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <frame id="365:3360" name="Frame 26633" x="0" y="720" width="376" height="92">
+        <instance id="365:3362" name="Status" x="16" y="12" width="344" height="48" />
+      </frame>
+      <instance id="365:3358" name="Home Indicator" x="0" y="778" width="376" height="34" />
+    </frame>
+    <frame id="400:2717" name="Reminder" x="556" y="100" width="376" height="812">
+      <instance id="400:2733" name="Frame 26534" x="0" y="0" width="376" height="104" />
+      <instance id="400:2736" name="Home Indicator" x="0" y="778" width="376" height="34" />
+      <frame id="407:3011" name="Frame 26648" x="0" y="104" width="376" height="152.00006103515625">
+        <frame id="407:2848" name="Client Cards" x="0" y="0" width="376" height="76.00003051757812">
+          <frame id="407:2849" name="Frame 26608" x="16" y="16" width="344" height="44">
+            <frame id="407:2850" name="Frame 26569" x="0" y="0" width="344" height="44">
+              <frame id="407:2847" name="Frame 26647" x="0" y="10" width="24" height="24" />
+              <frame id="407:2854" name="Container" x="36" y="0" width="308" height="44">
+                <text id="407:2855" name="Call Narendra Sanghani for renewal" x="0" y="0" width="308" height="22" />
+                <frame id="407:2856" name="Frame 26610" x="0" y="24" width="308" height="20">
+                  <text id="407:2859" name="Tomorrow, 7:00 PM" x="0" y="0" width="128" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <line id="407:2861" name="Line 2" x="48" y="76" width="312" height="0.00002727590617723763" />
+        </frame>
+        <frame id="407:3071" name="Client Cards" x="0" y="76.00003051757812" width="376" height="76.00003051757812">
+          <frame id="407:3072" name="Frame 26608" x="16" y="16" width="344" height="44">
+            <frame id="407:3073" name="Frame 26569" x="0" y="0" width="344" height="44">
+              <frame id="407:3074" name="Frame 26647" x="0" y="10" width="24" height="24" />
+              <frame id="407:3075" name="Container" x="36" y="0" width="308" height="44">
+                <text id="407:3076" name="Collect Wadhwani’s file" x="0" y="0" width="308" height="22" />
+                <frame id="407:3077" name="Frame 26610" x="0" y="24" width="308" height="20">
+                  <text id="407:3078" name="18/03/27, Full day" x="0" y="0" width="116" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <line id="407:3079" name="Line 2" x="48" y="76" width="312" height="0.00002727590617723763" />
+        </frame>
+      </frame>
+      <frame id="407:3165" name="Status" x="304" y="704" width="48" height="48">
+        <frame id="407:3166" name="Linear / Essentional, UI / Add Circle" x="0" y="0" width="48" height="48" />
+      </frame>
+    </frame>
+  </section>
+  <text id="447:2253" name="344054" x="5222.7919921875" y="2794.547607421875" width="73" height="28" />
+  <frame id="506:1988" name="1" x="-2781" y="2823" width="596" height="842" hidden="true">
+    <frame id="506:2396" name="Frame 1000005716" x="60" y="60" width="476" height="660">
+      <frame id="506:2316" name="Frame 1000005711" x="0" y="0" width="476" height="372">
+        <frame id="506:2379" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:2380" name="Sep 02" x="0" y="0" width="230" height="24" />
+          <text id="506:2315" name="DAY 1" x="246" y="4" width="230" height="16" />
+        </frame>
+        <frame id="506:1989" name="1" x="0" y="40" width="476" height="332">
+          <frame id="506:1990" name="Frame 1000005701" x="16" y="16" width="444" height="16">
+            <text id="506:1991" name="MUMBAI - WASHINGTON" x="0" y="0" width="216" height="16" />
+            <frame id="506:1992" name="Frame 1000005641" x="228" y="0" width="216" height="16">
+              <text id="506:1993" name="Booking ID:" x="93" y="0" width="70" height="16" />
+              <text id="506:1994" name="7472DQ" x="167" y="0" width="49" height="16" />
+            </frame>
+          </frame>
+          <frame id="506:1995" name="Frame 1000005662" x="16" y="40" width="444" height="124">
+            <frame id="506:1996" name="Frame 1000005704" x="16" y="16" width="412" height="92">
+              <frame id="506:1997" name="Frame 1000005657" x="0" y="0" width="412" height="60">
+                <frame id="506:1998" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                  <frame id="506:1999" name="Frame 1000005641" x="0" y="0" width="61" height="60">
+                    <text id="506:2000" name="Mumbai" x="0" y="0" width="51" height="16" />
+                    <text id="506:2001" name="10:15 PM" x="0" y="20" width="61" height="20" />
+                    <text id="506:2002" name="Sep 2" x="0" y="44" width="61" height="16" />
+                  </frame>
+                </frame>
+                <line id="506:2003" name="Line 3" x="104" y="30" width="63.5" height="0" />
+                <frame id="506:2004" name="Frame 1000005652" x="183.5" y="22" width="45" height="16">
+                  <text id="506:2005" name="3h 25m" x="0" y="0" width="45" height="16" />
+                </frame>
+                <line id="506:2006" name="Line 4" x="244.5" y="30" width="63.5" height="0" />
+                <frame id="506:2007" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                  <frame id="506:2008" name="Frame 1000005641" x="33" y="0" width="55" height="60">
+                    <text id="506:2009" name="Doha" x="22" y="0" width="33" height="16" />
+                    <text id="506:2010" name="11:10PM" x="0" y="20" width="55" height="20" />
+                    <text id="506:2011" name="Sep 2" x="0" y="44" width="55" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="506:2012" name="Frame 1000005703" x="0" y="76" width="412" height="16">
+                <frame id="506:2013" name="Frame 1000005706" x="0" y="0" width="204" height="16">
+                  <frame id="506:2688" name="Frame 1000005722" x="0" y="0" width="16" height="16">
+                    <rounded-rectangle id="506:2015" name="image 16" x="1" y="1" width="14" height="14" />
+                  </frame>
+                  <text id="506:2016" name="Indigo" x="20" y="0" width="40" height="16" />
+                </frame>
+                <text id="506:2017" name="QR4773" x="208" y="0" width="204" height="16" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="506:2018" name="Frame 1000005658" x="16" y="172" width="444" height="16">
+            <frame id="506:2019" name="Frame 1000005652" x="0" y="0" width="444" height="16">
+              <line id="506:2020" name="Line 1" x="0" y="8" width="150" height="0" />
+              <text id="506:2021" name="2h 15m Transit in Doha" x="154" y="0" width="136" height="16" />
+              <line id="506:2022" name="Line 2" x="294" y="8" width="150" height="0" />
+            </frame>
+          </frame>
+          <frame id="506:2029" name="Frame 1000005662" x="16" y="196" width="444" height="120">
+            <frame id="506:2030" name="Frame 1000005705" x="16" y="16" width="412" height="88">
+              <frame id="506:2031" name="Frame 1000005660" x="0" y="0" width="412" height="60">
+                <frame id="506:2032" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                  <frame id="506:2033" name="Frame 1000005641" x="0" y="0" width="66" height="60">
+                    <text id="506:2034" name="Doha" x="0" y="0" width="33" height="16" />
+                    <text id="506:2035" name="01:25 AM" x="0" y="20" width="66" height="20" />
+                    <text id="506:2036" name="Sep 3" x="0" y="44" width="66" height="16" />
+                  </frame>
+                </frame>
+                <line id="506:2037" name="Line 3" x="96" y="30" width="76" height="0" />
+                <frame id="506:2038" name="Frame 1000005652" x="180" y="22" width="52" height="16">
+                  <text id="506:2039" name="14h 20m" x="0" y="0" width="52" height="16" />
+                </frame>
+                <line id="506:2040" name="Line 4" x="240" y="30" width="76" height="0" />
+                <frame id="506:2041" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                  <frame id="506:2042" name="Frame 1000005641" x="13" y="0" width="75" height="60">
+                    <text id="506:2043" name="Washington" x="0" y="0" width="75" height="16" />
+                    <text id="506:2044" name="08:45 AM" x="6" y="20" width="69" height="20" />
+                    <text id="506:2045" name="Sep 3" x="0" y="44" width="75" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="506:2046" name="Frame 1000005703" x="0" y="72" width="412" height="16">
+                <frame id="506:2047" name="Frame 1000005710" x="0" y="0" width="105" height="16">
+                  <frame id="506:2048" name="Qatar_Airways_Symbol_0 1" x="0" y="0" width="16" height="16" />
+                  <text id="506:2053" name="Qatar Airways" x="20" y="0" width="85" height="16" />
+                </frame>
+                <text id="506:2054" name="QR709" x="109" y="0" width="303" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="506:2387" name="Frame 1000005714" x="0" y="412" width="476" height="56">
+        <frame id="506:2382" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:2384" name="Sep 03" x="0" y="0" width="230" height="24" />
+          <text id="506:2383" name="DAY 2" x="246" y="4" width="230" height="16" />
+        </frame>
+        <frame id="506:2650" name="Frame 1000005718" x="0" y="36" width="476" height="20">
+          <text id="506:2386" name="Land in Washington at 08:45 AM. G &amp; T to come pick me 🤗" x="0" y="0" width="409" height="20" />
+        </frame>
+      </frame>
+      <frame id="506:2388" name="Frame 1000005715" x="0" y="508" width="476" height="56">
+        <frame id="506:2389" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:2391" name="Sep 04 - 07" x="0" y="0" width="230" height="24" />
+          <text id="506:2390" name="DAY 3 - 6" x="246" y="4" width="230" height="16" />
+        </frame>
+        <text id="506:2392" name="Great Smoky Mountains - North Carolina" x="0" y="36" width="476" height="20" />
+      </frame>
+      <frame id="506:2397" name="Frame 1000005716" x="0" y="604" width="476" height="56">
+        <frame id="506:2398" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:2400" name="Sep 08 - 10" x="0" y="0" width="230" height="24" />
+          <text id="506:2399" name="DAY 7- 9" x="246" y="4" width="230" height="16" />
+        </frame>
+        <text id="506:2401" name="In Washington" x="0" y="36" width="476" height="20" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="506:2408" name="2" x="-2115" y="2823" width="596" height="842" hidden="true">
+    <frame id="506:2409" name="Frame 1000005716" x="60" y="60" width="476" height="732">
+      <frame id="506:2410" name="Frame 1000005711" x="0" y="0" width="476" height="424">
+        <frame id="506:2561" name="Frame 1000005717" x="0" y="0" width="476" height="24">
+          <frame id="506:2411" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+            <text id="506:2413" name="Sep 11" x="0" y="0" width="230" height="24" />
+            <text id="506:2412" name="DAY 10" x="246" y="4" width="230" height="16" />
+          </frame>
+        </frame>
+        <frame id="506:2489" name="344056" x="0" y="40" width="476" height="328">
+          <frame id="506:2490" name="3" x="0" y="0" width="476" height="328">
+            <frame id="506:2491" name="Frame 1000005701" x="16" y="16" width="444" height="16">
+              <text id="506:2558" name="WASHINGTON - SAN FRANCISCO" x="0" y="0" width="216" height="16" />
+              <frame id="506:2493" name="Frame 1000005641" x="228" y="0" width="216" height="16">
+                <text id="506:2494" name="Booking ID:" x="94" y="0" width="70" height="16" />
+                <text id="506:2495" name="HCYI4U" x="168" y="0" width="48" height="16" />
+              </frame>
+            </frame>
+            <frame id="506:2496" name="Frame 1000005662" x="16" y="40" width="444" height="120">
+              <frame id="506:2497" name="Frame 1000005705" x="16" y="16" width="412" height="88">
+                <frame id="506:2498" name="Frame 1000005660" x="0" y="0" width="412" height="60">
+                  <frame id="506:2499" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                    <frame id="506:2500" name="Frame 1000005641" x="0" y="0" width="75" height="60">
+                      <text id="506:2501" name="Washington" x="0" y="0" width="75" height="16" />
+                      <text id="506:2502" name="06:59 AM" x="0" y="20" width="70" height="20" />
+                      <text id="506:2503" name="Sep 11" x="0" y="44" width="75" height="16" />
+                    </frame>
+                  </frame>
+                  <line id="506:2504" name="Line 3" x="96" y="30" width="80.5" height="0" />
+                  <frame id="506:2505" name="Frame 1000005652" x="184.5" y="22" width="43" height="16">
+                    <text id="506:2506" name="1h 49m" x="0" y="0" width="43" height="16" />
+                  </frame>
+                  <line id="506:2507" name="Line 4" x="235.5" y="30" width="80.5" height="0" />
+                  <frame id="506:2508" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                    <frame id="506:2509" name="Frame 1000005641" x="18" y="0" width="70" height="60">
+                      <text id="506:2510" name="Atlanta" x="24" y="0" width="46" height="16" />
+                      <text id="506:2511" name="08:48 AM" x="0" y="20" width="70" height="20" />
+                      <text id="506:2512" name="Sep 11" x="0" y="44" width="70" height="16" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="506:2513" name="Frame 1000005703" x="0" y="72" width="412" height="16">
+                  <frame id="506:2680" name="Frame 1000005709" x="0" y="0" width="204" height="16.00005340576172">
+                    <frame id="506:2681" name="Frame 1000005721" x="0" y="0" width="20.03117561340332" height="16.00005340576172" />
+                    <text id="506:2686" name="Delta Airlines" x="24.03118896484375" y="0" width="82" height="16" />
+                  </frame>
+                  <text id="506:2520" name="DL0824" x="208" y="0.000026702880859375" width="204" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="506:2521" name="Frame 1000005659" x="16" y="168" width="444" height="16">
+              <frame id="506:2522" name="Frame 1000005652" x="0" y="0" width="444" height="16">
+                <line id="506:2523" name="Line 1" x="0" y="8" width="145.5" height="0" />
+                <text id="506:2524" name="1h 12m Transit in Atlanta" x="149.5" y="0" width="145" height="16" />
+                <line id="506:2525" name="Line 2" x="298.5" y="8" width="145.5" height="0" />
+              </frame>
+            </frame>
+            <frame id="506:2532" name="Frame 1000005662" x="16" y="192" width="444" height="120">
+              <frame id="506:2533" name="Frame 1000005705" x="16" y="16" width="412" height="88">
+                <frame id="506:2534" name="Frame 1000005660" x="0" y="0" width="412" height="60">
+                  <frame id="506:2535" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                    <frame id="506:2536" name="Frame 1000005641" x="0" y="0" width="69" height="60">
+                      <text id="506:2537" name="Atlanta" x="0" y="0" width="46" height="16" />
+                      <text id="506:2538" name="10:00 AM" x="0" y="20" width="69" height="20" />
+                      <text id="506:2539" name="Sep 11" x="0" y="44" width="69" height="16" />
+                    </frame>
+                  </frame>
+                  <line id="506:2540" name="Line 3" x="96" y="30" width="94" height="0" />
+                  <frame id="506:2541" name="Frame 1000005652" x="198" y="22" width="16" height="16">
+                    <text id="506:2542" name="5h" x="0" y="0" width="16" height="16" />
+                  </frame>
+                  <line id="506:2543" name="Line 4" x="222" y="30" width="94" height="0" />
+                  <frame id="506:2544" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                    <frame id="506:2545" name="Frame 1000005641" x="2" y="0" width="86" height="60">
+                      <text id="506:2546" name="San Francisco" x="0" y="0" width="86" height="16" />
+                      <text id="506:2547" name="12:00 PM" x="20" y="20" width="66" height="20" />
+                      <text id="506:2548" name="Sep 11" x="0" y="44" width="86" height="16" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="506:2549" name="Frame 1000005703" x="0" y="72" width="412" height="16">
+                  <frame id="506:2550" name="Frame 1000005708" x="0" y="0" width="204" height="16.00005340576172">
+                    <frame id="506:2663" name="Frame 1000005721" x="0" y="0" width="20.03117561340332" height="16.00005340576172" />
+                    <text id="506:2555" name="Delta Airlines" x="24.03118896484375" y="0" width="82" height="16" />
+                  </frame>
+                  <text id="506:2556" name="DL0672" x="208" y="0.000026702880859375" width="204" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <text id="506:2560" name="Reach San Francisco by 12PM. Roam in the cit until Richa gets back from work." x="0" y="384" width="476" height="40" />
+      </frame>
+      <frame id="506:2986" name="Frame 1000005723" x="0" y="464" width="476" height="268">
+        <frame id="506:2474" name="Frame 1000005714" x="0" y="0" width="476" height="76">
+          <frame id="506:2475" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+            <text id="506:2477" name="Sep 12 - 14 (afternoon)" x="0" y="0" width="182" height="24" />
+            <text id="506:2476" name="DAY 11 - 13" x="198" y="4" width="278" height="16" />
+          </frame>
+          <text id="506:2478" name="2 and half days in San Francisco. Take 14th afternoon flight to San Diego" x="0" y="36" width="476" height="40" />
+        </frame>
+        <frame id="506:2943" name="3" x="0" y="92" width="476" height="176">
+          <frame id="506:2944" name="Frame 1000005701" x="16" y="16" width="444" height="16">
+            <text id="506:2945" name="SAN DIEGO - SAN FRANCISCO" x="0" y="0" width="216" height="16" />
+            <frame id="506:2946" name="Frame 1000005641" x="228" y="0" width="216" height="16">
+              <text id="506:2947" name="Booking ID:" x="93" y="0" width="70" height="16" />
+              <text id="506:2948" name="KC4E9V" x="167" y="0" width="49" height="16" />
+            </frame>
+          </frame>
+          <frame id="506:2949" name="Frame 1000005662" x="16" y="40" width="444" height="120">
+            <frame id="506:2950" name="Frame 1000005705" x="16" y="16" width="412" height="88">
+              <frame id="506:2951" name="Frame 1000005660" x="0" y="0" width="412" height="60">
+                <frame id="506:2952" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                  <frame id="506:2953" name="Frame 1000005641" x="0" y="0" width="86" height="60">
+                    <text id="506:2954" name="San Francisco" x="0" y="0" width="86" height="16" />
+                    <text id="506:2955" name="04:31 PM" x="0" y="20" width="64" height="20" />
+                    <text id="506:2956" name="Sep 14" x="0" y="44" width="86" height="16" />
+                  </frame>
+                </frame>
+                <line id="506:2957" name="Line 3" x="96" y="30" width="81" height="0" />
+                <frame id="506:2958" name="Frame 1000005652" x="185" y="22" width="42" height="16">
+                  <text id="506:2959" name="1h 48M" x="0" y="0" width="42" height="16" />
+                </frame>
+                <line id="506:2960" name="Line 4" x="235" y="30" width="81" height="0" />
+                <frame id="506:2961" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                  <frame id="506:2962" name="Frame 1000005641" x="23" y="0" width="65" height="60">
+                    <text id="506:2963" name="San Diego" x="2" y="0" width="63" height="16" />
+                    <text id="506:2964" name="06:19 PM" x="0" y="20" width="65" height="20" />
+                    <text id="506:2965" name="Sep 14" x="0" y="44" width="65" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="506:2966" name="Frame 1000005703" x="0" y="72" width="412" height="16">
+                <frame id="506:2967" name="Frame 1000005708" x="0" y="0" width="204" height="16.00005340576172">
+                  <frame id="506:2968" name="Frame 1000005720" x="0" y="0" width="19" height="16">
+                    <frame id="506:2969" name="Frontier_Airlines_idllU_dJcY_0 1" x="2" y="2" width="15" height="12" />
+                  </frame>
+                  <text id="506:2982" name="Frontier" x="23" y="0" width="49" height="16" />
+                </frame>
+                <text id="506:2983" name="3382" x="208" y="0.000026702880859375" width="204" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="506:2689" name="3" x="-1462" y="2823" width="596" height="842" hidden="true">
+    <frame id="506:2690" name="Frame 1000005716" x="60" y="60" width="476" height="708">
+      <frame id="506:2897" name="Frame 1000005717" x="0" y="0" width="476" height="88">
+        <frame id="506:2898" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:2899" name="Sep 14 (evening) - Sep 17" x="0" y="0" width="230" height="24" />
+          <text id="506:2900" name="DAY 13 - 16" x="246" y="4" width="230" height="16" />
+        </frame>
+        <text id="506:2901" name="3 days in San Diego with Seema Aunty, Prashant Uncle and Richa" x="0" y="36" width="476" height="20" />
+        <text id="506:2985" name="1 day trip to Los Angeles in these dates" x="0" y="68" width="476" height="20" />
+      </frame>
+      <frame id="506:2988" name="Frame 1000005717" x="0" y="128" width="476" height="282">
+        <frame id="506:2989" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:2990" name="Sep 17 (night) - Sep 20" x="0" y="0" width="230" height="24" />
+          <text id="506:2991" name="DAY 16 - 19" x="246" y="4" width="230" height="16" />
+        </frame>
+        <text id="506:2997" name="17th night flight ot Las Vegas" x="0" y="36" width="476" height="20" />
+        <frame id="506:2204" name="4" x="0" y="68" width="476" height="182">
+          <frame id="506:2205" name="Frame 1000005701" x="16" y="16" width="444" height="16">
+            <text id="506:2999" name="SAN DIEGO - LAS VEGAS" x="0" y="0" width="216" height="16" />
+            <frame id="506:2207" name="Frame 1000005641" x="228" y="0" width="216" height="16">
+              <text id="506:2208" name="Booking ID:" x="82" y="0" width="70" height="16" />
+              <text id="506:2209" name="KMMWTH" x="156" y="0" width="60" height="16" />
+            </frame>
+          </frame>
+          <frame id="506:2210" name="Frame 1000005662" x="16" y="40" width="444" height="120">
+            <frame id="506:2211" name="Frame 1000005705" x="16" y="16" width="412" height="88">
+              <frame id="506:2212" name="Frame 1000005660" x="0" y="0" width="412" height="60">
+                <frame id="506:2213" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                  <frame id="506:2214" name="Frame 1000005641" x="0" y="0" width="69" height="60">
+                    <text id="506:2215" name="San Diego" x="0" y="0" width="63" height="16" />
+                    <text id="506:2216" name="09:03 PM" x="0" y="20" width="69" height="20" />
+                    <text id="506:2217" name="Sep 17" x="0" y="44" width="69" height="16" />
+                  </frame>
+                </frame>
+                <line id="506:2218" name="Line 3" x="96" y="30" width="81" height="0" />
+                <frame id="506:2219" name="Frame 1000005652" x="185" y="22" width="42" height="16">
+                  <text id="506:2220" name="1h 27m" x="0" y="0" width="42" height="16" />
+                </frame>
+                <line id="506:2221" name="Line 4" x="235" y="30" width="81" height="0" />
+                <frame id="506:2222" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                  <frame id="506:2223" name="Frame 1000005641" x="22" y="0" width="66" height="60">
+                    <text id="506:2224" name="Las Vegas" x="5" y="0" width="61" height="16" />
+                    <text id="506:2225" name="10:30 PM" x="0" y="20" width="66" height="20" />
+                    <text id="506:2226" name="Sep 17" x="0" y="44" width="66" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="506:2227" name="Frame 1000005703" x="0" y="72" width="412" height="16">
+                <frame id="506:2228" name="Frame 1000005709" x="0" y="0" width="204" height="16.00005340576172">
+                  <frame id="506:2229" name="Frontier_Airlines_idllU_dJcY_0 1" x="0" y="0" width="19" height="16" />
+                  <text id="506:2242" name="Frontier" x="23" y="0" width="49" height="16" />
+                </frame>
+                <text id="506:2243" name="1326" x="208" y="0.000026702880859375" width="204" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <text id="506:2992" name="3 days in Las Vegas with Nattu &amp; Dhrumil" x="0" y="262" width="476" height="20" />
+      </frame>
+      <frame id="506:3008" name="Frame 1000005726" x="0" y="450" width="476" height="258">
+        <frame id="506:3005" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:3006" name="Sep 21 - Sep 24" x="0" y="0" width="230" height="24" />
+          <text id="506:3007" name="DAY 20 - 23" x="246" y="4" width="230" height="16" />
+        </frame>
+        <frame id="506:2164" name="5" x="0" y="40" width="476" height="182">
+          <frame id="506:2165" name="Frame 1000005701" x="16" y="16" width="444" height="16">
+            <text id="506:3003" name="LAS VEGAS - WASHINGTON" x="0" y="0" width="216" height="16" />
+            <frame id="506:2167" name="Frame 1000005641" x="228" y="0" width="216" height="16">
+              <text id="506:2168" name="Booking ID:" x="89" y="0" width="70" height="16" />
+              <text id="506:2169" name="WI92SW" x="163" y="0" width="53" height="16" />
+            </frame>
+          </frame>
+          <frame id="506:2170" name="Frame 1000005662" x="16" y="40" width="444" height="120">
+            <frame id="506:2171" name="Frame 1000005705" x="16" y="16" width="412" height="88">
+              <frame id="506:2172" name="Frame 1000005660" x="0" y="0" width="412" height="60">
+                <frame id="506:2173" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                  <frame id="506:2174" name="Frame 1000005641" x="0" y="0" width="65" height="60">
+                    <text id="506:2175" name="Las Vegas" x="0" y="0" width="61" height="16" />
+                    <text id="506:2176" name="10:46 PM" x="0" y="20" width="65" height="20" />
+                    <text id="506:2177" name="Sep 20" x="0" y="44" width="65" height="16" />
+                  </frame>
+                </frame>
+                <line id="506:2178" name="Line 3" x="96" y="30" width="79.5" height="0" />
+                <frame id="506:2179" name="Frame 1000005652" x="183.5" y="22" width="45" height="16">
+                  <text id="506:2180" name="4h 34m" x="0" y="0" width="45" height="16" />
+                </frame>
+                <line id="506:2181" name="Line 4" x="236.5" y="30" width="79.5" height="0" />
+                <frame id="506:2182" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                  <frame id="506:2183" name="Frame 1000005641" x="13" y="0" width="75" height="60">
+                    <text id="506:2184" name="Washington" x="0" y="0" width="75" height="16" />
+                    <text id="506:2185" name="06:20 AM" x="4" y="20" width="71" height="20" />
+                    <text id="506:2186" name="Sep 21" x="0" y="44" width="75" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="506:2187" name="Frame 1000005703" x="0" y="72" width="412" height="16">
+                <frame id="506:2188" name="Frame 1000005709" x="0" y="0" width="204" height="16.00005340576172">
+                  <frame id="506:2189" name="Frontier_Airlines_idllU_dJcY_0 1" x="0" y="0" width="19" height="16" />
+                  <text id="506:2202" name="Frontier" x="23" y="0" width="49" height="16" />
+                </frame>
+                <text id="506:2203" name="3494" x="208" y="0.000026702880859375" width="204" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <text id="506:2995" name="4 days in Washington" x="0" y="238" width="476" height="20" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="506:3009" name="4" x="-809" y="2823" width="596" height="842" hidden="true">
+    <frame id="506:3010" name="Frame 1000005716" x="60" y="60" width="476" height="552">
+      <frame id="506:3108" name="Frame 1000005715" x="0" y="0" width="476" height="88">
+        <frame id="506:3109" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:3110" name="Sep 25 - Sep 28" x="0" y="0" width="230" height="24" />
+          <text id="506:3111" name="DAY 24 - 27" x="246" y="4" width="230" height="16" />
+        </frame>
+        <text id="506:3112" name="4 days in New York City/New Jersey City" x="0" y="36" width="476" height="20" />
+        <text id="506:3113" name="Meet Asha fui in these days" x="0" y="68" width="476" height="20" />
+      </frame>
+      <frame id="506:3115" name="Frame 1000005727" x="0" y="128" width="476" height="56">
+        <frame id="506:3116" name="Frame 1000005713" x="0" y="0" width="476" height="24">
+          <text id="506:3117" name="Sep 29 - Oct 1" x="0" y="0" width="230" height="24" />
+          <text id="506:3118" name="DAY 28 - 30" x="246" y="4" width="230" height="16" />
+        </frame>
+        <text id="506:3119" name="Last 3 days in Washington. Night flight to India" x="0" y="36" width="476" height="20" />
+      </frame>
+      <frame id="506:3127" name="5" x="0" y="224" width="476" height="328">
+        <frame id="506:3128" name="Frame 1000005701" x="16" y="16" width="444" height="16">
+          <text id="506:3129" name="WASHINGTON - MUMBAI" x="0" y="0" width="216" height="16" />
+          <frame id="506:3194" name="Frame 1000005642" x="228" y="0" width="216" height="16">
+            <text id="506:3195" name="Booking ID:" x="93" y="0" width="70" height="16" />
+            <text id="506:3196" name="7472DQ" x="167" y="0" width="49" height="16" />
+          </frame>
+        </frame>
+        <frame id="506:3167" name="Frame 1000005702" x="16" y="40" width="444" height="120">
+          <frame id="506:3168" name="Frame 1000005705" x="16" y="16" width="412" height="88">
+            <frame id="506:3169" name="Frame 1000005660" x="0" y="0" width="412" height="60">
+              <frame id="506:3170" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                <frame id="506:3171" name="Frame 1000005641" x="0" y="0" width="75" height="60">
+                  <text id="506:3172" name="Washington" x="0" y="0" width="75" height="16" />
+                  <text id="506:3173" name="09:00 PM" x="0" y="20" width="71" height="20" />
+                  <text id="506:3174" name="Oct 1" x="0" y="44" width="75" height="16" />
+                </frame>
+              </frame>
+              <line id="506:3175" name="Line 3" x="96" y="30" width="76.5" height="0" />
+              <frame id="506:3176" name="Frame 1000005652" x="180.5" y="22" width="51" height="16">
+                <text id="506:3177" name="12h 50m" x="0" y="0" width="51" height="16" />
+              </frame>
+              <line id="506:3178" name="Line 4" x="239.5" y="30" width="76.5" height="0" />
+              <frame id="506:3179" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                <frame id="506:3180" name="Frame 1000005641" x="19" y="0" width="69" height="60">
+                  <text id="506:3181" name="Doha" x="36" y="0" width="33" height="16" />
+                  <text id="506:3182" name="04:50 PM" x="0" y="20" width="69" height="20" />
+                  <text id="506:3183" name="Oct 2" x="0" y="44" width="69" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="506:3184" name="Frame 1000005703" x="0" y="72" width="412" height="16">
+              <frame id="506:3185" name="Frame 1000005710" x="0" y="0" width="204" height="16">
+                <frame id="506:3186" name="Qatar_Airways_Symbol_0 1" x="0" y="0" width="16" height="16" />
+                <text id="506:3191" name="Qatar Airways" x="20" y="0" width="85" height="16" />
+              </frame>
+              <text id="506:3192" name="QR708" x="208" y="0" width="204" height="16" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="506:3224" name="Frame 1000005659" x="16" y="168" width="444" height="16">
+          <frame id="506:3225" name="Frame 1000005652" x="0" y="0" width="444" height="16">
+            <line id="506:3226" name="Line 1" x="0" y="8" width="148.5" height="0" />
+            <text id="506:3227" name="3h 50m Transit in Doha" x="152.5" y="0" width="139" height="16" />
+            <line id="506:3228" name="Line 2" x="295.5" y="8" width="148.5" height="0" />
+          </frame>
+        </frame>
+        <frame id="506:3198" name="Frame 1000005662" x="16" y="192" width="444" height="120">
+          <frame id="506:3199" name="Frame 1000005705" x="16" y="16" width="412" height="88">
+            <frame id="506:3200" name="Frame 1000005660" x="0" y="0" width="412" height="60">
+              <frame id="506:3201" name="Frame 1000005643" x="0" y="0" width="88" height="60">
+                <frame id="506:3202" name="Frame 1000005641" x="0" y="0" width="69" height="60">
+                  <text id="506:3203" name="Doha" x="0" y="0" width="33" height="16" />
+                  <text id="506:3204" name="08:40 PM" x="0" y="20" width="69" height="20" />
+                  <text id="506:3205" name="Oct 2" x="0" y="44" width="69" height="16" />
+                </frame>
+              </frame>
+              <line id="506:3206" name="Line 3" x="96" y="30" width="78.5" height="0" />
+              <frame id="506:3207" name="Frame 1000005652" x="182.5" y="22" width="47" height="16">
+                <text id="506:3208" name="3h 40m" x="0" y="0" width="47" height="16" />
+              </frame>
+              <line id="506:3209" name="Line 4" x="237.5" y="30" width="78.5" height="0" />
+              <frame id="506:3210" name="Frame 1000005644" x="324" y="0" width="88" height="60">
+                <frame id="506:3211" name="Frame 1000005641" x="18" y="0" width="70" height="60">
+                  <text id="506:3212" name="Mumbai" x="19" y="0" width="51" height="16" />
+                  <text id="506:3213" name="02:50 AM" x="0" y="20" width="70" height="20" />
+                  <text id="506:3214" name="Oct 3" x="0" y="44" width="70" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="506:3215" name="Frame 1000005703" x="0" y="72" width="412" height="16">
+              <frame id="506:3229" name="Frame 1000005706" x="0" y="0" width="204" height="16">
+                <frame id="506:3230" name="Frame 1000005722" x="0" y="0" width="16" height="16">
+                  <rounded-rectangle id="506:3231" name="image 16" x="1" y="1" width="14" height="14" />
+                </frame>
+                <text id="506:3232" name="Indigo" x="20" y="0" width="40" height="16" />
+              </frame>
+              <text id="506:3223" name="QR4770" x="208" y="0" width="204" height="16" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <rounded-rectangle id="506:2394" name="image 17" x="-3324" y="2855" width="486" height="340" hidden="true" />
+  <frame id="523:2298" name="Theme=Dark, Show text=Yes, Shape=Pill, Platform=iOS 1" x="3227" y="2905" width="188" height="44" />
+</canvas>

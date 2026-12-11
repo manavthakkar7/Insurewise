@@ -1,0 +1,275 @@
+{
+  "slug": "09-profile",
+  "id": "376:1917",
+  "name": "Profile",
+  "tag": "frame",
+  "x": "100",
+  "y": "100",
+  "width": "376",
+  "height": "812",
+  "hidden": null,
+  "child_count": 4,
+  "texts": [
+    {
+      "id": "378:2648",
+      "name": "Version 1.0.1",
+      "x": "0",
+      "y": "72",
+      "w": "376",
+      "h": "16"
+    },
+    {
+      "id": "380:2064",
+      "name": "M",
+      "x": "0",
+      "y": "10",
+      "w": "44",
+      "h": "24"
+    },
+    {
+      "id": "378:2546",
+      "name": "Manav Thakkar",
+      "x": "0",
+      "y": "0",
+      "w": "228",
+      "h": "24"
+    },
+    {
+      "id": "378:2547",
+      "name": "99204 56789",
+      "x": "0",
+      "y": "24",
+      "w": "228",
+      "h": "20"
+    },
+    {
+      "id": "378:2870",
+      "name": "Agencies",
+      "x": "32",
+      "y": "0",
+      "w": "148",
+      "h": "20"
+    },
+    {
+      "id": "380:1962",
+      "name": "+3",
+      "x": "2",
+      "y": "2",
+      "w": "16",
+      "h": "16"
+    },
+    {
+      "id": "380:2054",
+      "name": "Notifications",
+      "x": "32",
+      "y": "0",
+      "w": "252",
+      "h": "20"
+    },
+    {
+      "id": "380:1875",
+      "name": "Support",
+      "x": "32",
+      "y": "0",
+      "w": "252",
+      "h": "20"
+    },
+    {
+      "id": "458:3325",
+      "name": "Feedback",
+      "x": "32",
+      "y": "0",
+      "w": "252",
+      "h": "20"
+    },
+    {
+      "id": "458:3386",
+      "name": "About",
+      "x": "32",
+      "y": "0",
+      "w": "252",
+      "h": "20"
+    },
+    {
+      "id": "458:3392",
+      "name": "More",
+      "x": "32",
+      "y": "0",
+      "w": "252",
+      "h": "20"
+    }
+  ],
+  "instances": [
+    {
+      "tag": "instance",
+      "id": "378:2647",
+      "name": "Status",
+      "x": "16",
+      "y": "12",
+      "w": "344",
+      "h": "48"
+    },
+    {
+      "tag": "instance",
+      "id": "376:1933",
+      "name": "Frame 26534",
+      "x": "0",
+      "y": "0",
+      "w": "376",
+      "h": "104"
+    },
+    {
+      "tag": "instance",
+      "id": "376:1936",
+      "name": "Home Indicator",
+      "x": "0",
+      "y": "778",
+      "w": "376",
+      "h": "34"
+    },
+    {
+      "tag": "instance",
+      "id": "378:2548",
+      "name": "Outline / Arrows / Alt Arrow Down",
+      "x": "296",
+      "y": "30",
+      "w": "16.000000699382326",
+      "h": "15.99999974570801"
+    },
+    {
+      "tag": "instance",
+      "id": "378:2662",
+      "name": "Co. Icons",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "378:2732",
+      "name": "Co. Icons",
+      "x": "24",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "378:2698",
+      "name": "Co. Icons",
+      "x": "48",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "392:1581",
+      "name": "Outline / Arrows / Alt Arrow Down",
+      "x": "296",
+      "y": "18",
+      "w": "16.000000699382326",
+      "h": "15.99999974570801"
+    },
+    {
+      "tag": "instance",
+      "id": "380:2053",
+      "name": "Linear / Notifications / Bell ",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "392:1577",
+      "name": "Outline / Arrows / Alt Arrow Down",
+      "x": "296",
+      "y": "18",
+      "w": "16.000000699382326",
+      "h": "15.99999974570801"
+    },
+    {
+      "tag": "instance",
+      "id": "392:1579",
+      "name": "Outline / Arrows / Alt Arrow Down",
+      "x": "296",
+      "y": "18",
+      "w": "16.000000699382326",
+      "h": "15.99999974570801"
+    },
+    {
+      "tag": "instance",
+      "id": "458:3324",
+      "name": "Linear / Messages, Conversation  /  Letter Opened",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "458:3326",
+      "name": "Outline / Arrows / Alt Arrow Down",
+      "x": "296",
+      "y": "18",
+      "w": "16.000000699382326",
+      "h": "15.99999974570801"
+    },
+    {
+      "tag": "instance",
+      "id": "458:3385",
+      "name": "Linear / Essentional, UI / Info Circle",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "458:3387",
+      "name": "Outline / Arrows / Alt Arrow Down",
+      "x": "296",
+      "y": "18",
+      "w": "16.000000699382326",
+      "h": "15.99999974570801"
+    },
+    {
+      "tag": "instance",
+      "id": "458:3391",
+      "name": "Linear / Essentional, UI / Menu Dots ",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "458:3393",
+      "name": "Outline / Arrows / Alt Arrow Down",
+      "x": "296",
+      "y": "18",
+      "w": "16.000000699382326",
+      "h": "15.99999974570801"
+    },
+    {
+      "tag": "symbol",
+      "id": "380:2059",
+      "name": "Linear / Security / Shield Star",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "symbol",
+      "id": "458:3335",
+      "name": "Linear / Electronic, Devices / Headphones Round",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    }
+  ]
+}

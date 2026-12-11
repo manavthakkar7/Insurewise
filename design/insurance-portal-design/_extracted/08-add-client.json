@@ -1,0 +1,311 @@
+{
+  "slug": "08-add-client",
+  "id": "361:2809",
+  "name": "Add Client",
+  "tag": "frame",
+  "x": "1012",
+  "y": "100",
+  "width": "376",
+  "height": "812",
+  "hidden": null,
+  "child_count": 4,
+  "texts": [
+    {
+      "id": "361:3270",
+      "name": "Upload Document & Extract Details",
+      "x": "0",
+      "y": "0",
+      "w": "312",
+      "h": "20"
+    },
+    {
+      "id": "361:3278",
+      "name": "Upload Document and it extracts policy details and automatically fills the client details",
+      "x": "0",
+      "y": "24",
+      "w": "312",
+      "h": "32"
+    },
+    {
+      "id": "361:2997",
+      "name": "Policy Type*",
+      "x": "0",
+      "y": "0",
+      "w": "344",
+      "h": "20"
+    },
+    {
+      "id": "371:1688",
+      "name": "Fire",
+      "x": "24",
+      "y": "0",
+      "w": "25",
+      "h": "20"
+    },
+    {
+      "id": "371:1702",
+      "name": "Home",
+      "x": "24",
+      "y": "0",
+      "w": "39",
+      "h": "20"
+    },
+    {
+      "id": "371:1726",
+      "name": "Health",
+      "x": "24",
+      "y": "0",
+      "w": "43",
+      "h": "20"
+    },
+    {
+      "id": "371:1721",
+      "name": "Health Top-up",
+      "x": "24",
+      "y": "0",
+      "w": "95",
+      "h": "20"
+    },
+    {
+      "id": "371:1730",
+      "name": "Motor",
+      "x": "24",
+      "y": "0",
+      "w": "40",
+      "h": "20"
+    },
+    {
+      "id": "371:1692",
+      "name": "Travel",
+      "x": "24",
+      "y": "0",
+      "w": "40",
+      "h": "20"
+    },
+    {
+      "id": "371:1712",
+      "name": "Warehouse",
+      "x": "24",
+      "y": "2",
+      "w": "64",
+      "h": "16"
+    },
+    {
+      "id": "361:3014",
+      "name": "Agency*",
+      "x": "0",
+      "y": "0",
+      "w": "344",
+      "h": "20"
+    }
+  ],
+  "instances": [
+    {
+      "tag": "instance",
+      "id": "361:2994",
+      "name": "Input Fields",
+      "x": "0",
+      "y": "0",
+      "w": "344",
+      "h": "72"
+    },
+    {
+      "tag": "instance",
+      "id": "361:2995",
+      "name": "Input Fields",
+      "x": "0",
+      "y": "96",
+      "w": "344",
+      "h": "72"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1687",
+      "name": "Policy Type/Property 1=Linear, Property 2=Nature, Travel, Property 3=Property 38",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1701",
+      "name": "Policy Type/Property 1=Linear, Property 2=Building, Infrastructure, Property 3=Property 38",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1725",
+      "name": "Linear / Like / Heart Angle",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1720",
+      "name": "Linear / Like / Hearts",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1729",
+      "name": "Linear / Transport, Parts, Service / Scooter",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1691",
+      "name": "Linear / Map & Location / Globus",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1711",
+      "name": "Linear / Building, Infrastructure / Garage",
+      "x": "0",
+      "y": "0",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3018",
+      "name": "Pills",
+      "x": "0",
+      "y": "0",
+      "w": "89",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3021",
+      "name": "Pills",
+      "x": "101",
+      "y": "0",
+      "w": "112",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3017",
+      "name": "Pills",
+      "x": "225",
+      "y": "0",
+      "w": "118",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3020",
+      "name": "Pills",
+      "x": "0",
+      "y": "48",
+      "w": "89",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3019",
+      "name": "Pills",
+      "x": "101",
+      "y": "48",
+      "w": "82",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3016",
+      "name": "Pills",
+      "x": "195",
+      "y": "48",
+      "w": "138",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3023",
+      "name": "Input Fields",
+      "x": "0",
+      "y": "0",
+      "w": "164",
+      "h": "72"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3024",
+      "name": "Input Fields",
+      "x": "180",
+      "y": "0",
+      "w": "164",
+      "h": "72"
+    },
+    {
+      "tag": "instance",
+      "id": "361:3025",
+      "name": "Input Fields",
+      "x": "0",
+      "y": "628",
+      "w": "344",
+      "h": "72"
+    },
+    {
+      "tag": "instance",
+      "id": "361:2811",
+      "name": "Frame 26534",
+      "x": "0",
+      "y": "0",
+      "w": "376",
+      "h": "104"
+    },
+    {
+      "tag": "instance",
+      "id": "361:2582",
+      "name": "Status",
+      "x": "16",
+      "y": "12",
+      "w": "344",
+      "h": "48"
+    },
+    {
+      "tag": "instance",
+      "id": "361:2578",
+      "name": "Status",
+      "x": "16",
+      "y": "72",
+      "w": "344",
+      "h": "48"
+    },
+    {
+      "tag": "instance",
+      "id": "361:2810",
+      "name": "Home Indicator",
+      "x": "0",
+      "y": "778",
+      "w": "376",
+      "h": "34"
+    },
+    {
+      "tag": "symbol",
+      "id": "361:3281",
+      "name": "Linear / Arrows Action / Upload Minimalistic",
+      "x": "140",
+      "y": "0",
+      "w": "32",
+      "h": "32"
+    }
+  ]
+}

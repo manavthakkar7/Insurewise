@@ -1,0 +1,66 @@
+{
+  "slug": "20-reminders",
+  "id": "400:2717",
+  "name": "Reminder",
+  "tag": "frame",
+  "x": "556",
+  "y": "100",
+  "width": "376",
+  "height": "812",
+  "hidden": null,
+  "child_count": 4,
+  "texts": [
+    {
+      "id": "407:2855",
+      "name": "Call Narendra Sanghani for renewal",
+      "x": "0",
+      "y": "0",
+      "w": "308",
+      "h": "22"
+    },
+    {
+      "id": "407:2859",
+      "name": "Tomorrow, 7:00 PM",
+      "x": "0",
+      "y": "0",
+      "w": "128",
+      "h": "20"
+    },
+    {
+      "id": "407:3076",
+      "name": "Collect Wadhwani\u2019s file",
+      "x": "0",
+      "y": "0",
+      "w": "308",
+      "h": "22"
+    },
+    {
+      "id": "407:3078",
+      "name": "18/03/27, Full day",
+      "x": "0",
+      "y": "0",
+      "w": "116",
+      "h": "20"
+    }
+  ],
+  "instances": [
+    {
+      "tag": "instance",
+      "id": "400:2733",
+      "name": "Frame 26534",
+      "x": "0",
+      "y": "0",
+      "w": "376",
+      "h": "104"
+    },
+    {
+      "tag": "instance",
+      "id": "400:2736",
+      "name": "Home Indicator",
+      "x": "0",
+      "y": "778",
+      "w": "376",
+      "h": "34"
+    }
+  ]
+}

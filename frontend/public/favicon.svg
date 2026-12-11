@@ -1,0 +1,21 @@
+<svg width="116" height="116" viewBox="0 0 116 116" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="116" height="116" fill="white"/>
+<g clip-path="url(#clip0_454_49)">
+<g id="Repeat group 5_inner" data-figma-trr="r8u3-0f">
+<rect x="49.0763" y="8.55237" width="17.6191" height="24.6667" rx="6" fill="#0070FA"/>
+</g>
+<use xlink:href="#Repeat%20group%205_inner" transform="translate(57.8858 -23.9771) rotate(45)"/>
+<use xlink:href="#Repeat%20group%205_inner" transform="translate(115.772 1.40936e-05) rotate(90)"/>
+<use xlink:href="#Repeat%20group%205_inner" transform="translate(139.749 57.8858) rotate(135)"/>
+<use xlink:href="#Repeat%20group%205_inner" transform="translate(115.772 115.772) rotate(-180)"/>
+<use xlink:href="#Repeat%20group%205_inner" transform="translate(57.8858 139.749) rotate(-135)"/>
+<use xlink:href="#Repeat%20group%205_inner" transform="translate(-1.22536e-05 115.772) rotate(-90)"/>
+<use xlink:href="#Repeat%20group%205_inner" transform="translate(-23.9771 57.8858) rotate(-45)"/>
+</g>
+<path d="M48.5964 79.7823V103C48.5964 105.761 50.835 108 53.5964 108H61.5243C64.2857 108 66.5243 105.761 66.5243 103V79.4189L83.825 96.3581C85.7688 98.2613 88.8773 98.2613 90.821 96.3582L96.3511 90.9437C98.3537 88.9829 98.3537 85.7592 96.3511 83.7984L70.4228 58.412L66.5243 54.5947L63.3428 51.4798C60.2328 48.4348 55.2592 48.4348 52.1492 51.4798L48.5964 54.9583L45.0691 58.412L19.6232 83.3262C17.6305 85.2773 17.6192 88.4816 19.5981 90.4467L25.4282 96.2362C27.397 98.1912 30.5811 98.1694 32.5228 96.1876L48.5964 79.7823Z" fill-rule="evenodd" clip-rule="evenodd" fill="#32DA82"/>
+<defs>
+<clipPath id="clip0_454_49">
+<rect width="100" height="59" fill="white" transform="translate(8 8)"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,85 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: insurewise
+  datasource:
+    # Embedded, file-based H2: zero setup. Data lives in backend/data/.
+    url: ${DB_URL:jdbc:h2:file:./data/insurewise;AUTO_SERVER=TRUE}
+    username: ${DB_USER:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: true
+    properties:
+      hibernate.jdbc.time_zone: Asia/Kolkata
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 30MB
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  version: 1.0.1
+  timezone: Asia/Kolkata
+  google:
+    # Google OAuth 2.0 Web client ID (xxxx.apps.googleusercontent.com).
+    # Leave empty to use the developer login only.
+    client-id: ${GOOGLE_CLIENT_ID:}
+  auth:
+    # Developer login works without Google. Set DEV_LOGIN_ENABLED=false in production.
+    dev-login-enabled: ${DEV_LOGIN_ENABLED:true}
+  jwt:
+    secret: ${JWT_SECRET:insurewise-dev-secret-change-me-please-0123456789-abcdefghijklmnopqrstuvwxyz}
+    ttl-hours: ${JWT_TTL_HOURS:168}
+  storage:
+    dir: ${STORAGE_DIR:./uploads}
+  cors:
+    origins: ${CORS_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+  seed:
+    enabled: ${SEED_ENABLED:true}
+    # Demo data is owned by this account. Set it to your Google email so
+    # Google sign-in lands on the seeded book of business.
+    owner-email: ${SEED_OWNER_EMAIL:manav@insurewise.local}
+    owner-name: ${SEED_OWNER_NAME:Manav Thakkar}
+  renewals:
+    # Days after expiry a policy keeps the 'Expired' pill in Renewals; older ones become LAPSED and drop out.
+    expired-window-days: ${EXPIRED_WINDOW_DAYS:30}
+  jobs:
+    # Renewal + reminder notification job (cron, server time zone)
+    notifications-cron: ${NOTIFY_CRON:0 */15 * * * *}
+
+  messaging:
+    # none = free deep links only (wa.me / sms:) that open the agent's own app.
+    # twilio = also allow server-side sending via TwilioWhatsAppProvider (see README).
+    provider: ${MESSAGING_PROVIDER:none}
+    twilio:
+      account-sid: ${TWILIO_ACCOUNT_SID:}
+      auth-token: ${TWILIO_AUTH_TOKEN:}
+      from: ${TWILIO_FROM:}
+  ocr:
+    # Folder containing eng.traineddata (bundled in backend/tessdata)
+    tessdata: ${TESSDATA_DIR:./tessdata}
+    language: ${OCR_LANG:eng}
+    max-pages: ${OCR_MAX_PAGES:4}
+
+gemini:
+  # Free-tier Gemini key. Never log this value. Leave empty to use Tesseract only.
+  api-key: ${GEMINI_API_KEY:}
+  model: ${GEMINI_MODEL:gemini-3.5-flash-lite}
+  timeout-ms: ${GEMINI_TIMEOUT_MS:30000}
+
+logging:
+  level:
+    com.insurewise: INFO

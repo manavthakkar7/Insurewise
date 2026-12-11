@@ -1,0 +1,20 @@
+# build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+# local runtime data
+backend/data/
+backend/uploads/
+logs/
+.pids.json
+.share.json
+# secrets
+local.env
+.gemini-key
+*.env.local
+.env
+e2e/node_modules
+# production secrets and backup output
+deploy/.env
+deploy/backups/
+deploy/.rclone.conf

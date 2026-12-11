@@ -1,0 +1,391 @@
+{
+  "slug": "10-notifications-a",
+  "id": "459:3464",
+  "name": "Notifications",
+  "tag": "frame",
+  "x": "556",
+  "y": "100",
+  "width": "376",
+  "height": "812",
+  "hidden": null,
+  "child_count": 4,
+  "texts": [
+    {
+      "id": "459:3532",
+      "name": "CB",
+      "x": "0",
+      "y": "0",
+      "w": "24",
+      "h": "24"
+    },
+    {
+      "id": "459:3534",
+      "name": "Care Health",
+      "x": "0",
+      "y": "0",
+      "w": "248",
+      "h": "22"
+    },
+    {
+      "id": "459:3726",
+      "name": "Health",
+      "x": "18",
+      "y": "0",
+      "w": "93",
+      "h": "16"
+    },
+    {
+      "id": "459:3760",
+      "name": "CB",
+      "x": "0",
+      "y": "0",
+      "w": "24",
+      "h": "24"
+    },
+    {
+      "id": "459:3762",
+      "name": "National Insurance Co. Ltd.",
+      "x": "0",
+      "y": "0",
+      "w": "248",
+      "h": "22"
+    },
+    {
+      "id": "459:3766",
+      "name": "Health",
+      "x": "18",
+      "y": "0",
+      "w": "93",
+      "h": "16"
+    },
+    {
+      "id": "459:4075",
+      "name": "CB",
+      "x": "0",
+      "y": "0",
+      "w": "24",
+      "h": "24"
+    },
+    {
+      "id": "459:4077",
+      "name": "National Insurance Co. Ltd.",
+      "x": "0",
+      "y": "0",
+      "w": "248",
+      "h": "22"
+    },
+    {
+      "id": "459:4081",
+      "name": "Manisha Thakkar",
+      "x": "18",
+      "y": "0",
+      "w": "96",
+      "h": "16"
+    },
+    {
+      "id": "459:4109",
+      "name": "CB",
+      "x": "0",
+      "y": "0",
+      "w": "24",
+      "h": "24"
+    },
+    {
+      "id": "459:4111",
+      "name": "National Insurance Co. Ltd.",
+      "x": "0",
+      "y": "0",
+      "w": "248",
+      "h": "22"
+    },
+    {
+      "id": "459:4115",
+      "name": "Manav Thakkar",
+      "x": "18",
+      "y": "0",
+      "w": "86",
+      "h": "16"
+    },
+    {
+      "id": "459:4143",
+      "name": "CB",
+      "x": "0",
+      "y": "0",
+      "w": "24",
+      "h": "24"
+    },
+    {
+      "id": "459:4145",
+      "name": "Bajaj Allianz",
+      "x": "0",
+      "y": "0",
+      "w": "248",
+      "h": "22"
+    },
+    {
+      "id": "459:4149",
+      "name": "Prashant Thakkar",
+      "x": "18",
+      "y": "0",
+      "w": "99",
+      "h": "16"
+    },
+    {
+      "id": "459:3984",
+      "name": "CB",
+      "x": "0",
+      "y": "0",
+      "w": "24",
+      "h": "24"
+    },
+    {
+      "id": "459:3986",
+      "name": "Generali Central",
+      "x": "0",
+      "y": "0",
+      "w": "248",
+      "h": "22"
+    },
+    {
+      "id": "459:3990",
+      "name": "Sameer Thakkar",
+      "x": "18",
+      "y": "0",
+      "w": "92",
+      "h": "16"
+    },
+    {
+      "id": "459:4201",
+      "name": "CB",
+      "x": "0",
+      "y": "0",
+      "w": "24",
+      "h": "24"
+    },
+    {
+      "id": "459:4203",
+      "name": "Tata AIG",
+      "x": "0",
+      "y": "0",
+      "w": "248",
+      "h": "22"
+    },
+    {
+      "id": "459:4207",
+      "name": "Parth Thakkar",
+      "x": "18",
+      "y": "0",
+      "w": "79",
+      "h": "16"
+    }
+  ],
+  "instances": [
+    {
+      "tag": "instance",
+      "id": "459:3465",
+      "name": "Frame 26534",
+      "x": "0",
+      "y": "0",
+      "w": "376",
+      "h": "104"
+    },
+    {
+      "tag": "instance",
+      "id": "459:3743",
+      "name": "Agency Logos",
+      "x": "0",
+      "y": "2",
+      "w": "36",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "463:4704",
+      "name": "Linear / Essentional, UI / Menu Dots ",
+      "x": "8",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "459:3756",
+      "name": "Agency Logos",
+      "x": "0",
+      "y": "2",
+      "w": "36",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "459:3765",
+      "name": "Linear / Users / User Rounded",
+      "x": "0",
+      "y": "0",
+      "w": "16",
+      "h": "16"
+    },
+    {
+      "tag": "instance",
+      "id": "463:4794",
+      "name": "Linear / Essentional, UI / Menu Dots ",
+      "x": "8",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4071",
+      "name": "Agency Logos",
+      "x": "0",
+      "y": "2",
+      "w": "36",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4080",
+      "name": "Linear / Users / User Rounded",
+      "x": "0",
+      "y": "0",
+      "w": "16",
+      "h": "16"
+    },
+    {
+      "tag": "instance",
+      "id": "463:4800",
+      "name": "Linear / Essentional, UI / Menu Dots ",
+      "x": "8",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4105",
+      "name": "Agency Logos",
+      "x": "0",
+      "y": "2",
+      "w": "36",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4114",
+      "name": "Linear / Users / User Rounded",
+      "x": "0",
+      "y": "0",
+      "w": "16",
+      "h": "16"
+    },
+    {
+      "tag": "instance",
+      "id": "463:4806",
+      "name": "Linear / Essentional, UI / Menu Dots ",
+      "x": "8",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4139",
+      "name": "Agency Logos",
+      "x": "0",
+      "y": "2",
+      "w": "36",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4148",
+      "name": "Linear / Users / User Rounded",
+      "x": "0",
+      "y": "0",
+      "w": "16",
+      "h": "16"
+    },
+    {
+      "tag": "instance",
+      "id": "463:4812",
+      "name": "Linear / Essentional, UI / Menu Dots ",
+      "x": "8",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "459:3980",
+      "name": "Agency Logos",
+      "x": "0",
+      "y": "2",
+      "w": "36",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "459:3989",
+      "name": "Linear / Users / User Rounded",
+      "x": "0",
+      "y": "0",
+      "w": "16",
+      "h": "16"
+    },
+    {
+      "tag": "instance",
+      "id": "463:4818",
+      "name": "Linear / Essentional, UI / Menu Dots ",
+      "x": "8",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4197",
+      "name": "Agency Logos",
+      "x": "0",
+      "y": "2",
+      "w": "36",
+      "h": "36"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4206",
+      "name": "Linear / Users / User Rounded",
+      "x": "0",
+      "y": "0",
+      "w": "16",
+      "h": "16"
+    },
+    {
+      "tag": "instance",
+      "id": "463:4824",
+      "name": "Linear / Essentional, UI / Menu Dots ",
+      "x": "8",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "459:4254",
+      "name": "Home Indicator",
+      "x": "0",
+      "y": "778",
+      "w": "376",
+      "h": "34"
+    },
+    {
+      "tag": "symbol",
+      "id": "459:3728",
+      "name": "Linear / Users / User Rounded",
+      "x": "0",
+      "y": "0",
+      "w": "16",
+      "h": "16"
+    }
+  ]
+}

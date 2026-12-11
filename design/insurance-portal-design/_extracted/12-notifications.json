@@ -1,0 +1,100 @@
+{
+  "slug": "12-notifications-c",
+  "id": "398:1876",
+  "name": "Notifications",
+  "tag": "frame",
+  "x": "1468",
+  "y": "100",
+  "width": "376",
+  "height": "812",
+  "hidden": null,
+  "child_count": 2,
+  "texts": [
+    {
+      "id": "398:1882",
+      "name": "Enable All",
+      "x": "0",
+      "y": "0",
+      "w": "66",
+      "h": "20"
+    },
+    {
+      "id": "398:1883",
+      "name": "Turn on all notifications.",
+      "x": "0",
+      "y": "24",
+      "w": "272",
+      "h": "16"
+    },
+    {
+      "id": "398:1889",
+      "name": "Reminders",
+      "x": "0",
+      "y": "0",
+      "w": "72",
+      "h": "20"
+    },
+    {
+      "id": "398:1890",
+      "name": "Alerts for upcoming reminders",
+      "x": "0",
+      "y": "24",
+      "w": "170",
+      "h": "16"
+    },
+    {
+      "id": "398:1894",
+      "name": "Renewals",
+      "x": "0",
+      "y": "0",
+      "w": "64",
+      "h": "20"
+    },
+    {
+      "id": "398:1895",
+      "name": "Alerts for upcoming renewals of 1 week",
+      "x": "0",
+      "y": "24",
+      "w": "219",
+      "h": "16"
+    }
+  ],
+  "instances": [
+    {
+      "tag": "instance",
+      "id": "398:2384",
+      "name": "Frame 26534",
+      "x": "0",
+      "y": "0",
+      "w": "376",
+      "h": "104"
+    },
+    {
+      "tag": "instance",
+      "id": "398:1884",
+      "name": "Toggle",
+      "x": "280",
+      "y": "0",
+      "w": "64",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "398:1886",
+      "name": "Toggle",
+      "x": "280",
+      "y": "0",
+      "w": "64",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "398:1896",
+      "name": "Toggle",
+      "x": "280",
+      "y": "0",
+      "w": "64",
+      "h": "28"
+    }
+  ]
+}

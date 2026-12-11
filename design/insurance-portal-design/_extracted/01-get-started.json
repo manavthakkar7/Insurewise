@@ -1,0 +1,229 @@
+{
+  "slug": "01-get-started",
+  "id": "319:1082",
+  "name": "Get Started",
+  "tag": "frame",
+  "x": "100",
+  "y": "100",
+  "width": "376",
+  "height": "812",
+  "hidden": null,
+  "child_count": 5,
+  "texts": [
+    {
+      "id": "319:1084",
+      "name": "Your insurance operations, simplified.",
+      "x": "0",
+      "y": "0",
+      "w": "328",
+      "h": "72"
+    },
+    {
+      "id": "319:1085",
+      "name": "A simple way to manage clients, policies, renewals, and essential resources.",
+      "x": "0",
+      "y": "80",
+      "w": "328",
+      "h": "48"
+    },
+    {
+      "id": "523:2472",
+      "name": "Sign in with Google",
+      "x": "90",
+      "y": "0",
+      "w": "148",
+      "h": "24"
+    },
+    {
+      "id": "319:1705",
+      "name": "Health",
+      "x": "0",
+      "y": "0",
+      "w": "80",
+      "h": "20"
+    },
+    {
+      "id": "319:1710",
+      "name": "Fire",
+      "x": "0",
+      "y": "0",
+      "w": "80",
+      "h": "20"
+    },
+    {
+      "id": "319:1716",
+      "name": "House",
+      "x": "0",
+      "y": "32",
+      "w": "80",
+      "h": "20"
+    },
+    {
+      "id": "319:1722",
+      "name": "Top Up",
+      "x": "16.5",
+      "y": "0",
+      "w": "47",
+      "h": "20"
+    },
+    {
+      "id": "319:1727",
+      "name": "Warehouse",
+      "x": "0",
+      "y": "0",
+      "w": "80",
+      "h": "20"
+    },
+    {
+      "id": "319:1732",
+      "name": "P.A.",
+      "x": "0",
+      "y": "0",
+      "w": "80",
+      "h": "20"
+    },
+    {
+      "id": "319:1737",
+      "name": "Motor",
+      "x": "20.5",
+      "y": "0",
+      "w": "39",
+      "h": "20"
+    },
+    {
+      "id": "319:1742",
+      "name": "P.A.",
+      "x": "0",
+      "y": "0",
+      "w": "80",
+      "h": "20"
+    },
+    {
+      "id": "319:1747",
+      "name": "Travel",
+      "x": "0",
+      "y": "0",
+      "w": "80",
+      "h": "20"
+    }
+  ],
+  "instances": [
+    {
+      "tag": "instance",
+      "id": "523:2216",
+      "name": "Social icon",
+      "x": "58",
+      "y": "2",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1130",
+      "name": "WiFi Signal / Light",
+      "x": "24",
+      "y": "0",
+      "w": "16",
+      "h": "14"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1131",
+      "name": "Battery / Light",
+      "x": "44",
+      "y": "0",
+      "w": "25",
+      "h": "14"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1132",
+      "name": "Time / Light",
+      "x": "16",
+      "y": "2",
+      "w": "32",
+      "h": "21"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1703",
+      "name": "Bold / Like / Heart ",
+      "x": "26",
+      "y": "0",
+      "w": "28",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1708",
+      "name": "Bold / Nature, Travel / Flame",
+      "x": "26",
+      "y": "0",
+      "w": "28",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1715",
+      "name": "Bold / Building, Infrastructure / Home",
+      "x": "1",
+      "y": "1",
+      "w": "26",
+      "h": "26"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1720",
+      "name": "Bold / Medicine / Health",
+      "x": "26",
+      "y": "0",
+      "w": "28",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1725",
+      "name": "Bold / Building, Infrastructure / Garage",
+      "x": "26",
+      "y": "0",
+      "w": "28",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1730",
+      "name": "Bold / Medicine / Bone Broken",
+      "x": "26",
+      "y": "0",
+      "w": "28",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1735",
+      "name": "Bold / Transport, Parts, Service / Scooter",
+      "x": "26",
+      "y": "0",
+      "w": "28",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1740",
+      "name": "Bold / Medicine / Bone Broken",
+      "x": "26",
+      "y": "0",
+      "w": "28",
+      "h": "28"
+    },
+    {
+      "tag": "instance",
+      "id": "319:1745",
+      "name": "Bold / Map & Location / Globus",
+      "x": "26",
+      "y": "0",
+      "w": "28",
+      "h": "28"
+    }
+  ]
+}

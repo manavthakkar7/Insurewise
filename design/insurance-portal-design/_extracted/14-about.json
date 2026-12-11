@@ -1,0 +1,41 @@
+{
+  "slug": "14-about",
+  "id": "398:2042",
+  "name": "About",
+  "tag": "frame",
+  "x": "2380",
+  "y": "100",
+  "width": "376",
+  "height": "812",
+  "hidden": null,
+  "child_count": 2,
+  "texts": [
+    {
+      "id": "398:2046",
+      "name": "Terms & Conditions",
+      "x": "0",
+      "y": "0",
+      "w": "131",
+      "h": "20"
+    },
+    {
+      "id": "398:2049",
+      "name": "Privacy Policy",
+      "x": "0",
+      "y": "0",
+      "w": "94",
+      "h": "20"
+    }
+  ],
+  "instances": [
+    {
+      "tag": "instance",
+      "id": "400:2605",
+      "name": "Frame 26534",
+      "x": "0",
+      "y": "0",
+      "w": "376",
+      "h": "104"
+    }
+  ]
+}

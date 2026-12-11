@@ -1,0 +1,84 @@
+{
+  "slug": "22-sort-popup",
+  "id": "371:1854",
+  "name": "Sort",
+  "tag": "frame",
+  "x": "292",
+  "y": "100",
+  "width": "171",
+  "height": "152",
+  "hidden": null,
+  "child_count": 4,
+  "texts": [
+    {
+      "id": "371:1894",
+      "name": "Client Name (A-Z)",
+      "x": "0",
+      "y": "0",
+      "w": "119",
+      "h": "20"
+    },
+    {
+      "id": "371:1898",
+      "name": "Client Name (Z-A)",
+      "x": "0",
+      "y": "0",
+      "w": "119",
+      "h": "20"
+    },
+    {
+      "id": "371:1902",
+      "name": "Policy (Latest)",
+      "x": "0",
+      "y": "0",
+      "w": "94",
+      "h": "20"
+    },
+    {
+      "id": "371:1906",
+      "name": "Policy (Oldest)",
+      "x": "0",
+      "y": "0",
+      "w": "96",
+      "h": "20"
+    }
+  ],
+  "instances": [
+    {
+      "tag": "instance",
+      "id": "371:1892",
+      "name": "Checkbox",
+      "x": "12",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1896",
+      "name": "Checkbox",
+      "x": "12",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1900",
+      "name": "Checkbox",
+      "x": "12",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    },
+    {
+      "tag": "instance",
+      "id": "371:1904",
+      "name": "Checkbox",
+      "x": "12",
+      "y": "8",
+      "w": "20",
+      "h": "20"
+    }
+  ]
+}

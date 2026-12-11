@@ -1,0 +1,12 @@
+{
+  "name": "insurewise-e2e",
+  "private": true,
+  "type": "module",
+  "description": "API + browser checks. Start backend (:8080) and frontend (:5173) on a fresh database first.",
+  "scripts": {
+    "api": "node verify.mjs && node verify-phase2.mjs",
+    "ui": "node ui.mjs && node ui-phase2.mjs",
+    "shots": "node shots.mjs && node shots-phase2.mjs"
+  },
+  "dependencies": { "playwright-core": "^1.65.1" }
+}

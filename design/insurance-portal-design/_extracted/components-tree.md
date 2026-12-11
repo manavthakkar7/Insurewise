@@ -1,0 +1,163 @@
+# Components section
+
+- section `157:893` **Components** (1992×1154 at 3127,-517)
+  - frame `74:753` **Status** (97×196 at 338,490)
+    - symbol `74:752` **Property 1=Default** (64×24 at 13,20)
+    - symbol `74:754` **Property 1=Expired** (57×24 at 20,64)
+    - symbol `74:757` **Property 1=few days left** (51×24 at 26,108)
+    - symbol `74:760` **Property 1=Renewed** (66×24 at 11,152)
+  - frame `74:1039` **Agency Logos** (188×132 at 100,490)
+    - symbol `74:1038` **Property 1=Tata** (36×36 at 20,20)
+    - symbol `74:1040` **Property 1=HDFC** (36×36 at 76,20)
+    - symbol `74:1064` **Property 1=NIC** (36×36 at 132,20)
+    - symbol `74:1088` **Property 1=Care** (36×36 at 20,76)
+    - symbol `74:1112` **Property 1=Generali** (36×36 at 76,76)
+    - symbol `237:3993` **Property 1=Variant6** (36×36 at 132,76)
+  - frame `74:1352` **Nav Bar** (416×436 at 851,415)
+    - symbol `74:1351` **Property 1=Home** (376×84 at 20,20)
+    - symbol `74:1353` **Property 1=Clients** (376×84 at 20,124)
+    - symbol `74:1379` **Property 1=Renewals** (376×84 at 20,228)
+    - symbol `74:1415` **Property 1=Resources** (376×84 at 20,332)
+  - frame `91:583` **Alert Banners** (384×220 at 566,100)
+    - symbol `91:582` **Renewals=Due** (344×44 at 20,20)
+    - symbol `91:584` **Renewals=None** (344×44 at 20,88)
+    - symbol `91:663` **Renewals=Renewed** (344×44 at 20,156)
+  - frame `91:805` **Frame 26531** (146.66665649414062×228 at 1000,100)
+    - symbol `91:804` **Property 1=Idle** (106.66666412353516×84 at 20,20)
+    - symbol `91:806` **Property 1=Press** (106.66666412353516×84 at 20,124)
+  - frame `91:847` **Frame 26532** (146.6666717529297×228 at 1166.66650390625,100)
+    - symbol `91:846` **Property 1=Default** (106.66667175292969×84 at 20,20)
+    - symbol `91:848` **Property 1=Variant2** (106.66667175292969×84 at 20,124)
+  - frame `91:854` **Frame 26530** (146.6666717529297×228 at 1333.3330078125,100)
+    - symbol `91:853` **Property 1=Default** (106.66667175292969×84 at 20,20)
+    - symbol `91:855` **Property 1=Variant2** (106.66667175292969×84 at 20,124)
+  - frame `91:879` **Button** (146.6666717529297×284 at 1317,415)
+    - symbol `91:878` **Property 1=Default** (106.66667175292969×68 at 20,20)
+    - symbol `91:880` **Property 1=Pressed** (106.66667175292969×68 at 20,108)
+    - symbol `91:883` **Property 1=Clicked** (106.66667175292969×68 at 20,196)
+  - frame `105:2294` **More** (376×200 at 338,792)
+    - frame `105:2295` **Frame 10329** (352×160 at 12,8)
+      - frame `105:2296` **Frame 2547** (36×4 at 158,0)
+      - frame `105:2297` **Frame 10555** (352×136 at 0,24)
+        - text `105:2298` **More** (344×24 at 0,0)
+        - frame `105:2414` **Frame 26576** (352×100 at 0,36)
+          - … 4 children omitted
+  - frame `184:1077` **Pills** (156×192 at 100,650)
+    - symbol `184:1076` **Property 1=Default** (114×40 at 20,20)
+    - symbol `184:1106` **Property 1=Variant2** (104×36 at 20,80)
+    - symbol `184:1134` **Property 1=Variant3** (87×32 at 20,136)
+  - frame `202:2659` **Frame 26534** (416×268 at 1317,876)
+    - symbol `184:1468` **Property 1=Default** (376×104 at 20,20)
+    - symbol `202:2660` **Property 1=Variant2** (376×104 at 20,144)
+  - frame `237:1678` **Co. Icons** (140×100 at 100,892)
+    - symbol `237:1677` **Property 1=HDFC** (20×20 at 20,20)
+    - symbol `237:1679` **Property 1=TATA** (20×20 at 60,20)
+    - symbol `237:1686` **Property 1=NIC** (20×20 at 100,20)
+    - symbol `237:1713` **Property 1=Generali** (20×20 at 20,60)
+    - symbol `237:1727` **Property 1=Care** (20×20 at 60,60)
+    - symbol `237:1741` **Property 1=Bajaj** (20×20 at 100,60)
+  - instance `314:2552` **gmail** (24×24 at 538,338)
+  - frame `248:9843` **Client Cards** (416×326.0000305175781 at 100,100)
+    - symbol `248:9842` **Card Type=Renewal** (376×72.0000228881836 at 20,20)
+    - symbol `314:2301` **Card Type=Client** (376×72.0000228881836 at 20,234)
+    - symbol `282:1483` **Card Type=Variant2** (376×82 at 20,122)
+  - frame `314:2670` **whatsapp** (24×24 at 566,338)
+  - frame `325:3825` **Status** (368×156 at 1524,100)
+    - symbol `325:3824` **Property 1=Default** (328×48 at 20,20)
+    - symbol `325:3826` **Property 1=Variant2** (328×48 at 20,88)
+  - frame `330:3888` **Clients Filter** (376×400 at 1514,415)
+    - frame `330:3889` **Frame 10329** (344×352 at 16,16)
+      - frame `330:3891` **Frame 10555** (344×352 at 0,0)
+        - frame `330:3892` **Frame 26579** (344×36 at 0,0)
+          - … 3 children omitted
+        - frame `330:3896` **Frame 26583** (344×72 at 0,60)
+          - … 1 children omitted
+        - frame `330:3906` **Frame 26578** (344×124 at 0,156)
+          - … 2 children omitted
+        - frame `330:3919` **Status** (344×48 at 0,304)
+          - … 1 children omitted
+  - frame `74:785` **Policy Type** (235×272 at 566,490)
+    - symbol `74:784` **Property 1=Health** (57×16 at 20,20)
+    - symbol `74:786` **Property 1=Motor** (54×16 at 20,56)
+    - symbol `74:933` **Property 1=Travel** (54×16 at 20,92)
+    - symbol `74:951` **Property 1=Warehouse** (84×16 at 20,128)
+    - symbol `74:979` **Property 1=Home** (54×16 at 20,164)
+    - symbol `74:997` **Property 1=Fire** (42×16 at 20,200)
+    - symbol `266:1844` **Property 1=Top up** (102×16 at 20,236)
+
+## All text
+- `105:2298` More
+- `105:2377` View Details
+- `105:2381` Set Reminder
+- `371:1678` Share Details
+- `105:2385` Delete Record
+- `330:3893` More Filters
+- `330:3927` Clear All
+- `330:3898` DATE
+- `330:3901` FY 25-26
+- `330:3903` FY 24-25
+- `330:3905` Custom
+- `330:3907` SORT
+- `330:3910` Client Name (A-Z)
+- `330:3913` Client Name Z-A
+- `330:3916` Policy (Latest)
+- `330:3918` Policy (Oldest)
+- `330:3921` Apply
+
+## Instances
+- `105:2415` Linear / Security / Eye
+- `371:1677` Linear / Messages, Conversation / Forward
+- `314:2552` gmail
+- `330:3911` Linear / Arrows / Arrow Down 
+- `330:3914` Linear / Arrows / Arrow Up
+- `74:752` Property 1=Default
+- `74:754` Property 1=Expired
+- `74:757` Property 1=few days left
+- `74:760` Property 1=Renewed
+- `74:1038` Property 1=Tata
+- `74:1040` Property 1=HDFC
+- `74:1064` Property 1=NIC
+- `74:1088` Property 1=Care
+- `74:1112` Property 1=Generali
+- `237:3993` Property 1=Variant6
+- `74:1351` Property 1=Home
+- `74:1353` Property 1=Clients
+- `74:1379` Property 1=Renewals
+- `74:1415` Property 1=Resources
+- `91:582` Renewals=Due
+- `91:584` Renewals=None
+- `91:663` Renewals=Renewed
+- `91:804` Property 1=Idle
+- `91:806` Property 1=Press
+- `91:846` Property 1=Default
+- `91:848` Property 1=Variant2
+- `91:853` Property 1=Default
+- `91:855` Property 1=Variant2
+- `91:878` Property 1=Default
+- `91:880` Property 1=Pressed
+- `91:883` Property 1=Clicked
+- `371:1681` Linear / Time / History 2
+- `105:2428` Linear / Essentional, UI / Trash Bin Minimalistic 2 
+- `184:1076` Property 1=Default
+- `184:1106` Property 1=Variant2
+- `184:1134` Property 1=Variant3
+- `184:1468` Property 1=Default
+- `202:2660` Property 1=Variant2
+- `237:1677` Property 1=HDFC
+- `237:1679` Property 1=TATA
+- `237:1686` Property 1=NIC
+- `237:1713` Property 1=Generali
+- `237:1727` Property 1=Care
+- `237:1741` Property 1=Bajaj
+- `248:9842` Card Type=Renewal
+- `314:2301` Card Type=Client
+- `282:1483` Card Type=Variant2
+- `325:3824` Property 1=Default
+- `325:3826` Property 1=Variant2
+- `74:784` Property 1=Health
+- `74:786` Property 1=Motor
+- `74:933` Property 1=Travel
+- `74:951` Property 1=Warehouse
+- `74:979` Property 1=Home
+- `74:997` Property 1=Fire
+- `266:1844` Property 1=Top up

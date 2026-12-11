@@ -1,0 +1,7 @@
+*.ps1 text eol=crlf
+*.png binary
+*.pdf binary
+*.jpg binary
+*.traineddata binary
+*.xlsx binary
+*.sh text eol=lf

@@ -1,0 +1,139 @@
+# Notifications (`459:3464`)
+
+Size: 376×812  Hidden: None
+
+## Layer tree
+
+- frame `459:3464` **Notifications** (376×812 at 556,100)
+  - instance `459:3465` **Frame 26534** (376×104 at 0,0)
+  - frame `459:4250` **Status** (48×48 at 304,704)
+    - frame `459:4251` **Linear / Essentional, UI / Add Circle** (48×48 at 0,0)
+  - frame `459:4068` **Frame 26671** (376×504.0001525878906 at 0,104)
+    - frame `459:3526` **Client Cards** (376×72.0000228881836 at 0,0)
+      - frame `459:3527` **Frame 26608** (344×40 at 16,16)
+        - instance `459:3743` **Agency Logos** (36×36 at 0,2)
+        - frame `459:3529` **Frame 26569** (248×40 at 48,0)
+          - frame `459:3530` **Agency Logos** (40×40 at 0,0) hidden
+            - … 1 children omitted
+          - frame `459:3533` **Container** (248×40 at 0,0)
+            - … 2 children omitted
+        - frame `459:3539` **Frame 26630** (36×36 at 308,2)
+          - instance `463:4704` **Linear / Essentional, UI / Menu Dots ** (20×20 at 8,8)
+      - line `459:3541` **Line 2** (284×0.000024828068490023725 at 76,72)
+    - frame `459:3754` **Client Cards** (376×72.0000228881836 at 0,72)
+      - frame `459:3755` **Frame 26608** (344×40 at 16,16)
+        - instance `459:3756` **Agency Logos** (36×36 at 0,2)
+        - frame `459:3757` **Frame 26569** (248×40 at 48,0)
+          - frame `459:3758` **Agency Logos** (40×40 at 0,0) hidden
+            - … 1 children omitted
+          - frame `459:3761` **Container** (248×40 at 0,0)
+            - … 2 children omitted
+        - frame `463:4793` **Frame 26630** (36×36 at 308,2)
+          - instance `463:4794` **Linear / Essentional, UI / Menu Dots ** (20×20 at 8,8)
+      - line `459:3769` **Line 2** (284×0.000024828068490023725 at 76,72)
+    - frame `459:4069` **Client Cards** (376×72.0000228881836 at 0,144.0000457763672)
+      - frame `459:4070` **Frame 26608** (344×40 at 16,16)
+        - instance `459:4071` **Agency Logos** (36×36 at 0,2)
+        - frame `459:4072` **Frame 26569** (248×40 at 48,0)
+          - frame `459:4073` **Agency Logos** (40×40 at 0,0) hidden
+            - … 1 children omitted
+          - frame `459:4076` **Container** (248×40 at 0,0)
+            - … 2 children omitted
+        - frame `463:4799` **Frame 26630** (36×36 at 308,2)
+          - instance `463:4800` **Linear / Essentional, UI / Menu Dots ** (20×20 at 8,8)
+      - line `459:4084` **Line 2** (284×0.000024828068490023725 at 76,72)
+    - frame `459:4103` **Client Cards** (376×72.0000228881836 at 0,216.00006103515625)
+      - frame `459:4104` **Frame 26608** (344×40 at 16,16)
+        - instance `459:4105` **Agency Logos** (36×36 at 0,2)
+        - frame `459:4106` **Frame 26569** (248×40 at 48,0)
+          - frame `459:4107` **Agency Logos** (40×40 at 0,0) hidden
+            - … 1 children omitted
+          - frame `459:4110` **Container** (248×40 at 0,0)
+            - … 2 children omitted
+        - frame `463:4805` **Frame 26630** (36×36 at 308,2)
+          - instance `463:4806` **Linear / Essentional, UI / Menu Dots ** (20×20 at 8,8)
+      - line `459:4118` **Line 2** (284×0.000024828068490023725 at 76,72)
+    - frame `459:4137` **Client Cards** (376×72.0000228881836 at 0,288.0000915527344)
+      - frame `459:4138` **Frame 26608** (344×40 at 16,16)
+        - instance `459:4139` **Agency Logos** (36×36 at 0,2)
+        - frame `459:4140` **Frame 26569** (248×40 at 48,0)
+          - frame `459:4141` **Agency Logos** (40×40 at 0,0) hidden
+            - … 1 children omitted
+          - frame `459:4144` **Container** (248×40 at 0,0)
+            - … 2 children omitted
+        - frame `463:4811` **Frame 26630** (36×36 at 308,2)
+          - instance `463:4812` **Linear / Essentional, UI / Menu Dots ** (20×20 at 8,8)
+      - line `459:4152` **Line 2** (284×0.000024828068490023725 at 76,72)
+    - frame `459:3978` **Client Cards** (376×72.0000228881836 at 0,360.0001220703125)
+      - frame `459:3979` **Frame 26608** (344×40 at 16,16)
+        - instance `459:3980` **Agency Logos** (36×36 at 0,2)
+        - frame `459:3981` **Frame 26569** (248×40 at 48,0)
+          - frame `459:3982` **Agency Logos** (40×40 at 0,0) hidden
+            - … 1 children omitted
+          - frame `459:3985` **Container** (248×40 at 0,0)
+            - … 2 children omitted
+        - frame `463:4817` **Frame 26630** (36×36 at 308,2)
+          - instance `463:4818` **Linear / Essentional, UI / Menu Dots ** (20×20 at 8,8)
+      - line `459:3993` **Line 2** (284×0.000024828068490023725 at 76,72)
+    - frame `459:4195` **Client Cards** (376×72.0000228881836 at 0,432.0001525878906)
+      - frame `459:4196` **Frame 26608** (344×40 at 16,16)
+        - instance `459:4197` **Agency Logos** (36×36 at 0,2)
+        - frame `459:4198` **Frame 26569** (248×40 at 48,0)
+          - frame `459:4199` **Agency Logos** (40×40 at 0,0) hidden
+            - … 1 children omitted
+          - frame `459:4202` **Container** (248×40 at 0,0)
+            - … 2 children omitted
+        - frame `463:4823` **Frame 26630** (36×36 at 308,2)
+          - instance `463:4824` **Linear / Essentional, UI / Menu Dots ** (20×20 at 8,8)
+      - line `459:4210` **Line 2** (284×0.000024828068490023725 at 76,72)
+  - instance `459:4254` **Home Indicator** (376×34 at 0,778)
+
+## Text layers
+
+- `459:3532` (24×24 at 0,0): CB
+- `459:3534` (248×22 at 0,0): Care Health
+- `459:3726` (93×16 at 18,0): Health
+- `459:3760` (24×24 at 0,0): CB
+- `459:3762` (248×22 at 0,0): National Insurance Co. Ltd.
+- `459:3766` (93×16 at 18,0): Health
+- `459:4075` (24×24 at 0,0): CB
+- `459:4077` (248×22 at 0,0): National Insurance Co. Ltd.
+- `459:4081` (96×16 at 18,0): Manisha Thakkar
+- `459:4109` (24×24 at 0,0): CB
+- `459:4111` (248×22 at 0,0): National Insurance Co. Ltd.
+- `459:4115` (86×16 at 18,0): Manav Thakkar
+- `459:4143` (24×24 at 0,0): CB
+- `459:4145` (248×22 at 0,0): Bajaj Allianz
+- `459:4149` (99×16 at 18,0): Prashant Thakkar
+- `459:3984` (24×24 at 0,0): CB
+- `459:3986` (248×22 at 0,0): Generali Central
+- `459:3990` (92×16 at 18,0): Sameer Thakkar
+- `459:4201` (24×24 at 0,0): CB
+- `459:4203` (248×22 at 0,0): Tata AIG
+- `459:4207` (79×16 at 18,0): Parth Thakkar
+
+## Instances / symbols
+
+- instance `459:3465` **Frame 26534** (376×104)
+- instance `459:3743` **Agency Logos** (36×36)
+- instance `463:4704` **Linear / Essentional, UI / Menu Dots ** (20×20)
+- instance `459:3756` **Agency Logos** (36×36)
+- instance `459:3765` **Linear / Users / User Rounded** (16×16)
+- instance `463:4794` **Linear / Essentional, UI / Menu Dots ** (20×20)
+- instance `459:4071` **Agency Logos** (36×36)
+- instance `459:4080` **Linear / Users / User Rounded** (16×16)
+- instance `463:4800` **Linear / Essentional, UI / Menu Dots ** (20×20)
+- instance `459:4105` **Agency Logos** (36×36)
+- instance `459:4114` **Linear / Users / User Rounded** (16×16)
+- instance `463:4806` **Linear / Essentional, UI / Menu Dots ** (20×20)
+- instance `459:4139` **Agency Logos** (36×36)
+- instance `459:4148` **Linear / Users / User Rounded** (16×16)
+- instance `463:4812` **Linear / Essentional, UI / Menu Dots ** (20×20)
+- instance `459:3980` **Agency Logos** (36×36)
+- instance `459:3989` **Linear / Users / User Rounded** (16×16)
+- instance `463:4818` **Linear / Essentional, UI / Menu Dots ** (20×20)
+- instance `459:4197` **Agency Logos** (36×36)
+- instance `459:4206` **Linear / Users / User Rounded** (16×16)
+- instance `463:4824` **Linear / Essentional, UI / Menu Dots ** (20×20)
+- instance `459:4254` **Home Indicator** (376×34)
+- symbol `459:3728` **Linear / Users / User Rounded** (16×16)

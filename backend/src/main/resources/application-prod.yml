@@ -1,0 +1,29 @@
+# Activated with SPRING_PROFILES_ACTIVE=prod (see deploy/docker-compose.yml).
+# Laptop dev keeps using application.yml defaults (H2, seed, dev login).
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER:insurewise}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:10}
+  h2:
+    console:
+      enabled: false
+
+app:
+  auth:
+    dev-login-enabled: ${DEV_LOGIN_ENABLED:false}
+  seed:
+    enabled: ${SEED_ENABLED:false}
+  cors:
+    origins: ${CORS_ORIGINS}
+  jwt:
+    secret: ${JWT_SECRET}
+  storage:
+    dir: ${STORAGE_DIR:/app/uploads}
+  ocr:
+    tessdata: ${TESSDATA_DIR:/opt/tessdata}
+
+gemini:
+  api-key: ${GEMINI_API_KEY:}
